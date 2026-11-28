@@ -68,9 +68,8 @@ python src/compatibility-checker/run_all.py build/
 | `src/linter/run.py` | 翻译质量 Linter（错误阻断构建） |
 | `src/compatibility-checker/*` | 冻结契约检查（manifest/资产/pack_format/VP/协议） |
 | `src/ai-translate/*` | 待审核工作流（见 docs/REVIEW-WORKFLOW.md） |
-| `src/tm-manager/validate_tmx.py` | TMX 校验（XML/tuid/srclang） |
-| `src/tm-manager/dict_to_tmx.py` | Aaalice 词典导出转 TMX |
-| `src/tm-manager/import_cfpa_glossary.py` | 从 CFPAOrg/Glossary 导入三级术语库 |
+| `src/dict/merge_pending.py` | 词典增量合并：`dictionary/pending/` → `latest/Dict.json`（`--check` 校验 / `--dry-run` 预演） |
+| `src/glossary/import_cfpa_glossary.py` | 从 CFPAOrg/Glossary 导入三级术语库（`glossary/`，与词典是两回事） |
 | `src/formatter/json2properties.py` / `properties2json.py` | JSON ↔ OmegaT .properties |
 
 ## Linter 使用
@@ -93,7 +92,7 @@ python src/linter/run.py projects/ --json build/lint-report.json
 | --- | --- | --- |
 | `build.yml` | main 推送（翻译/配置/脚本变更）/ daily-check 调用 / 手动 | Lint → 兼容性检查 → 记录 i18n HEAD → 拉取 → 覆盖 → 打包 → 校验 → 发布 Release → **发布冒烟校验（逐资产下载核对 md5）** → 回写 manifest |
 | `daily-check.yml` | 每日 00:00（北京时间，UTC 16:00）/ 手动 | 对比 i18n `main` HEAD SHA 与 `config/merger/i18n-state.json` 记录：有更新才触发 `build.yml` 重新打包，无更新直接跳过 |
-| `compatibility-check.yml` | PR | Lint + 全部冻结契约检查 + TMX 校验 |
+| `compatibility-check.yml` | PR | Lint + 全部冻结契约检查 + 词典校验（`merge_pending.py --check`） |
 | `sync-mirror.yml` | build 成功后 / 每日定时 | 先资产后 manifest 同步镜像（渠道待接入，权威渠道清单见仓库根 `sources.example.json`） |
 
 ## 接口冻结红线（改前必读）

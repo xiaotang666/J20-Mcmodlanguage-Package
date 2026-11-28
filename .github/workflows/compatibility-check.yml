@@ -31,8 +31,8 @@ jobs:
       - name: License files
         run: python src/merger/check_license.py --repo
 
-      - name: TMX validation
-        run: python src/tm-manager/validate_tmx.py tm/
+      - name: Dictionary validation
+        run: python src/dict/merge_pending.py --check
 
       - name: Full compatibility report
         run: python src/compatibility-checker/run_all.py

@@ -162,9 +162,11 @@ projects/assets/slate/1.21/slate_stats/lang/zh_cn.json
 
 ### 3.3 工具（可选，纯文本编辑器也能做）
 
+- [方块译匠 · CraftLingo](https://github.com/xiaotang666/CraftLingo)：Windows 桌面端整合包汉化工具——扫描模组语言资源、复用词典/已有翻译、AI 补缺口并打包资源包（外部翻译作业格式见 [docs/CRAFTLINGO-JOB.md](docs/CRAFTLINGO-JOB.md)）；
 - [OmegaT](https://omegat.sourceforge.io)：管理翻译记忆（TM），模糊匹配复用旧译；
-- Aaalice MC Translator：快速初翻（产出必须人工校对）；
-- 翻译记忆提交为 `tm/<modid>.tmx`（OmegaT 项目里的 `omegat/project_save.tmx` 复制改名即可）。
+- Aaalice MC Translator：快速初翻（产出必须人工校对）。
+
+**词典贡献**（`dictionary/`）：已定稿的"原文→译文"条目可增量贡献——按 `latest/Dict.json` 同格式（`origin_name`/`trans_name`/`modid`/`key`/`version`/`curseforge`）整理成 JSON 数组放进 `dictionary/pending/`，构建时自动合并进 `latest/Dict.json`（归并规则见 [docs/FORMATS.md](docs/FORMATS.md)）。注意：`glossary/` 是术语规范（一个术语怎么翻），`dictionary/` 是定稿词条全集，是两回事。
 
 ## 4. 放到哪里（目录结构）
 
@@ -186,7 +188,7 @@ projects/assets/<模组>/<版本目录>/<命名空间>/lang/en_us.json   ← 建
 | 命名空间目录 | `<版本目录>/<命名空间>/`，取 mod jar 内 `assets/` 下的目录名 | mod 资源命名空间 | `create`、`mekanism`、`appliedenergistics2` |
 | 译文文件名 | 固定 `zh_cn.json`（简体中文语言键） | MC 语言文件约定 | `zh_cn.json` |
 | 对照原文文件名 | 固定 `en_us.json`（不打包，仅对照） | MC 语言文件约定 | `en_us.json` |
-| 翻译记忆 | `tm/<modid>.tmx` | mod 标识 | `create.tmx` |
+| 词典条目 | `dictionary/pending/<任意>.json` | （文件内 `modid`/`key` 字段定位） | `origin_name`/`trans_name` 数组条目 |
 | 术语库 | `glossary/<modid>.json`（模组专属）/ `glossary/mods.json` / `glossary/vanilla.json` | mod 标识 | `create.json` |
 | VP 硬编码补丁 | `vaultpatcher/modules/<模块名>.json`（通用层，全版本生效）；仅某版本类名/字符串不同时才放 `vaultpatcher/modules/<版本组>/<模块名>.json`（版本差异层，同名整体覆盖，沿回退链复用） | 模块头必须含 `_meta.last_verified` | `slate-menu-neoforge.json` |
 
