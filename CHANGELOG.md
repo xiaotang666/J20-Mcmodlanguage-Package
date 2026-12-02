@@ -3,6 +3,22 @@
 本项目自身版本号从 0.0.1 起递增（语义化迭代：Bug 修复 +0.0.1，重大功能 +0.1.0，架构变更 +1.0.0）。
 Release 发布版本号另按对外接口冻结格式 `YYYY.MM.DD-NNN` 自动生成，两者独立。
 
+## 0.5.0 — 2026-11-29
+
+### 新增：词典目录（对接方块译匠 CraftLingo）
+- `dictionary/` 词典目录与 `glossary/` 术语库同级：`latest/Dict.json`（完整词典）+ `pending/`（贡献者增量暂存）
+- `src/dict/merge_pending.py`：pending→latest 增量合并（有则合并、没有就不动；`origin_name` 忽略大小写归并、后覆盖前、空值丢弃、字段补全；`--check` 校验 / `--dry-run` 预演），CI 构建时自动执行并随 manifest 回写
+- VM 增强词典「VM 词条优先」由 CraftLingo 词典库侧处理，本仓库只管自身增量合并
+
+### 文档升级（翻译要求改版）
+- `style-guide/README.md`：新增「术语与命名」节（模组名/创造标签/配置标题也要翻译、禁书名号/引号/括号、架空武器名规则）、§ 分段标记与 `__SHIELD_n__` 预处理标记保留规则、AI 生成标注要求、任务文本语气要求、术语表≠词典辨析
+- 新增 `docs/CRAFTLINGO-JOB.md`：`AI生成条目.txt` 内容形态 + 外部翻译作业 JSON 格式 + 工具链接
+
+### 变更
+- tm/ 翻译记忆目录退役（TMX 流程随 OmegaT 时代结束）：`dict_to_tmx`/`validate_tmx` 删除，术语库导入归位 `src/glossary/`
+- CI：TMX 校验 → 词典校验；build.yml 增加词典增量合并步骤
+- `ai_draft.py` 提示词同步新翻译规范
+
 ## 0.4.1 — 2026-11-13
 
 ### 修复与翻译

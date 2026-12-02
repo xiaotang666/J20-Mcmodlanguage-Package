@@ -1,7 +1,7 @@
 """从 CFPAOrg/Glossary 导入术语库，生成 glossary/vanilla.json 与 glossary/mods.json。
 
 用法：
-    python src/tm-manager/import_cfpa_glossary.py <glossary-src 目录>
+    python src/glossary/import_cfpa_glossary.py <glossary-src 目录>
 
 输入文件（CFPAOrg/Glossary 仓库）：
     Archives/Minecraft Standard Terms form Wiki 1.18.2.csv  -> glossary/vanilla.json

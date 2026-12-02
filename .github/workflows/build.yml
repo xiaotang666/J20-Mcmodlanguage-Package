@@ -143,11 +143,15 @@ jobs:
       - name: Smoke verify release assets
         run: python src/packer/verify_release.py --manifest manifest.json
 
+      # 8.9 词典增量合并：dictionary/pending/ 有词条则合并进 latest/Dict.json（没有就不动）
+      - name: Merge dictionary pending
+        run: python src/dict/merge_pending.py
+
       # 9. 回写 manifest.json 到仓库（供 j20UpdateMod 从 raw 读取）
       - name: Commit manifest
         run: |
           git config user.name "j20-ci"
           git config user.email "j20-ci@users.noreply.github.com"
-          git add manifest.json compatibility-report.json config/merger/i18n-state.json
+          git add manifest.json compatibility-report.json config/merger/i18n-state.json dictionary/
           git diff --cached --quiet || git commit -m "ci: update manifest ${{ steps.ver.outputs.version }}"
           git push

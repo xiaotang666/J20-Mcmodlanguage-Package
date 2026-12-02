@@ -15,12 +15,33 @@ projects/assets/<mod_dir>/<mc_version>/<namespace>/lang/en_us.json   # 源文件
 - `<mc_version>` 为**版本目录**（版本号前两段，如 `1.20`、`26.1`），必须在
   `config/packer/pack-config.json` 的 `pack_formats` 中有映射；组内小版本共用同一资源包。
 
-## tm/ — 翻译记忆库（TMX）
+## dictionary/ — 词典目录
 
-- 每个模组一个 `<modid>.tmx`（OmegaT 项目的 `omegat/project_save.tmx` 直接复制）；
-- 标准 TMX 1.4 格式，CI 用 `python src/tm-manager/validate_tmx.py tm/` 校验；
-- 贡献翻译时把本目录 TMX 复制到 OmegaT 项目 `tm/auto/` 复用；
-- Aaalice 词典导出用 `python src/tm-manager/dict_to_tmx.py <dict.json> <out.tmx>` 转换。
+供 [方块译匠 · CraftLingo](https://github.com/xiaotang666/CraftLingo) 等工具读取的**已定稿词条全集**：
+
+```
+dictionary/
+├─ latest/            # 完整词典，构建时只读这里
+│  └─ Dict.json       # 唯一最终文件
+└─ pending/           # 待处理暂存区，构建时不读取
+   └─ *.json          # 贡献者上传的增量词条
+```
+
+- `Dict.json` 为 UTF-8 JSON **数组**（允许 BOM），条目字段：
+
+  | 字段 | 必填 | 说明 |
+  | --- | --- | --- |
+  | `origin_name` | 是 | 原文（英文），空值条目会被丢弃 |
+  | `trans_name` | 是 | 简体中文译文，空值条目会被丢弃 |
+  | `modid` | 否 | 所属模组 ID |
+  | `key` | 否 | 语言键，如 `item.minecraft.apple` |
+  | `version` | 否 | 适用游戏/模组版本 |
+  | `curseforge` | 否 | CurseForge 链接或项目 ID，可填 `Unknown` |
+
+- **增量合并**：贡献者把新词条放进 `dictionary/pending/`（与 Dict.json 同格式的数组），CI 构建时 `python src/dict/merge_pending.py` 增量合并进 `latest/Dict.json` 后清空 `pending/`——**有则合并、没有就不动**；手动跑同命令，`--check` 只校验、`--dry-run` 只预演；
+- **归并规则**：按 `origin_name` 归并（忽略大小写），位置靠后的覆盖靠前的；`origin_name`/`trans_name` 为空的条目直接丢弃；VM 增强词典「VM 词条优先、自有库只补缺」由 CraftLingo 词典库侧处理，本仓库只管自己 pending→latest 的增量合并；
+- 书写要求：统一双引号、译文内 `"` 转义 `\"`、`\` 转义 `\\`；保留 `%s`/`%1$s`/`{0}`/`\n` 等占位符原样；不加原文没有的书名号/括号；文件结尾无多余逗号；
+- **术语表 ≠ 词典**：`glossary/` 是术语规范（term→translation），`dictionary/` 是定稿译文全集（origin_name→trans_name 带定位字段）；两者互不替代。
 
 ## vaultpatcher/modules/ — VP 硬编码补丁
 
