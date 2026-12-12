@@ -1,0 +1,9 @@
+v1.0.1: 修非 lang 数据缺命名空间层致 148 文件打包死路径(guide/图鉴没进包)
+
+- 根因: eternal_cultivation/cultivation_library 源文件少了 <命名空间> 层, 147 个文件被打到
+  assets/lang/ 等死路径, guide/en_us.json 因白名单基准不合没进包
+- 命名空间经 jar assets/ 实证: eternal_cultivation + cultivation_library(同 jar 双命名空间)
+- 修: 两模组源树补命名空间层; EXTRA_OVERRIDE_RELS 双基准探测(overlay 与 build_final 两种 root);
+  overlay 防复发守卫(版本目录直出 lang/ 即告警, 已两次踩同一坑); CONTRIBUTING 4.1 明确规则
+- 验收: pack 内 assets/eternal_cultivation/ 148 个(lang 1+图鉴 146+guide 1)、
+  cultivation_library/lang 1 个、0 错位残留, run_all 全绿

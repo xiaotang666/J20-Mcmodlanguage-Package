@@ -2,6 +2,7 @@
 
 源结构（对齐 i18n 库）：
     projects/assets/<模组>/<版本组>/<命名空间>/lang/zh_cn.*
+    projects/assets/<模组>/<版本组>/<命名空间>/patchouli_books/<书>/zh_cn/…   # 非 lang 数据同理（命名空间层不能省）
 
 版本回退链（pack-config.json 的 project_version_chain）：
     构建某版本组时，同一份文件（模组 + 相对路径）沿链查找，命中即用——
@@ -60,6 +61,13 @@ def resolve_group(mods_root: Path, chain: list[str], known_versions: set[str]) -
         unknown = version_dirs - known_versions
         if unknown:
             warnings.append(f"{mod}: 版本目录 {sorted(unknown)} 不在任何回退链中（检查是否拼错版本）")
+        for vdir in (mod_dir / v for v in sorted(version_dirs)):
+            # 防复发守卫：版本目录下直接出现 lang/ 或 zh_cn.* = 疑似缺命名空间层
+            # （正确结构为 <版本组>/<命名空间>/lang/…；曾两次漏掉命名空间层导致打包错位）
+            if (vdir / "lang").is_dir() or any(vdir.glob("zh_cn.*")):
+                warnings.append(
+                    f"{mod}/{vdir.name}: 版本目录下直接出现 lang/ 或 zh_cn.*——疑似缺少命名空间层，"
+                    f"应为 {vdir.name}/<命名空间>/lang/…（数据文件同理，如 patchouli_books/guide）")
         for version in chain:  # 链序即优先级：先命中先赢
             vdir = mod_dir / version
             if not vdir.is_dir():

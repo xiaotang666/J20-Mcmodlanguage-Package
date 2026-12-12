@@ -58,9 +58,13 @@ def collect_zh_sources(root: Path) -> dict[str, Path]:
         if src.is_file() and "zh_cn" in rel.parts[:-1]:
             found[str(rel).replace("\\", "/")] = src
     for rel in EXTRA_OVERRIDE_RELS:
-        p = root / rel
-        if p.is_file():
-            found[rel] = p
+        # 双基准探测：overlay 传入版本目录（rel 含命名空间段），
+        # build_final 传入内容组目录（多一层 assets/）——两种 root 都要命中
+        for base in (root, root / "assets"):
+            p = base / rel
+            if p.is_file():
+                found[str(p.relative_to(root)).replace("\\", "/")] = p
+                break
     return found
 
 

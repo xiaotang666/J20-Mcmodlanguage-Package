@@ -3,6 +3,13 @@
 本项目自身版本号从 0.0.1 起递增（语义化迭代：Bug 修复 +0.0.1，重大功能 +0.1.0，架构变更 +1.0.0）。
 Release 发布版本号另按对外接口冻结格式 `YYYY.MM.DD-NNN` 自动生成，两者独立。
 
+## 1.0.1 — 2026-12-12
+
+### 修复
+- **修非 lang 数据打包死路径**：eternal_cultivation/cultivation_library 源文件缺 `<命名空间>` 层，147 个文件被打到 `assets/lang/…` 等游戏不读的路径、guide/en_us.json 根本没进包——补命名空间层后 pack 内 `assets/eternal_cultivation/` 148 个（lang 1 + Patchouli 图鉴 146 + guide 1）全部归位（命名空间经 jar `assets/` 实证）
+- `EXTRA_OVERRIDE_RELS` 双基准探测：overlay（版本目录）与 build_final（内容组目录）两种 root 都能命中同名覆盖白名单
+- overlay 加防复发守卫：版本目录下直出 `lang/` 或 `zh_cn.*` 即告警"疑似缺少命名空间层"（此坑已踩两次）；CONTRIBUTING 4.1 明确命名空间层规则
+
 ## 1.0.0 — 2026-12-12
 
 ### 永恒修仙 0.25.6 译文口径切换（他们有的用他们的，没有的用我们的）
