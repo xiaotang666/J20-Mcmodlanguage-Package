@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T18:26:25Z",
-  "passed": false,
+  "generated_at": "2026-12-12T13:06:55Z",
+  "passed": true,
   "checks": [
     {
       "check": "manifest_contract",
@@ -24,8 +24,8 @@
     },
     {
       "check": "assets",
-      "passed": false,
-      "output": "74ecd8fea37a805a2f8a\n[FAIL] size 不一致：pack-1.21-fabric.zip\n[FAIL] MD5 不一致：pack-26.1-forge.zip manifest=ec11778651266f7eb949343c6c6262d9 实际=80a16f1b20ff4e4f3efe18fe231452ec\n[FAIL] size 不一致：pack-26.1-forge.zip\n[FAIL] MD5 不一致：pack-26.1-forge.zip manifest=ec11778651266f7eb949343c6c6262d9 实际=80a16f1b20ff4e4f3efe18fe231452ec\n[FAIL] size 不一致：pack-26.1-forge.zip\n[FAIL] MD5 不一致：pack-26.1-fabric.zip manifest=89cbd4f28b5020799aaab1922b609322 实际=844321a869ddeee67b133d54beac6093\n[FAIL] size 不一致：pack-26.1-fabric.zip\n[FAIL] MD5 不一致：pack-26.2-forge.zip manifest=7153a1ccea391faa082c67cf76740bbf 实际=1abbedf5386e63b5ac76be97dce67594\n[FAIL] size 不一致：pack-26.2-forge.zip\n[FAIL] MD5 不一致：pack-26.2-forge.zip manifest=7153a1ccea391faa082c67cf76740bbf 实际=1abbedf5386e63b5ac76be97dce67594\n[FAIL] size 不一致：pack-26.2-forge.zip\n[FAIL] MD5 不一致：pack-26.2-fabric.zip manifest=4d46bf258b3a5d1413aa04e6b974f932 实际=f4d44034db69e27e4bbad614fa79a220\n[FAIL] size 不一致：pack-26.2-fabric.zip\n[FAIL] MD5 不一致：pack-26.3-forge.zip manifest=c6ef385ba81373a1fdc9b3c06ba253bc 实际=8f88c2f4f751b983da810e8b07fa976c\n[FAIL] size 不一致：pack-26.3-forge.zip\n[FAIL] MD5 不一致：pack-26.3-forge.zip manifest=c6ef385ba81373a1fdc9b3c06ba253bc 实际=8f88c2f4f751b983da810e8b07fa976c\n[FAIL] size 不一致：pack-26.3-forge.zip\n[FAIL] MD5 不一致：pack-26.3-fabric.zip manifest=412b0ae263aff0ac8dc0f32b87ebd387 实际=04c5a7c568cb32f8dc0b2a3ddd460bcd\n[FAIL] size 不一致：pack-26.3-fabric.zip\n[FAIL] MD5 不一致：vp-modules-1.21.zip manifest=76cdb2bad9582d23c1f6f4d868218d6c 实际=9826def6ee76ad1d3b3021e4c223b98f\n[FAIL] size 不一致：vp-modules-1.21.zip\n[FAIL] MD5 不一致：vp-modules-26.1.zip manifest=76cdb2bad9582d23c1f6f4d868218d6c 实际=9826def6ee76ad1d3b3021e4c223b98f\n[FAIL] size 不一致：vp-modules-26.1.zip\n[FAIL] MD5 不一致：vp-modules-26.2.zip manifest=76cdb2bad9582d23c1f6f4d868218d6c 实际=9826def6ee76ad1d3b3021e4c223b98f\n[FAIL] size 不一致：vp-modules-26.2.zip\n[FAIL] MD5 不一致：vp-modules-26.3.zip manifest=76cdb2bad9582d23c1f6f4d868218d6c 实际=9826def6ee76ad1d3b3021e4c223b98f\n[FAIL] size 不一致：vp-modules-26.3.zip"
+      "passed": true,
+      "output": "[PASS] 构建资产检查通过"
     },
     {
       "check": "license_packs",
