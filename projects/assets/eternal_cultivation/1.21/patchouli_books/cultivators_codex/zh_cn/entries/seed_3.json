@@ -1,0 +1,49 @@
+{
+  "name": "铸心根基",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:worldseed_vessel_3",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "大武师境界的独立游玩根基。$(br2)在下界冥想时，每次在副手共鸣一个容器。需境界等级 3 或更高、75 秒，每秒消耗 4 点真气。悬停容器可查看已保存的进度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "三根支柱各消耗一枚已共鸣的种子。每套境界根基需要三枚分别共鸣过的容器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "体魄：14 下界石英 $(br) 神魂：12 石髓根 $(br) 悟性：7 下界石英、5 石髓根、3 淬脉丹液。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以上为独立游玩的消耗。在整合包中，请以游戏内实时的世界之心界面为准。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_3",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/stone_marrow_root",
+      "eternal_output": "eternal_cultivation:stone_marrow_root",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/meridian_tempering_elixir",
+      "eternal_output2": "eternal_cultivation:meridian_tempering_elixir"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/worldseed_vessel_3",
+      "eternal_output": "eternal_cultivation:worldseed_vessel_3",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:seeds)与世界种子共鸣$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:realm_3)大武师境界$(/l)"
+    }
+  ]
+}

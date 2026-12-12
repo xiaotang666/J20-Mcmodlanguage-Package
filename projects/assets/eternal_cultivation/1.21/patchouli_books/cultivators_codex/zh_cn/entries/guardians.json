@@ -1,0 +1,51 @@
+{
+  "name": "守护者与其界域",
+  "category": "eternal_cultivation:exploration",
+  "icon": "eternal_cultivation:shattered_meridian_seal",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "与你的宗门长老交谈以获取守护讨伐。解锁是个人化的：仅仅收到别人的界符或战利品并不能完成你的讨伐。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "玉焰麒麟属于碎脉界的进度线。烬翼凤凰、潮汐青龙与玄石玄武各有自己的圣所与目的地界符。尝试进入守护界域前，请先接取对应讨伐。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "随身携带你的传送界符。阅读每场战斗的警告，并把战利品交回对应长老以推进其讨伐。进行中的竞技场会限制传送与进入内世界。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "凤凰：离开余烬圈，并在其恢复期进攻。青龙：侧移避开已锁定的枪道与标记的喷泉。玄武：在其吸力释放后逃出爆裂环，并跳过低位地波。把重击留到破绽时。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:shattered_meridian_seal",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/blackstone_reaches_seal",
+      "eternal_output": "eternal_cultivation:blackstone_reaches_seal",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/azure_expanse_seal",
+      "eternal_output2": "eternal_cultivation:azure_expanse_seal"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/cinder_heaven_seal",
+      "eternal_output": "eternal_cultivation:cinder_heaven_seal",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/shattered_meridian_seal",
+      "eternal_output2": "eternal_cultivation:shattered_meridian_seal"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:sects)选择誓言$(/l)$(br2)$(l:eternal_cultivation:memories)忆庭与发现$(/l)$(br2)$(l:eternal_cultivation:ascension)飞升台$(/l)"
+    }
+  ]
+}

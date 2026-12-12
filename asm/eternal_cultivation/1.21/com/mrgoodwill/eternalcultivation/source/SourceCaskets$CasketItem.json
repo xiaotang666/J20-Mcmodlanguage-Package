@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {
+   "key": "Casket: \u0001 × \u0001",
+   "value": "宝匣：\u0001 × \u0001"
+  },
+  {
+   "key": "Free one inventory slot before opening a casket.",
+   "value": "开启宝匣前请先空出一个背包格。"
+  },
+  {
+   "key": "Reach \u0001 before opening this casket.",
+   "value": "开启此宝匣需达到\u0001。"
+  },
+  {
+   "key": "This casket's reward data is unavailable. Your casket was not consumed.",
+   "value": "此宝匣的奖励数据不可用。你的宝匣未被消耗。"
+  }
+ ]
+}

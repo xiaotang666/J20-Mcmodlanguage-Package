@@ -1,0 +1,20 @@
+{
+  "name": "参悟功法",
+  "category": "eternal_cultivation:sects_and_combat",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "学会该功法并完成其忆庭：七星剑典对应玉忆庭；开山刀与天魔刀对应烬忆庭；青龙枪术对应潮忆庭。之前已完成的忆庭同样计入。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在“修炼 > 风格”中提供 原式、凝练、奔放。凝练：基础伤害 +15%，命中宽度与半径 -30%。奔放：伤害 -20%，宽度与半径 +30%。射程、真气消耗与冷却不变。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在非战斗且不在冷却时切换风格，且不要处于进行中的试炼或守护战斗中。选择在重新登录与死亡后依然保留。这些是可选的侧向强化：任何境界都不需要参悟，重复施展也不会解锁它。"
+    }
+  ]
+}

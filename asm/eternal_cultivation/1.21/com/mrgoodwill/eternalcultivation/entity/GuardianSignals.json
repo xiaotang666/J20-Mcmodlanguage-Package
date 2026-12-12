@@ -1,0 +1,72 @@
+{
+ "pairs": [
+  {
+   "key": "Flame fan — move behind or take cover",
+   "value": "扇形烈焰 —— 绕到背后或找掩体"
+  },
+  {
+   "key": "Cinder rain — leave the marked circles",
+   "value": "烬雨 —— 离开标记圈"
+  },
+  {
+   "key": "Wing sweep — back away",
+   "value": "振翅横扫 —— 后撤"
+  },
+  {
+   "key": "Rebirth — leave the 10-block ring",
+   "value": "重生 —— 离开 10 格圆环"
+  },
+  {
+   "key": "Tidal roar — sidestep or take cover",
+   "value": "潮吼 —— 侧移或找掩体"
+  },
+  {
+   "key": "Three lances — sidestep each marked lane",
+   "value": "三道枪刺 —— 侧移避开每条标记直线"
+  },
+  {
+   "key": "Geysers — leave the five marked circles",
+   "value": "喷泉 —— 离开五个标记圈"
+  },
+  {
+   "key": "Vortex — pull, release, then escape the 11-block ring",
+   "value": "旋涡 —— 吸拽、释放，然后逃离 11 格圆环"
+  },
+  {
+   "key": "Three low waves — jump each ring",
+   "value": "三道低波 —— 跳过每个圆环"
+  },
+  {
+   "key": "Shell guard — save Ki; jump its release wave",
+   "value": "收壳防御 —— 省下真气；跳过它释放的冲击波"
+  },
+  {
+   "key": "Crushing bite — dodge sideways",
+   "value": "碾压撕咬 —— 侧向闪避"
+  },
+  {
+   "key": "Charge — sidestep the marked lane",
+   "value": "冲锋 —— 侧移避开标记的直线"
+  },
+  {
+   "key": "EXPOSED — counterattack now",
+   "value": "破绽 —— 立即反击"
+  },
+  {
+   "key": "Jade charge — sidestep the marked lane",
+   "value": "玉冲 —— 侧移避开标记直线"
+  },
+  {
+   "key": "Stomp — leave the 7.5-block ring",
+   "value": "践踏 —— 离开 7.5 格圆环"
+  },
+  {
+   "key": "Jade breath — sidestep or take cover",
+   "value": "玉息 —— 侧移或找掩体"
+  },
+  {
+   "key": "Awakening — prepare for faster attacks",
+   "value": "觉醒 —— 准备迎接更快的攻击"
+  }
+ ]
+}

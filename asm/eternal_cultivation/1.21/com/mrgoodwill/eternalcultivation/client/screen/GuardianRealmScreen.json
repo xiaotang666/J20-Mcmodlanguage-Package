@@ -1,0 +1,44 @@
+{
+ "pairs": [
+  {
+   "key": " [Locked]",
+   "value": " [未解锁]"
+  },
+  {
+   "key": "Accept the \u0001 hunt from your sect master. \u0001",
+   "value": "向宗门长老接取\u0001讨伐。\u0001"
+  },
+  {
+   "key": "First complete the Dragon covenant.",
+   "value": "请先完成真龙盟约。"
+  },
+  {
+   "key": "Normal use: Shattered Meridian / return",
+   "value": "正常使用：碎脉界 / 返回"
+  },
+  {
+   "key": "Qilin > Phoenix > Dragon > Xuanwu",
+   "value": "麒麟 > 凤凰 > 真龙 > 玄武"
+  },
+  {
+   "key": "Return to previous world",
+   "value": "返回原世界"
+  },
+  {
+   "key": "The Guardian Realms",
+   "value": "守护者界域"
+  },
+  {
+   "key": "Close",
+   "value": "关闭"
+  },
+  {
+   "key": "First complete the Qilin covenant.",
+   "value": "请先完成麒麟盟约。"
+  },
+  {
+   "key": "First complete the Phoenix covenant.",
+   "value": "请先完成凤凰盟约。"
+  }
+ ]
+}

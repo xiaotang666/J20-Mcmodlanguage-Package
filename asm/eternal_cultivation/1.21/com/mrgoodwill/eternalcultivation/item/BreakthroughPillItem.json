@@ -1,0 +1,72 @@
+{
+ "pairs": [
+  {
+   "key": "Absorption and defenses help. No attacks, formation or Ki payment required.",
+   "value": "吸收与防御有帮助。不需要攻击、阵法或支付真气。"
+  },
+  {
+   "key": "Begins a personal breakthrough trial at full Stage 9 cultivation.",
+   "value": "在第九阶修为圆满时开启个人突破试炼。"
+  },
+  {
+   "key": "Breakthrough successful — you entered the \u0001!",
+   "value": "突破成功 —— 你已踏入\u0001！"
+  },
+  {
+   "key": "Bring golden apples, regeneration and healing. The damage cannot be dodged.",
+   "value": "带上金苹果、回复与治疗。这份伤害无法躲避。"
+  },
+  {
+   "key": "Complete your Worldheart Foundation offering before using this pill. Open Cultivation > Inner World.",
+   "value": "使用此丹前请先完成世界之心根基供奉。打开“修炼 > 内世界”。"
+  },
+  {
+   "key": "Death, cancellation and logout also lose the pill. Cultivation is preserved.",
+   "value": "死亡、取消与退出登录同样会损失突破丹。修为保留。"
+  },
+  {
+   "key": "Defeat three inner demons amid lightning and jumpable shockwaves. No formation required.",
+   "value": "在雷电与可跳过的冲击波中击败三只心魔。不需要阵法。"
+  },
+  {
+   "key": "Equip an active cultivation attack and replenish health and Ki.",
+   "value": "装备一个主动修炼攻击，并补满生命与真气。"
+  },
+  {
+   "key": "Fill your Stage 9 cultivation before consuming this pill.",
+   "value": "服用此丹前请先填满第九阶修为。"
+  },
+  {
+   "key": "Prepare a flat, clear 25-block-wide training floor.",
+   "value": "准备一块 25 格宽的平整空旷训练场。"
+  },
+  {
+   "key": "Reach \u0001 — Stage 9 before consuming this pill.",
+   "value": "服用此丹前需达到\u0001第九阶。"
+  },
+  {
+   "key": "This pill is only used to enter the \u0001 from the \u0001.",
+   "value": "此丹只用于从\u0001进入\u0001。"
+  },
+  {
+   "key": "WARNING: failure consumes the pill. One pill is spent when the trial starts.",
+   "value": "警告：失败会消耗丹药。试炼开始时即消耗一枚。"
+  },
+  {
+   "key": "WARNING: starting this trial spends one pill, even if you fail, die, cancel or log out.",
+   "value": "警告：开始此试炼即消耗一枚丹药，即使失败、死亡、取消或退出登录。"
+  },
+  {
+   "key": "You are not ready to use this breakthrough pill.",
+   "value": "你还不满足使用此突破丹的条件。"
+  },
+  {
+   "key": "Survive six marked lightning strikes. Move out of each orange circle.",
+   "value": "承受六次标记雷击。每次都要离开橙色圆圈。"
+  },
+  {
+   "key": "Meridian Tempering: survive 30 seconds of damage, once every second.",
+   "value": "淬脉：承受 30 秒伤害，每秒一次。"
+  }
+ ]
+}

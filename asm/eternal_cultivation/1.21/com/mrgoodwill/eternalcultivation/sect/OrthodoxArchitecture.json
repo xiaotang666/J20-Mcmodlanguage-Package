@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {
+   "key": "Custom buildings must not contain signs",
+   "value": "自定义建筑不能包含告示牌"
+  },
+  {
+   "key": "Orthodox block outside layout: \u0001,\u0001,\u0001",
+   "value": "正道结构超出布局：\u0001,\u0001,\u0001"
+  },
+  {
+   "key": "Unanchored Orthodox lamp: \u0001",
+   "value": "未锚定的正道灯笼：\u0001"
+  },
+  {
+   "key": "Lamp intersects building at \u0001",
+   "value": "灯与建筑相交于 \u0001"
+  }
+ ]
+}

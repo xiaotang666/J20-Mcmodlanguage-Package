@@ -1,0 +1,37 @@
+{
+  "name": "棱光逆转阵",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:prismatic_reversal_ward_manual",
+  "sortnum": 107,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地品 | 阵法 $(br) 大武师境界 | 魔道$(br2)第二重独立防御阵法，将敌力沿原路折射回去。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "自动反弹：每 10 秒一次。布置：120 真气 • 4 格半径 • 60 秒 • 20 秒冷却。范围内敌对生物减速 15%；自动反弹效果不变。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:prismatic_reversal_ward_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/prismatic_reversal_ward_manual",
+      "eternal_output": "eternal_cultivation:prismatic_reversal_ward_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

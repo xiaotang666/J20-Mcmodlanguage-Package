@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Ki visuals: \u0001. /ki_visuals full | subtle | off. Aura appears only while cultivating; combat warnings are unchanged.",
+   "value": "真气视效：\u0001。/ki_visuals full | subtle | off。光环只在修炼时出现；战斗警告不变。"
+  },
+  {
+   "key": "Ki visuals: \u0001. Cultivate to see your aura; combat effects and progression are unchanged.",
+   "value": "真气视效：\u0001。修炼即可看到你的光环；战斗效果与进度不变。"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "源宝库",
+  "category": "eternal_cultivation:source_economy",
+  "icon": "eternal_cultivation:source_treasury",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在内世界之外制作并放置源宝库。它关联你的个人源石账户，包括你已注册源莲的收益。不需要管道、线缆或跨维度桥接。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用它查看余额、存入实体源石并按颜色取出。悬停各颜色可查看价值换算。背包已满或余额不足时应阻止取出，而不是丢失货币。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该方块是访问入口，不是你钱财的第二份拷贝。多个入口不会让收益翻倍。每位玩家的账户各自独立。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在独立游玩中，其商店操作会打开原生源交易所。整合包可能改用外部商店。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:source_treasury",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_treasury",
+      "eternal_output": "eternal_cultivation:source_treasury",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:stones)源石的四种颜色$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)$(br2)$(l:eternal_cultivation:lotuses)培育源莲$(/l)"
+    }
+  ]
+}

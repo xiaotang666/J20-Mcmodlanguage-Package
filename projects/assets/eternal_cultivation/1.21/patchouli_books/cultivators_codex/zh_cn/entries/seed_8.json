@@ -1,0 +1,55 @@
+{
+  "name": "先祖根基",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:worldseed_vessel_8",
+  "sortnum": 44,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "武圣境界的独立游玩根基。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在碎脉界冥想时，每次在副手共鸣一个容器。需境界等级 8 或更高、150 秒，每秒消耗 9 点真气。悬停容器可查看已保存的进度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "三根支柱各消耗一枚已共鸣的种子。每套境界根基需要三枚分别共鸣过的容器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "体魄：24 仙肉 $(br) 神魂：22 千年灵根 $(br) 悟性：12 仙肉、10 千年灵根、4 祖龙触媒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以上为独立游玩的消耗。在整合包中，请以游戏内实时的世界之心界面为准。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_8",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/ancestral_dragon_catalyst",
+      "eternal_output": "eternal_cultivation:ancestral_dragon_catalyst",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/immortal_flesh",
+      "eternal_output2": "eternal_cultivation:immortal_flesh"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/worldseed_vessel_8",
+      "eternal_output": "eternal_cultivation:worldseed_vessel_8",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/thousand_year_spirit_root",
+      "eternal_output2": "eternal_cultivation:thousand_year_spirit_root"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:seeds)与世界种子共鸣$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:realm_8)武圣境界$(/l)"
+    }
+  ]
+}

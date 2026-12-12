@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 pellet",
+   "value": "\u0001丹"
+  },
+  {
+   "key": "Available in Chapter 7. Buy through the Source Exchange; this is an offer icon.",
+   "value": "第 7 章可用。通过源交易所购买；这是兑换图标。"
+  },
+  {
+   "key": "Every purchase consumes 1 \u0001 from your inventory, plus Source Stones.",
+   "value": "每次购买消耗背包中 1 个\u0001，外加源石。"
+  },
+  {
+   "key": "Source Exchange offer: receive one \u0001 bee spawn egg.",
+   "value": "源交易所兑换：获得 1 个\u0001蜜蜂刷怪蛋。"
+  },
+  {
+   "key": "Data Crystal Block",
+   "value": "数据水晶方块"
+  }
+ ]
+}

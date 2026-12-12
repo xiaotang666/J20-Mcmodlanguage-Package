@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {
+   "key": "Pledge to a mortal sect first. The Immortal Realm follows your existing Orthodox or Demonic oath.",
+   "value": "请先加入一个凡间宗门。仙界会沿用你现有的正道或魔道誓言。"
+  },
+  {
+   "key": "Your Immortal Body awakens. Its permanent essence survives death and cannot stack.",
+   "value": "你的仙体已觉醒。其永久精华死亡不失，且不可叠加。"
+  },
+  {
+   "key": "Your Immortal Body rejects death. Its death-save will recover in 60 seconds.",
+   "value": "你的仙体拒绝死亡。其免死效果将在 60 秒后恢复。"
+  },
+  {
+   "key": "Your Immortal Body is already complete. This elixir is not consumed.",
+   "value": "你的仙体已圆满。此丹液不会被消耗。"
+  },
+  {
+   "key": "Immortal Body: demonic immortals defeated \u0001/12; meditation \u0001/300 seconds in the Immortal Realm.",
+   "value": "仙体：已击败魔道仙人 \u0001/12；在仙界冥想 \u0001/300 秒。"
+  },
+  {
+   "key": "Sovereign challenge: Celestial Lotus leader \u0001; Crimson Eclipse leader \u0001.",
+   "value": "掌门挑战：天莲掌门 \u0001；赤蚀掌门 \u0001。"
+  }
+ ]
+}

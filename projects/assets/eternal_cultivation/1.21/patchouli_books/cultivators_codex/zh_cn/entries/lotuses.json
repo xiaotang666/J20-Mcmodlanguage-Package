@@ -1,0 +1,47 @@
+{
+  "name": "培育源莲",
+  "category": "eternal_cultivation:source_economy",
+  "icon": "eternal_cultivation:source_lotus_1",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "制作一座源莲，并放在你自己内世界岛上的坚实地面。所有等级合计上限为五座。更高等级需要更高境界。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一阶每 24,000 个运行中的游戏刻产出 1 颗绿源石：服务器正常速度下为 20 分钟。更高阶产出更多；各条目会列出各自速率。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "源莲会自动把收益记入你的个人服务器端余额。岛屿无需保持加载。收益按运行中的游戏时间计算，而不是太阳位置：睡觉与 /time 不能加速。单人世界关闭时不产出。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "若要替换一座，空手潜行右键它，并确保背包有空位。请取回自己种的植物；不要破坏受保护的岛屿。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "安装“时间瓶”模组时支持其加速效果。该模组不在本模组内，也不是必需依赖。只有被指定加速的已注册源莲会获得加速产出。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:source_lotus_1",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_lotus_10",
+      "eternal_output": "eternal_cultivation:source_lotus_10",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/source_lotus_1",
+      "eternal_output2": "eternal_cultivation:source_lotus_1"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:lotus_1)地根源莲$(/l)$(br2)$(l:eternal_cultivation:stones)源石的四种颜色$(/l)$(br2)$(l:eternal_cultivation:treasury)源宝库$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 pillar complete. \u0001",
+   "value": "\u0001 支柱已完成。\u0001"
+  },
+  {
+   "key": "Choose either remaining pillar. Your next group of stages is now supported.",
+   "value": "在剩余两根支柱中任选一根。后续一组阶数现已得到支持。"
+  },
+  {
+   "key": "Close your eyes... remain still and unharmed for 3 seconds.",
+   "value": "闭上眼睛……保持不动且不受伤害 3 秒。"
+  },
+  {
+   "key": "Combat cooldown: \u0001s remaining. Dealing or receiving damage restarts the 10-second timer.",
+   "value": "战斗冷却：还剩 \u0001 秒。造成或受到伤害会重置这 10 秒计时。"
+  },
+  {
+   "key": "Dismount before entering the Inner World.",
+   "value": "进入内世界前请先下坐骑。"
+  },
+  {
+   "key": "Finish your active cultivation trial before entering the Inner World.",
+   "value": "进入内世界前请先结束当前修炼试炼。"
+  },
+  {
+   "key": "Inner World dimension is unavailable. Restart after installing its datapack.",
+   "value": "内世界维度不可用。请安装其数据包后重启。"
+  },
+  {
+   "key": "Inner World entry interrupted. \u0001",
+   "value": "进入内世界被打断。\u0001"
+  },
+  {
+   "key": "No matching offering items in your main inventory.",
+   "value": "主背包中没有对应的供奉物品。"
+  },
+  {
+   "key": "No safe return point found. Clear your original arrival point or ask an administrator; you remain safe here.",
+   "value": "未找到安全返回点。请清理你原来的落点或询问管理员；你在此处仍然安全。"
+  },
+  {
+   "key": "Offering deposited safely. Remaining requirements are shown at the Worldheart.",
+   "value": "供奉已安全投入。剩余需求在世界之心处显示。"
+  },
+  {
+   "key": "Old unfinished Worldheart deposits returned to your inventory. Any remainder waits safely for space.",
+   "value": "旧有未完成的世界之心投入已退回背包。剩余部分会在有空间时安全保留。"
+  },
+  {
+   "key": "Stop gliding and land before entering the Inner World.",
+   "value": "进入内世界前请停止滑翔并落地。"
+  },
+  {
+   "key": "Worldheart level must be 0..33",
+   "value": "世界之心等级必须为 0..33"
+  },
+  {
+   "key": "Worldheart of \u0001 set to level \u0001 / 33.",
+   "value": "\u0001的世界之心已设为 \u0001 级 / 33。"
+  },
+  {
+   "key": "Worldheart set to level \u0001 / 33 (\u0001 growth). Terrain catches up quickly while you are inside; cultivation and existing blocks are preserved.",
+   "value": "世界之心已设为 \u0001 / 33 级（\u0001 成长）。你在其中时地形会快速追上；修为与既有方块保留。"
+  },
+  {
+   "key": "You are not grounded. Land and stop hovering before entering the Inner World.",
+   "value": "你未落地。进入内世界前请落地并停止悬浮。"
+  },
+  {
+   "key": "Your guardian encounter is still active. Inner World entry is locked.",
+   "value": "你的守护者战斗仍在进行。内世界入口已锁定。"
+  },
+  {
+   "key": "Your return point is obstructed. Trying the Overworld spawn.",
+   "value": "你的返回点被阻挡。正在尝试主世界出生点。"
+  },
+  {
+   "key": "All three pillars complete: fill Stage 9 and use your breakthrough pill.",
+   "value": "三根支柱已全部完成：填满第九阶并使用突破丹。"
+  },
+  {
+   "key": "Inner World entry interrupted: you moved, changed dimension, died or entered spectator mode. Try again while still and out of combat.",
+   "value": "进入内世界被打断：你移动了、切换维度、死亡或进入了旁观模式。请在静止且非战斗时重试。"
+  },
+  {
+   "key": "Spirit",
+   "value": "神魂"
+  },
+  {
+   "key": "Insight",
+   "value": "悟性"
+  }
+ ]
+}

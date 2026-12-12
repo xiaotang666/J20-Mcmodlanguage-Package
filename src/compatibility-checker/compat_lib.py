@@ -5,9 +5,8 @@
 - manifest 字段：schema_version / latest.version / latest.packages /
   packages[].mc_version / loader / asset_name / release_url / md5 / size
 - 版本号格式：YYYY.MM.DD-NNN
-- Release 资产命名：pack-{mc_version}-{content}.zip（forge|fabric；forge/neoforge 共用 forge 资产）/ vp-modules-{mc_version}.zip
+- Release 资产命名：pack-{mc_version}-{content}.zip（forge|fabric；forge/neoforge 共用 forge 资产）/ asm-data-{mc_version}.zip
 - 资源包内部结构：pack.mcmeta + assets/<ns>/lang/zh_cn.*
-- VP 包内部结构：vaultpatcher/modules/*.json
 """
 from __future__ import annotations
 
@@ -18,7 +17,7 @@ from pathlib import Path
 
 VERSION_RE = re.compile(r"^\d{4}\.\d{2}\.\d{2}-\d{3}$")
 ASSET_RE = re.compile(r"^pack-\d+\.\d+(?:\.\d+)?-(forge|fabric|neoforge)\.zip$")
-VP_ASSET_RE = re.compile(r"^vp-modules-\d+\.\d+(?:\.\d+)?\.zip$")
+ASM_ASSET_RE = re.compile(r"^asm-data-\d+\.\d+(?:\.\d+)?\.zip$")
 LOADERS = {"forge", "fabric", "neoforge"}
 MD5_RE = re.compile(r"^[0-9a-f]{32}$")
 FROZEN_MANIFEST_FIELDS = ("schema_version",)
@@ -57,16 +56,16 @@ def check_manifest(data: dict) -> list[str]:
             errors.append(f"packages[{i}].size 必须是整数（字节数）")
         if "release_url" in p and not str(p["release_url"]).startswith("https://"):
             errors.append(f"packages[{i}].release_url 必须可直接下载（https）")
-    for i, p in enumerate(latest.get("vp_packages", []) or []):
-        if "asset_name" in p and not VP_ASSET_RE.match(str(p["asset_name"])):
-            errors.append(f"vp_packages[{i}].asset_name 不符合 vp-modules-{{mc_version}}.zip：{p['asset_name']}")
+    for i, p in enumerate(latest.get("asm_packages", []) or []):
+        if "asset_name" in p and not ASM_ASSET_RE.match(str(p["asset_name"])):
+            errors.append(f"asm_packages[{i}].asset_name 不符合 asm-data-{{mc_version}}.zip：{p['asset_name']}")
     return errors
 
 
 def check_asset_names(build_dir: Path) -> list[str]:
     errors = []
     for f in sorted(build_dir.glob("*.zip")):
-        if not (ASSET_RE.match(f.name) or VP_ASSET_RE.match(f.name)):
+        if not (ASSET_RE.match(f.name) or ASM_ASSET_RE.match(f.name)):
             errors.append(f"构建资产命名不合规：{f.name}")
     return errors
 
@@ -75,7 +74,7 @@ def check_md5(manifest: dict, build_dir: Path) -> list[str]:
     import hashlib
     errors = []
     for p in (manifest.get("latest", {}).get("packages", []) or []) + \
-             (manifest.get("latest", {}).get("vp_packages", []) or []):
+             (manifest.get("latest", {}).get("asm_packages", []) or []):
         f = build_dir / p.get("asset_name", "")
         if not f.exists():
             errors.append(f"manifest 引用的资产不存在：{p.get('asset_name')}")
@@ -99,18 +98,7 @@ def check_pack_zip_structure(path: Path) -> list[str]:
     return errors
 
 
-def check_vp_zip_structure(path: Path) -> list[str]:
-    errors = []
-    with zipfile.ZipFile(path) as zf:
-        for n in zf.namelist():
-            parts = n.replace("\\", "/").split("/")
-            if n.startswith("/") or "\\" in n or ".." in parts or (len(parts) > 1 and ":" in parts[0]):
-                errors.append(f"{path.name}: VP 包含路径穿越/绝对路径 {n}")
-                continue
-            tail = n[len("vaultpatcher/modules/"):] if n.startswith("vaultpatcher/modules/") else None
-            if tail is None or not tail.endswith(".json") or "/" in tail or tail == ".json":
-                errors.append(f"{path.name}: VP 包内非法路径 {n}（只允许 vaultpatcher/modules/<模块名>.json 一层）")
-    return errors
+
 
 
 def check_pack_format(projects_dir: Path, pack_config: dict) -> list[str]:
@@ -181,55 +169,4 @@ def check_pack_format(projects_dir: Path, pack_config: dict) -> list[str]:
     return errors
 
 
-def check_vp_modules(vaultpatcher_dir: Path) -> list[str]:
-    """源侧校验：通用层 modules/*.json 与版本差异层 modules/<版本组>/*.json 都逐个校验；
-    版本目录只允许一层且命名须为版本组（NN.NN），更深层嵌套判非法。"""
-    errors = []
-    modules_root = vaultpatcher_dir / "modules"
-    modules: list[Path] = []
-    if modules_root.is_dir():
-        modules.extend(sorted(modules_root.glob("*.json")))
-        for d in sorted(p for p in modules_root.iterdir() if p.is_dir()):
-            if not re.match(r"^\d+\.\d+$", d.name):
-                errors.append(f"modules/{d.name}: 版本目录命名非法（应为版本组如 1.21）")
-                continue
-            modules.extend(sorted(d.glob("*.json")))
-            for stray in d.rglob("*"):
-                if stray.is_file() and stray.suffix == ".json" and stray.parent != d:
-                    errors.append(f"modules/{d.name}/…/{stray.name}: 嵌套过深（版本层只允许一层）")
-    for m in modules:
-        try:
-            data = json.loads(m.read_text(encoding="utf-8"))
-        except ValueError as e:
-            errors.append(f"{m.name}: JSON 非法 {e}")
-            continue
-        if not isinstance(data, list) or not data:
-            errors.append(f"{m.name}: VP 模块应为非空数组")
-            continue
-        head = data[0]
-        for field in ("name", "authors", "mods"):
-            if field not in head:
-                errors.append(f"{m.name}: 模块头缺少字段 {field}")
-        meta = head.get("_meta") if isinstance(head, dict) else None
-        if not isinstance(meta, dict) or not meta.get("last_verified"):
-            errors.append(f"{m.name}: 缺少 _meta.last_verified（入库强制：最近一次反编译核对日期）")
-        if len(data) < 2:
-            errors.append(f"{m.name}: 缺少 target_classes/pairs 补丁体")
-            continue
-        for i, entry in enumerate(data[1:], 1):
-            if not isinstance(entry, dict) or "target_classes" not in entry or "pairs" not in entry:
-                errors.append(f"{m.name}: 补丁体 #{i} 缺少 target_classes/pairs")
-                continue
-            # VP 1.5.3 源码 Pairs.readJson 强制数组形态：[{"key":..,"value":..}]
-            # （对象形态 {"原文":"译文"} 会使 VP 加载模块时抛 IllegalStateException）
-            pairs = entry["pairs"]
-            if not isinstance(pairs, list):
-                errors.append(f"{m.name}: 补丁体 #{i} pairs 必须是数组 [{{\"key\":..,\"value\":..}}]，"
-                              f"当前为 {type(pairs).__name__}（VP 1.5.3 不接受对象形态）")
-                continue
-            for j, pair in enumerate(pairs):
-                if not isinstance(pair, dict) or not any(k in pair for k in ("key", "k")) \
-                        or not any(k in pair for k in ("value", "v")):
-                    errors.append(f"{m.name}: 补丁体 #{i} pairs[{j}] 必须是含 key/value 的对象")
-                    break
-    return errors
+

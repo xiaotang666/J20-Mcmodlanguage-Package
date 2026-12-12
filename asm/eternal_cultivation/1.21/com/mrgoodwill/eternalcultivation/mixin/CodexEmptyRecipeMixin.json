@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "No crafting recipe in this world. Check this entry, your quests, sect shop or JEI for the available acquisition route.",
+   "value": "此世界没有制作配方。查看本条目、任务、宗门商店或 JEI 了解可用的获取途径。"
+  },
+  {
+   "key": "Acquisition",
+   "value": "获取方式"
+  }
+ ]
+}

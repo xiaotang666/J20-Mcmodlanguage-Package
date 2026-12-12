@@ -1,0 +1,41 @@
+{
+  "name": "气海丹液",
+  "category": "eternal_cultivation:herbal_compendium",
+  "icon": "eternal_cultivation:sea_of_qi_elixir",
+  "sortnum": 80,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "传说丹液。$(br2)恢复 360 点真气 $(br) 给予 420 点修为 $(br) +120 永久真气上限 $(br) +3 永久真气回复/秒"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修为与当前真气都会在你当前的上限处封顶。服用丹药不会绕过世界之心的门槛或突破丹的要求。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每种物品的永久加成对每位玩家只生效一次。每次服用仍会恢复所列真气并给予修为，直到你的当前上限。若配方需要，请留一些备用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "独立游玩源交易所：4 颗红源石换 1 份。解锁：武帝境界。可在制作页查看其他配方途径。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:sea_of_qi_elixir",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/sea_of_qi_elixir",
+      "eternal_output": "eternal_cultivation:sea_of_qi_elixir",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

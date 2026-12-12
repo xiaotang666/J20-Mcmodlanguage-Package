@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "correct weapon",
+   "value": "正确的武器"
+  },
+  {
+   "key": "saber, cleaver, machete, or axe",
+   "value": "刀、阔刀、砍刀或斧"
+  },
+  {
+   "key": "spear or trident",
+   "value": "枪或三叉戟"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "与世界种子共鸣",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:worldseed_vessel_0",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "为当前境界根基制作对应的容器。副手只放一个。在提示或根基条目指定的维度中冥想，需真气充足且境界达标。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每秒钟的有效冥想都会推进该容器自身的进度。进度保存在物品上，并显示在其悬停条中。中断不需要换新容器重来。种子与容器不可堆叠。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "完成后空容器会变成共鸣世界种子。完成一套根基需要三枚独立种子：体魄一枚、神魂一枚、悟性一枚。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "第一枚容器在主世界需要 30 秒，共鸣期间每秒消耗 1 点真气。之后的容器耗时更久，可能需要下界、末地或碎脉界。内世界不能替代指定维度。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_0",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/worldseed_vessel_0",
+      "eternal_output": "eternal_cultivation:worldseed_vessel_0",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:seed_0)地根根基$(/l)$(br2)$(l:eternal_cultivation:meditation)冥想与真气$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)"
+    }
+  ]
+}

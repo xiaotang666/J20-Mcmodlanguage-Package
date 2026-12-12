@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Visual path too large",
+   "value": "外观道途过长"
+  },
+  {
+   "key": "Invalid visual path size",
+   "value": "外观道途长度无效"
+  }
+ ]
+}

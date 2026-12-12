@@ -1,0 +1,35 @@
+{
+  "name": "加成与专精",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:worldheart",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "随着心之成长，世界之心的供奉会提升你的持久修炼属性与功法威力。请在修炼界面查看合并后的总数值，不要只按境界等级估算。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在完成第一套根基后，在世界之心附近选择一种专精：体魄、神魂或悟性。同时只能激活一种专精。该专精与“必须完成三根供奉支柱”的要求是分开的。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "体魄偏重韧性。神魂偏重真气资源。悟性偏重功法效率。世界之心界面会显示当前数值。在非战斗状态下于心之旁切换专精；冷却 60 秒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "最终景致不只需要一座大岛：完成全部 33 级世界之心、达到武神第九阶，并完成你所在道途的成仙奖励。你的最终形态会记录你的个人成就。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldheart",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:immortals)仙界$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "试炼准备",
+  "category": "eternal_cultivation:cultivation",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "准备一块平整、清空、宽 25 格的训练场地。补满生命与真气，并在开始前阅读丹药的警告。进行中的试炼会限制移动与逃离。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "武宗：撑过六次被标记的雷击。在每道橙色圈落地前离开。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "武皇：撑过 30 秒的淬脉伤害。它无法躲避。治疗、回复、吸收与防御很重要；不要求攻击或阵法。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "武神：在躲避雷击与跳过低位地波的同时击败三只心魔。装备一门主动修炼攻击，并准备好维持真气。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "丹药试炼开始后，失败、死亡、取消与退出登录都会损失该丹药。修为会被保留。指南书不会暂停多人服务器，因此请在开战前阅读完毕。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:breakthrough)阶与突破丹$(/l)$(br2)$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:ascension)飞升台$(/l)"
+    }
+  ]
+}

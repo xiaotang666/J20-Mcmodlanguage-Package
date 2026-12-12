@@ -1,0 +1,40 @@
+{
+ "pairs": [
+  {
+   "key": "Finish your active trial before traveling.",
+   "value": "出行前请先结束当前试炼。"
+  },
+  {
+   "key": "Martial God required. Right-click to enter the Immortal Realm.",
+   "value": "需要武帝境界。右键进入仙界。"
+  },
+  {
+   "key": "No safe surface landing was found. Keep the seal and try from another location.",
+   "value": "未找到安全的地面落点。请保留符，换个位置再试。"
+  },
+  {
+   "key": "Only a Martial God can cross into the Immortal Realm.",
+   "value": "只有武帝才能踏入仙界。"
+  },
+  {
+   "key": "Reusable. Keep it with you.",
+   "value": "可重复使用。请随身携带。"
+  },
+  {
+   "key": "The destination is unavailable; your seal was not consumed.",
+   "value": "目的地不可用；你的符未被消耗。"
+  },
+  {
+   "key": "Use again there to return to a safe surface near your departure.",
+   "value": "在那里再次使用即可返回你出发点附近的安全地面。"
+  },
+  {
+   "key": "Welcome to the Immortal Realm. Use the seal again to return. Beware: immortals of the opposing sect attack on sight.",
+   "value": "欢迎来到仙界。再使用一次符即可返回。注意：对立宗门的仙人一见即攻。"
+  },
+  {
+   "key": "You return from the Immortal Realm.",
+   "value": "你从仙界归来。"
+  }
+ ]
+}

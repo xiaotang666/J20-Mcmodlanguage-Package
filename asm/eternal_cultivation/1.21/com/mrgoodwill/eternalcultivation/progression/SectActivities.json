@@ -1,0 +1,80 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001: \u0001 \u0001 + \u0001 \u0001. Submit both for 12 merit; ingredients are consumed. Sneak-right-click the desk to submit.",
+   "value": "\u0001：\u0001 \u0001 + \u0001 \u0001。两样都交付可得 12 功勋；材料会被消耗。潜行右键书桌即可提交。"
+  },
+  {
+   "key": "Blood-Iron Tempering Bath",
+   "value": "血铁淬体汤"
+  },
+  {
+   "key": "Cloudstep Recovery Draught",
+   "value": "踏云回元汤"
+  },
+  {
+   "key": "Crimson Furnace Decoction",
+   "value": "赤炉汤"
+  },
+  {
+   "key": "Disciples' Meridian Restorative",
+   "value": "弟子通脉汤"
+  },
+  {
+   "key": "Eclipse Foundation Decoction",
+   "value": "蚀基汤"
+  },
+  {
+   "key": "Eclipse Meridian Stabilizer",
+   "value": "蚀脉稳灵汤"
+  },
+  {
+   "key": "Finish the current fight before submitting a commission.",
+   "value": "提交委托前请先结束当前战斗。"
+  },
+  {
+   "key": "Foundation Strengthening Tonic",
+   "value": "固本培元汤"
+  },
+  {
+   "key": "Furnace-Heart Stabilizer",
+   "value": "炉心稳灵汤"
+  },
+  {
+   "key": "Iron Meridian Tempering Bath",
+   "value": "铁脉淬体汤"
+  },
+  {
+   "key": "Jade Marrow Tonic",
+   "value": "玉髓汤"
+  },
+  {
+   "key": "Jade-Bone Recovery Brew",
+   "value": "玉骨回元汤"
+  },
+  {
+   "key": "Keep the full commission in your main inventory. Nothing was consumed.",
+   "value": "请把整份委托材料放在主背包中。未消耗任何东西。"
+  },
+  {
+   "key": "Moonlit Meridian Wash",
+   "value": "月华洗脉汤"
+  },
+  {
+   "key": "Pledge to this sect before taking its training or alchemy commissions.",
+   "value": "请先加入本门，再接取其演武或炼丹委托。"
+  },
+  {
+   "key": "Service completed: +\u0001 sect merit. This service will be ready again in five minutes.",
+   "value": "服务完成：+\u0001 宗门功勋。该服务将在五分钟后再次就绪。"
+  },
+  {
+   "key": "Stand beside your sect instructor to use this service.",
+   "value": "站在你的宗门教习旁边才能使用此服务。"
+  },
+  {
+   "key": "This service is resting: \u0001 seconds. Rewards have a five-minute in-world cooldown, not a daily limit.",
+   "value": "此服务正在休整：\u0001 秒。奖励有五分钟的游戏内冷却，不是每日上限。"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Sect block outside bounds: \u0001,\u0001,\u0001",
+   "value": "宗门结构超出边界：\u0001,\u0001,\u0001"
+  },
+  {
+   "key": "Unanchored sect lantern: \u0001",
+   "value": "未锚定的宗门灯笼：\u0001"
+  }
+ ]
+}

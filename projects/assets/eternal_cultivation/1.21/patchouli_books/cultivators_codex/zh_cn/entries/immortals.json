@@ -1,0 +1,61 @@
+{
+  "name": "仙界",
+  "category": "eternal_cultivation:exploration",
+  "icon": "eternal_cultivation:immortal_ascension_seal",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "武神可使用仙界界符进入。它可重复使用：保留它，在彼处再次使用即可返回。该界域中有漂浮的宗门岛屿、弟子、长老与掌门。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你在凡间的宗门誓言决定阵营。正道修士无法伤害正道仙人；魔道仙人会攻击他们。魔道修士可攻击任一阵营，正道仙人对他们敌对。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "正道：以武神身份亲手击败 12 名魔道仙人，并在仙界累计冥想 300 秒。冥想不必一次完成。请在饮用仙丹前完成这些要求。其永久“仙体”加成"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不会叠加。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "魔道：亲手击败天莲与赤蚀两位掌门。他们的战利品会被计入创造模式修炼书的制作进度。仅交易战利品不能绕过个人击杀要求。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "右键友好的仙人可查看你的进度。最终的世界之心形态还需要完整成长的心与武神第九阶。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:immortal_ascension_seal",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/immortal_ascension_seal",
+      "eternal_output": "eternal_cultivation:immortal_ascension_seal",
+      "title": "飞仙符"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/creative_cultivation_book",
+      "eternal_output": "eternal_cultivation:creative_cultivation_book",
+      "title": "修炼书"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:immortal_elixir",
+      "eternal_output": "eternal_cultivation:immortal_elixir",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:sects)选择誓言$(/l)$(br2)$(l:eternal_cultivation:focus)加成与专精$(/l)$(br2)$(l:eternal_cultivation:ascension)飞升台$(/l)"
+    }
+  ]
+}

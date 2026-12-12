@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {
+   "key": "Spirit",
+   "value": "灵品"
+  },
+  {
+   "key": "Mortal",
+   "value": "凡品"
+  },
+  {
+   "key": "Earth",
+   "value": "地品"
+  },
+  {
+   "key": "Heaven",
+   "value": "天品"
+  },
+  {
+   "key": "Sovereign",
+   "value": "圣品"
+  },
+  {
+   "key": "Divine",
+   "value": "神品"
+  }
+ ]
+}

@@ -1,0 +1,812 @@
+{
+ "pairs": [
+  {
+   "key": "A beginner formation that links three simple talismans into a stable cultivation field.",
+   "value": "入门阵法，以三张简符连成稳定的修炼阵场。"
+  },
+  {
+   "key": "A direct fist art that concentrates physical strength into a single compact impact.",
+   "value": "直截的拳法，将身体力量聚于一记紧凑的冲击。"
+  },
+  {
+   "key": "A narrow palm strike carried by jade leaves. No sect required.",
+   "value": "由玉叶承载的窄幅掌击。无需宗门。"
+  },
+  {
+   "key": "A practical entry-level tempering sequence that strengthens the skeleton and surrounding muscles.",
+   "value": "实用的入门淬体法门，强化骨骼与周身肌肉。"
+  },
+  {
+   "key": "A second independent defensive formation refracts hostile force back along its original path.",
+   "value": "第二重独立防御阵法，将敌力沿原路折射回去。"
+  },
+  {
+   "key": "A small, close-range burst of Ki. No sect required.",
+   "value": "小范围、近距离的真气爆发。无需宗门。"
+  },
+  {
+   "key": "A steady breathing cycle that guides ambient Ki through newly opened meridians.",
+   "value": "稳定的呼吸循环，引导天地真气穿过新开的经脉。"
+  },
+  {
+   "key": "A sworn guardian's meridians bear the weight of a mountain without yielding.",
+   "value": "立誓护道者的经脉能承受山岳之重而不屈。"
+  },
+  {
+   "key": "A veteran of the Crimson Eclipse tempers every strike with abyssal marrow.",
+   "value": "赤蚀宗的老手以幽髓淬炼每一次攻击。"
+  },
+  {
+   "key": "A warm and steady breathing method that keeps newly opened meridians active.",
+   "value": "温热而平稳的吐纳法，让新开的经脉保持通畅。"
+  },
+  {
+   "key": "Active [C] • Requires a saber/heavy blade • 240 Ki • 9 sec cooldown • 220 base damage • 28 block cleave • 6 block impact",
+   "value": "主动 [C] • 需要刀/重刃 • 240 真气 • 9 秒冷却 • 220 基础伤害 • 28 格劈砍 • 6 格冲击"
+  },
+  {
+   "key": "Active [C] • Requires a spear/trident • 300 Ki • 10 sec cooldown • 260 base damage • 32 block piercing dragon • 5 block impact",
+   "value": "主动 [C] • 需要枪/三叉戟 • 300 真气 • 10 秒冷却 • 260 基础伤害 • 32 格贯龙 • 5 格冲击"
+  },
+  {
+   "key": "Active [C] • Requires a sword • 420 Ki • 14 sec cooldown • 280 base damage • 48 block aimed range • Seven spectral swords • 7 block impact",
+   "value": "主动 [C] • 需要剑 • 420 真气 • 14 秒冷却 • 280 基础伤害 • 48 格瞄准距离 • 七柄虚剑 • 7 格冲击"
+  },
+  {
+   "key": "Active [C] • Requires a sword • 80 Ki • 4 sec cooldown • 115 base damage • 9 block three-slash cone",
+   "value": "主动 [C] • 需要剑 • 80 真气 • 4 秒冷却 • 115 基础伤害 • 9 格三连斩锥形"
+  },
+  {
+   "key": "Active [X] • 1000 Ki • 30 sec cooldown • 1000 base damage • 160 block aimed range • 50 block judgment radius • 25% center bonus • Power 20 block-breaking explosion",
+   "value": "主动 [X] • 1000 真气 • 30 秒冷却 • 1000 基础伤害 • 160 格瞄准距离 • 50 格裁决半径 • 中心加成 25% • 力量 20 破块爆炸"
+  },
+  {
+   "key": "Active [X] • 260 Ki • 12 sec cooldown • 160 base damage • 6 block suppression radius • Slowness III and Weakness II for 4 sec • No block damage",
+   "value": "主动 [X] • 260 真气 • 12 秒冷却 • 160 基础伤害 • 6 格压制半径 • 缓慢 III 与虚弱 II 持续 4 秒 • 不破坏方块"
+  },
+  {
+   "key": "Active [X] • 50 Ki • 3 sec cooldown • 24 base damage • 7 block cone • Slowness II for 2.5 sec • Strong knockback",
+   "value": "主动 [X] • 50 真气 • 3 秒冷却 • 24 基础伤害 • 7 格锥形 • 缓慢 II 持续 2.5 秒 • 强击退"
+  },
+  {
+   "key": "Active [Z] • 180 Ki • 8 sec cooldown • 110 base damage • 14 block shockwave • 3.5 block impact burst • No block damage",
+   "value": "主动 [Z] • 180 真气 • 8 秒冷却 • 110 基础伤害 • 14 格冲击波 • 3.5 格冲击爆发 • 不破坏方块"
+  },
+  {
+   "key": "Active [Z] • 25 Ki • 1.5 sec cooldown • 14 base damage • 4.5 block range • Heavy knockback",
+   "value": "主动 [Z] • 25 真气 • 1.5 秒冷却 • 14 基础伤害 • 4.5 格距离 • 强击退"
+  },
+  {
+   "key": "Active [Z] • 900 Ki • 25 sec cooldown • 360 base damage • 24 block divine shockwave • 8 block final detonation • No block damage",
+   "value": "主动 [Z] • 900 真气 • 25 秒冷却 • 360 基础伤害 • 24 格神威冲击波 • 8 格最终引爆 • 不破坏方块"
+  },
+  {
+   "key": "All incoming damage -15%",
+   "value": "所有受到伤害 -15%"
+  },
+  {
+   "key": "All outgoing attack damage +15%",
+   "value": "所有输出攻击伤害 +15%"
+  },
+  {
+   "key": "All outgoing attack damage +25%",
+   "value": "所有输出攻击伤害 +25%"
+  },
+  {
+   "key": "All technique cooldowns -10%",
+   "value": "所有功法冷却 -10%"
+  },
+  {
+   "key": "All technique cooldowns -20%",
+   "value": "所有功法冷却 -20%"
+  },
+  {
+   "key": "An abyssal palm descends upon the aimed point, concentrating greater power into a smaller region than Heavenly Judgment.",
+   "value": "幽暗巨掌自瞄准点落下，比天罚掌更集中、范围更小，威力却更大。"
+  },
+  {
+   "key": "An automatic mirrored ward catches a complete strike and returns its force to the attacker.",
+   "value": "自动张开的镜像护幕接下一次完整攻击，并把力量还给攻击者。"
+  },
+  {
+   "key": "An unceasing inner tide restores Ki even when its master is not meditating.",
+   "value": "不息的内潮，即使主人不在冥想也能回复真气。"
+  },
+  {
+   "key": "Anchors the cultivator's body with mountain essence so hostile force disperses before reaching the organs.",
+   "value": "以山岳之精稳固身躯，使外来之力在触及脏腑前散去。"
+  },
+  {
+   "key": "Arranges sword intent according to seven stellar positions and attacks from shifting angles.",
+   "value": "依七星方位布下剑意，自变换的角度发起攻击。"
+  },
+  {
+   "key": "Attack and entity interaction range +3 blocks",
+   "value": "攻击与实体交互距离 +3 格"
+  },
+  {
+   "key": "Automatically absorbs one full damage instance • 5 sec cooldown",
+   "value": "自动吸收一次完整伤害 • 5 秒冷却"
+  },
+  {
+   "key": "Automatically negates and reflects one full damage instance • 10 sec cooldown",
+   "value": "自动抵消并反弹一次完整伤害 • 10 秒冷却"
+  },
+  {
+   "key": "Automatically negates and reflects one full damage instance • Independent 10 sec cooldown",
+   "value": "自动抵消并反弹一次完整伤害 • 独立 10 秒冷却"
+  },
+  {
+   "key": "Azure Dragon Spear Art",
+   "value": "青龙枪术"
+  },
+  {
+   "key": "Basic Qi Circulation",
+   "value": "基础运气法"
+  },
+  {
+   "key": "Block interaction range +4 blocks",
+   "value": "方块交互距离 +4 格"
+  },
+  {
+   "key": "Blood Moon Circulation",
+   "value": "血月周天诀"
+  },
+  {
+   "key": "Breathe freely on Stellaris planets and in space • No suit oxygen consumption or oxygen damage",
+   "value": "可在 Stellaris 星球与太空中自由呼吸 • 不消耗宇航服氧气、不受缺氧伤害"
+  },
+  {
+   "key": "Breathe slowly and let your Ki settle into a gentle stream. A good first art for a wandering cultivator.",
+   "value": "缓缓呼吸，让真气汇成细流。适合游历修士的第一门功法。"
+  },
+  {
+   "key": "Builds overwhelming momentum into a single descending saber strike.",
+   "value": "蓄起压倒性的势，化作一记自上而下的斩击。"
+  },
+  {
+   "key": "Calms distracting thoughts and protects the cultivator from losing control while training.",
+   "value": "平息纷杂的念头，使修士在修炼中不致失控。"
+  },
+  {
+   "key": "Combines spiralling thrusts with a dragon-shaped current of piercing Ki.",
+   "value": "将旋绕的突刺与龙形贯体真气合为一击。"
+  },
+  {
+   "key": "Commands five crimson sabers in a circling execution volley, overwhelming foes with concentrated demonic intent.",
+   "value": "御使五柄赤刀轮转斩出，以凝聚的魔意压垮群敌。"
+  },
+  {
+   "key": "Complete fire and lava immunity • Removes burning and the fire screen overlay",
+   "value": "完全免疫火焰与熔岩 • 移除燃烧状态与火焰遮挡画面"
+  },
+  {
+   "key": "Complete immunity to Vampirism sunlight damage and its harmful side effects",
+   "value": "完全免疫血族的阳光伤害及其有害副作用"
+  },
+  {
+   "key": "Compresses Ki around the fist until the release produces a destructive forward shockwave.",
+   "value": "将真气压缩在拳周，释放时化作破坏性的前向冲击波。"
+  },
+  {
+   "key": "Compresses the pause between one breath and the next, accelerating recovery after every technique.",
+   "value": "压缩一呼一吸之间的停顿，使每次功法后的恢复更快。"
+  },
+  {
+   "key": "Condenses a crimson demonic avatar into a colossal fist. Its impact erupts into a crushing blast.",
+   "value": "把赤色魔相凝成巨拳。落点爆开，化为碾压性的爆风。"
+  },
+  {
+   "key": "Condenses the power of all ten directions into a colossal divine fist that tears through armies before detonating at its final point.",
+   "value": "汇聚十方之力，凝成一记巨神拳，撕穿军阵后在终点炸开。"
+  },
+  {
+   "key": "Creative flight • Upkeep 8 Ki/sec while flying",
+   "value": "创造飞行 • 飞行时每秒维持 8 真气"
+  },
+  {
+   "key": "Cultivation speed +10% • Two spirit koi swim around you while cultivating",
+   "value": "修炼速度 +10% • 修炼时两条灵鲤绕身游动"
+  },
+  {
+   "key": "Cultivation speed +100%",
+   "value": "修炼速度 +100%"
+  },
+  {
+   "key": "Cultivation speed +15%",
+   "value": "修炼速度 +15%"
+  },
+  {
+   "key": "Cultivation speed +15% • Damage reduction +5%",
+   "value": "修炼速度 +15% • 伤害减免 +5%"
+  },
+  {
+   "key": "Cultivation speed +25%",
+   "value": "修炼速度 +25%"
+  },
+  {
+   "key": "Cultivation speed +40%",
+   "value": "修炼速度 +40%"
+  },
+  {
+   "key": "Cultivation speed +55%",
+   "value": "修炼速度 +55%"
+  },
+  {
+   "key": "Cultivation speed x1.60",
+   "value": "修炼速度 ×1.60"
+  },
+  {
+   "key": "Cycles Ki through nine increasingly compressed revolutions before storing it in the core.",
+   "value": "让真气经历九重愈发压缩的周天，再存入核心。"
+  },
+  {
+   "key": "Cycles water-aspected Ki through the lungs and skin, letting the cultivator draw breath beneath any body of water.",
+   "value": "引导水属真气经肺与肌肤循环，使修士能在任何水体下呼吸。"
+  },
+  {
+   "key": "Damage reduction +5% • Maximum health +8%",
+   "value": "伤害减免 +5% • 最大生命 +8%"
+  },
+  {
+   "key": "Damage reduction +8%",
+   "value": "伤害减免 +8%"
+  },
+  {
+   "key": "Defense +10% • Maximum health +5%",
+   "value": "防御 +10% • 最大生命 +5%"
+  },
+  {
+   "key": "Defense +35% • Maximum health +25% • Knockback resistance +20%",
+   "value": "防御 +35% • 最大生命 +25% • 抗击退 +20%"
+  },
+  {
+   "key": "Defense +4% • Knockback resistance +8% • Mossy stones while cultivating",
+   "value": "防御 +4% • 抗击退 +8% • 修炼时周围出现苔石"
+  },
+  {
+   "key": "Demonic divine fist",
+   "value": "魔道神拳"
+  },
+  {
+   "key": "Demonic divine palm",
+   "value": "魔道神掌"
+  },
+  {
+   "key": "Demonic divine saber",
+   "value": "魔道神刀"
+  },
+  {
+   "key": "Divine Grade",
+   "value": "神品"
+  },
+  {
+   "key": "Draws loose spiritual energy toward the cultivator and refines it before circulation.",
+   "value": "将散逸的灵气引向修士，炼化后再行周天。"
+  },
+  {
+   "key": "Earth Grade",
+   "value": "地品"
+  },
+  {
+   "key": "Eight Trigrams Spirit Formation",
+   "value": "八卦灵阵"
+  },
+  {
+   "key": "Extends spiritual intent beyond the fingertips so distant mechanisms and blocks may be handled as though they were close.",
+   "value": "将灵识延伸出指尖，使远处的机关与方块如同近在眼前般操作。"
+  },
+  {
+   "key": "Firefly Fist",
+   "value": "流萤拳"
+  },
+  {
+   "key": "Flowing Water Palm",
+   "value": "流水掌"
+  },
+  {
+   "key": "Formation cultivation speed +50% • Formation damage reduction +20%",
+   "value": "阵法修炼速度 +50% • 阵法伤害减免 +20%"
+  },
+  {
+   "key": "Forms an enormous palm seal that suppresses targets beneath condensed spatial pressure.",
+   "value": "结成巨大掌印，以凝缩的空间压力镇压其下目标。"
+  },
+  {
+   "key": "Full passive Ki regeneration outside meditation",
+   "value": "非冥想状态下也保持满额被动真气回复"
+  },
+  {
+   "key": "Gather a handful of warm lights and send them forward with a punch. A travelling cultivator's first fighting art.",
+   "value": "聚起一把温暖的光点，随拳送出。游历修士的第一门战斗功法。"
+  },
+  {
+   "key": "Great Void Palm",
+   "value": "大虚掌"
+  },
+  {
+   "key": "Guides Ki through four deep reservoirs before returning it to the dantian in a single tide.",
+   "value": "引导真气穿过四重深潭，再一次潮涌送回丹田。"
+  },
+  {
+   "key": "Hardens skin and muscle by repeatedly forcing thin streams of Ki through the body.",
+   "value": "反复以细流真气冲刷周身，使肌肤与筋肉逐渐坚硬。"
+  },
+  {
+   "key": "Heaven Grade",
+   "value": "天品"
+  },
+  {
+   "key": "Heaven-Shattering Fist",
+   "value": "碎天拳"
+  },
+  {
+   "key": "Heavenly Demon God Fist",
+   "value": "天魔拳"
+  },
+  {
+   "key": "Heavenly Demon God Palm",
+   "value": "天魔掌"
+  },
+  {
+   "key": "Heavenly Demon God Saber",
+   "value": "天魔刀"
+  },
+  {
+   "key": "Heavenly Judgment Palm",
+   "value": "天罚掌"
+  },
+  {
+   "key": "Heavenly Mirror Mind",
+   "value": "天镜心典"
+  },
+  {
+   "key": "Indestructible Golden Body",
+   "value": "不坏金身"
+  },
+  {
+   "key": "Iron Skin Tempering Art",
+   "value": "铁肤淬体术"
+  },
+  {
+   "key": "Jade Heart Circulation",
+   "value": "玉心周天诀"
+  },
+  {
+   "key": "Keep a small light in your mind. It helps you gather your Ki, even without a sect to guide you.",
+   "value": "心中留一点微光。即使没有宗门指引，它也能帮你聚气。"
+  },
+  {
+   "key": "Keeps the cultivator's meridians circulating even outside meditation, continuously restoring spent Ki.",
+   "value": "即使不在冥想，也让修士的经脉持续运转，不断回复消耗的真气。"
+  },
+  {
+   "key": "Ki regeneration +1/sec • Harmful-effect duration -8%",
+   "value": "真气回复 +1/秒 • 负面效果时长 -8%"
+  },
+  {
+   "key": "Ki regeneration +2/sec • Mind resistance +15%",
+   "value": "真气回复 +2/秒 • 心神抗性 +15%"
+  },
+  {
+   "key": "Ki regeneration +6/sec • Mind resistance +45% • Perception +25%",
+   "value": "真气回复 +6/秒 • 心神抗性 +45% • 感知 +25%"
+  },
+  {
+   "key": "Ki-powered flight (8 Ki/sec)",
+   "value": "御气飞行（每秒 8 真气）"
+  },
+  {
+   "key": "Learn to land softly and move with a lighter step. This won't let you fly, but your knees will thank you.",
+   "value": "学会落地轻缓、脚步轻灵。这不能让你飞，但你的膝盖会感谢你。"
+  },
+  {
+   "key": "Links three sword strikes into one continuous flow: opening, severing, and finishing.",
+   "value": "三记剑势连为一气：起手、断势、收招。"
+  },
+  {
+   "key": "Marks the exact point in the cultivator's sight and calls down a colossal golden palm that judges the entire surrounding region.",
+   "value": "标定修士视线中的精确一点，召下巨金掌裁决周围整片区域。"
+  },
+  {
+   "key": "Maximum Ki +10% • Magic and soul damage reduction +8%",
+   "value": "真气上限 +10% • 魔法与灵魂伤害减免 +8%"
+  },
+  {
+   "key": "Maximum Ki +20% • Soul resistance +15%",
+   "value": "真气上限 +20% • 灵魂抗性 +15%"
+  },
+  {
+   "key": "Maximum Ki +75% • Soul resistance +50% • Ki regeneration +10/sec",
+   "value": "真气上限 +75% • 灵魂抗性 +50% • 真气回复 +10/秒"
+  },
+  {
+   "key": "Maximum Ki +8% • Ki regeneration +1/sec • Floating lanterns while cultivating",
+   "value": "真气上限 +8% • 真气回复 +1/秒 • 修炼时浮现灯笼"
+  },
+  {
+   "key": "Mortal Grade",
+   "value": "凡品"
+  },
+  {
+   "key": "Mountain Root Body",
+   "value": "山根体"
+  },
+  {
+   "key": "Mountain-Cleaving Saber",
+   "value": "开山刀"
+  },
+  {
+   "key": "Movement speed +6% • Fall damage -15% • Drifting feathers while cultivating",
+   "value": "移动速度 +6% • 摔落伤害 -15% • 修炼时飘落羽毛"
+  },
+  {
+   "key": "Nourishes flesh with a continuous current of life Ki, steadily knitting ordinary wounds closed.",
+   "value": "以生生不息的真气细流滋养血肉，让寻常伤口缓缓合拢。"
+  },
+  {
+   "key": "Nourishes the soul a little at a time by visualizing morning dew gathering around it.",
+   "value": "想象晨露在灵魂周围汇聚，一点一点滋养神魂。"
+  },
+  {
+   "key": "Passive Ki regeneration outside meditation: 100% of current meditation Ki regeneration",
+   "value": "非冥想状态下被动真气回复：等于当前冥想真气回复的 100%"
+  },
+  {
+   "key": "Passive regeneration: restores 1 health per second",
+   "value": "被动回复：每秒恢复 1 点生命"
+  },
+  {
+   "key": "Passive: cultivation +\u0001%, damage reduction +\u0001%. ",
+   "value": "被动：修为 +\u0001%，伤害减免 +\u0001%。 "
+  },
+  {
+   "key": "Permanent full hunger and saturation • No food or Ki upkeep",
+   "value": "永久满饥饿与饱和 • 不需食物或真气维持"
+  },
+  {
+   "key": "Permanent water breathing • Prevents drowning damage and keeps the air meter full",
+   "value": "永久水下呼吸 • 防止溺水伤害并保持氧气条充满"
+  },
+  {
+   "key": "Places each step upon condensed Ki, allowing the cultivator to walk through open air.",
+   "value": "每一步都踏在凝实的真气上，使修士可行走于空中。"
+  },
+  {
+   "key": "Profound Grade",
+   "value": "玄品"
+  },
+  {
+   "key": "Projects force along every strike, allowing weapons and bare hands to connect far beyond their ordinary reach.",
+   "value": "每次攻击都贯注力道，使武器与空手都能远及超出常理的距离。"
+  },
+  {
+   "key": "Push with an open hand and let the reeds follow your breath. A light palm strike for keeping trouble at arm's length.",
+   "value": "开掌推出，让苇草随呼吸而动。轻巧的掌法，把麻烦挡在一臂之外。"
+  },
+  {
+   "key": "Quiet Brook Breathing",
+   "value": "静溪吐纳法"
+  },
+  {
+   "key": "Reconstructs the soul around a primordial spiritual seed and greatly expands its potential.",
+   "value": "以原初灵种重构神魂，并极大拓展其潜力。"
+  },
+  {
+   "key": "Redirects force through circular palm movements before returning it as a rippling Ki strike.",
+   "value": "以圆形掌势引导来力，再化作涟漪般的真气反击回去。"
+  },
+  {
+   "key": "Reedwind Palm",
+   "value": "苇风掌"
+  },
+  {
+   "key": "Refines flesh, bone, and blood into a unified golden body able to endure overwhelming force.",
+   "value": "炼化血肉、骨骼与精血，铸成能承受压倒性力量的金身。"
+  },
+  {
+   "key": "Refines vampiric hunger into a measured circulation, allowing every reserve of blood to sustain the body for longer.",
+   "value": "将血族之饥炼成有度的周流，使每一分血储都能更久地滋养身体。"
+  },
+  {
+   "key": "Remember all four Memory Courts. /cultivation_memory tracks discoveries. Passive; no equipped slot.",
+   "value": "记住全部四座忆庭。/cultivation_memory 会记录发现。被动；无需装备栏位。"
+  },
+  {
+   "key": "Seals the body's breath into a self-sustaining stellar circuit that survives airless worlds and the open void.",
+   "value": "把身体的呼吸封成自持的星辰循环，可在无气世界与空旷虚空中存活。"
+  },
+  {
+   "key": "Settle your weight like an old tree gripping the hillside. A simple guard for the road ahead.",
+   "value": "像老树抓稳山坡一样沉下重心。行路前的简单防御。"
+  },
+  {
+   "key": "Settles stray thoughts until the mind resembles an undisturbed pool.",
+   "value": "平息杂念，直到心境如无风之池。"
+  },
+  {
+   "key": "Shadow Steps",
+   "value": "影步"
+  },
+  {
+   "key": "Six interlocked planes of condensed Ki automatically form around the cultivator at the moment of impact.",
+   "value": "六层交错的凝实真气平面在受击瞬间自动环绕修士成形。"
+  },
+  {
+   "key": "Soul Lantern Meditation",
+   "value": "魂灯冥想"
+  },
+  {
+   "key": "Spirit Gathering Mantra",
+   "value": "聚灵咒"
+  },
+  {
+   "key": "Steps upon the shadow between worlds, sustaining flight through a demonic circulation.",
+   "value": "踏在界与界之间的影上，以魔道周流维持飞行。"
+  },
+  {
+   "key": "Stonebreaker Fist",
+   "value": "碎石拳"
+  },
+  {
+   "key": "Tempers muscle and meridians with draconic force until every physical blow carries crushing power.",
+   "value": "以龙力淬炼筋肉与经脉，使每次物理攻击都带着碾压之力。"
+  },
+  {
+   "key": "Tempers vampiric flesh within spiritual flame until ordinary fire, soul fire, magma, and lava can no longer burn it.",
+   "value": "以灵焰淬炼血族之躯，直到凡火、魂火、岩浆与熔岩都不再能烧伤它。"
+  },
+  {
+   "key": "Ten Directions Divine Fist",
+   "value": "十方神拳"
+  },
+  {
+   "key": "The Azure Cloud Sect stills turbulent meridians with a disciplined inner tide.",
+   "value": "青云宗以克制的内潮平息躁动的经脉。"
+  },
+  {
+   "key": "The Crimson Eclipse Sect distils the echoes of battle into a relentless inner tide.",
+   "value": "赤蚀宗把战斗的回响炼成不息的内潮。"
+  },
+  {
+   "key": "Threefold Sword Art",
+   "value": "三叠剑"
+  },
+  {
+   "key": "Trains the meridians to recover their rhythm immediately after releasing a technique.",
+   "value": "训练经脉在功法释放后立刻恢复节奏。"
+  },
+  {
+   "key": "Turns the mind into a still mirror that observes hostile intent without being disturbed by it.",
+   "value": "把心炼成静镜，能观照敌意而不为其所扰。"
+  },
+  {
+   "key": "Uses eight linked formation points to gather Ki and redirect hostile energy.",
+   "value": "以八个相连的阵点聚气，并引导敌性能量转向。"
+  },
+  {
+   "key": "Vampirism blood costs -50%",
+   "value": "血族血液消耗 -50%"
+  },
+  {
+   "key": "Visualizes a lantern within the sea of consciousness to strengthen and shelter the soul.",
+   "value": "在识海中观想一盏灯笼，以强固并庇护神魂。"
+  },
+  {
+   "key": "Void Steps",
+   "value": "虚空步"
+  },
+  {
+   "key": "Wandering Lantern Meditation",
+   "value": "游灯冥想法"
+  },
+  {
+   "key": "Wraps the cultivator's vampiric nature in an inner eclipse, severing the curse that turns sunlight into destruction.",
+   "value": "以内在的蚀把修士的血族本性包裹，斩断将阳光化为毁灭的诅咒。"
+  },
+  {
+   "key": "Fourfold Inedia Scripture",
+   "value": "四重辟谷经"
+  },
+  {
+   "key": "Nine Revolutions Heavenly Scripture",
+   "value": "九转天经"
+  },
+  {
+   "key": "Clear Heart Sutra",
+   "value": "清心经"
+  },
+  {
+   "key": "Primordial Soul Scripture",
+   "value": "元魂宝典"
+  },
+  {
+   "key": "Seven Stars Sword Canon",
+   "value": "七星剑典"
+  },
+  {
+   "key": "Everflowing Qi Scripture",
+   "value": "长流真气宝典"
+  },
+  {
+   "key": "Quicksilver Meridian Method",
+   "value": "水银经脉法"
+  },
+  {
+   "key": "Timeless Breath Scripture",
+   "value": "无时吐纳宝典"
+  },
+  {
+   "key": "Mirror-Rebound Aegis",
+   "value": "镜返护盾"
+  },
+  {
+   "key": "Prismatic Reversal Ward",
+   "value": "棱光逆转阵"
+  },
+  {
+   "key": "Hexagonal Qi Bulwark",
+   "value": "六合气障"
+  },
+  {
+   "key": "Ember Breathing Method",
+   "value": "余烬吐纳法"
+  },
+  {
+   "key": "Four Seas Circulation Art",
+   "value": "四海周天术"
+  },
+  {
+   "key": "Copper Bone Tempering",
+   "value": "铜骨淬炼"
+  },
+  {
+   "key": "Still Water Focus",
+   "value": "止水凝神"
+  },
+  {
+   "key": "Dewdrop Soul Nourishment",
+   "value": "露滴养魂"
+  },
+  {
+   "key": "Three-Talisman Gathering Array",
+   "value": "三符聚灵阵"
+  },
+  {
+   "key": "Scarlet Thirst Conservation Sutra",
+   "value": "赤渴守恒经"
+  },
+  {
+   "key": "Crimson Flame-Quenching Body",
+   "value": "赤焰淬体"
+  },
+  {
+   "key": "Eclipse-Walking Scripture",
+   "value": "蚀行宝典"
+  },
+  {
+   "key": "Tidal Lung Breathing Art",
+   "value": "潮息吐纳术"
+  },
+  {
+   "key": "Ten-Thousand-Li Hand Art",
+   "value": "万里手"
+  },
+  {
+   "key": "Heaven-Piercing Battle Reach",
+   "value": "破天战臂"
+  },
+  {
+   "key": "Stellar Void Breathing Scripture",
+   "value": "星虚吐纳宝典"
+  },
+  {
+   "key": "Evergreen Blood Renewal",
+   "value": "常青换血术"
+  },
+  {
+   "key": "Mountain-Sheltering Body",
+   "value": "山护之体"
+  },
+  {
+   "key": "Dragon-Tyrant Strength Art",
+   "value": "龙霸神力术"
+  },
+  {
+   "key": "Celestial Oath Scripture",
+   "value": "天誓宝典"
+  },
+  {
+   "key": "Abyssal Marrow Scripture",
+   "value": "幽髓宝典"
+  },
+  {
+   "key": "Ravenous Tide Scripture",
+   "value": "贪潮宝典"
+  },
+  {
+   "key": "Cloudstep Primer",
+   "value": "踏云入门诀"
+  },
+  {
+   "key": "Automatic reflection: one hit every \u0001 sec. ",
+   "value": "自动反弹：每 \u0001 秒一次。 "
+  },
+  {
+   "key": "Cultivation speed +\u0001%",
+   "value": "修炼速度 +\u0001%"
+  },
+  {
+   "key": "Damage reduction +\u0001% • Maximum health +\u0001%",
+   "value": "伤害减免 +\u0001% • 最大生命 +\u0001%"
+  },
+  {
+   "key": "Damage reduction +\u0001% • Maximum health +\u0001% • Knockback resistance +\u0001%",
+   "value": "伤害减免 +\u0001% • 最大生命 +\u0001% • 抗击退 +\u0001%"
+  },
+  {
+   "key": "Ki regeneration +\u0001/sec • Harmful-effect duration -\u0001%",
+   "value": "真气回复 +\u0001/秒 • 负面效果时长 -\u0001%"
+  },
+  {
+   "key": "Ki regeneration +\u0001/sec • Harmful-effect duration -\u0001% • Interaction reach +\u0001%",
+   "value": "真气回复 +\u0001/秒 • 负面效果时长 -\u0001% • 交互距离 +\u0001%"
+  },
+  {
+   "key": "Maximum Ki +\u0001% • Magic and soul damage reduction +\u0001%",
+   "value": "真气上限 +\u0001% • 魔法与灵魂伤害减免 +\u0001%"
+  },
+  {
+   "key": "Maximum Ki +\u0001% • Magic and soul damage reduction +\u0001% • Ki regeneration +\u0001/sec",
+   "value": "真气上限 +\u0001% • 魔法与灵魂伤害减免 +\u0001% • 真气回复 +\u0001/秒"
+  },
+  {
+   "key": "Cultivation speed +\u0001% • Damage reduction +\u0001%",
+   "value": "修炼速度 +\u0001% • 伤害减免 +\u0001%"
+  },
+  {
+   "key": "Active [\u0001] • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block range • \u0001 block impact • No block damage",
+   "value": "主动 [\u0001] • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格距离 • \u0001 格冲击 • 不破坏方块"
+  },
+  {
+   "key": "Active [Z] • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block aimed range • \u0001 block blast radius • No block damage",
+   "value": "主动 [Z] • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格瞄准距离 • \u0001 格爆炸半径 • 不破坏方块"
+  },
+  {
+   "key": "Active [X] • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block aimed range • \u0001 block blast radius • Slowness II • No block damage",
+   "value": "主动 [X] • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格瞄准距离 • \u0001 格爆炸半径 • 缓慢 II • 不破坏方块"
+  },
+  {
+   "key": "Active [X] • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block blast radius • Slowness III and Weakness II • No block damage",
+   "value": "主动 [X] • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格爆炸半径 • 缓慢 III 与虚弱 II • 不破坏方块"
+  },
+  {
+   "key": "Active [X] • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block aimed range • \u0001 block blast radius • No block damage",
+   "value": "主动 [X] • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格瞄准距离 • \u0001 格爆炸半径 • 不破坏方块"
+  },
+  {
+   "key": "Active [\u0001] • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block aimed range • \u0001 block blast radius • Weakness IV • No block damage",
+   "value": "主动 [\u0001] • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格瞄准距离 • \u0001 格爆炸半径 • 虚弱 IV • 不破坏方块"
+  },
+  {
+   "key": "Active [C] • Requires a saber/heavy blade • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block range • Five crimson sabers • \u0001 block impact",
+   "value": "主动 [C] • 需要刀/重刃 • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格距离 • 五柄赤刀 • \u0001 格冲击"
+  },
+  {
+   "key": "Active [C] • Requires a sword • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block three-slash cone",
+   "value": "主动 [C] • 需要剑 • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格三连斩锥形"
+  },
+  {
+   "key": "Active [C] • Requires a sword • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block aimed range • Seven spectral swords • \u0001 block impact",
+   "value": "主动 [C] • 需要剑 • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格瞄准距离 • 七柄虚剑 • \u0001 格冲击"
+  },
+  {
+   "key": "Active [C] • Requires a saber/heavy blade • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block cleave • \u0001 block impact",
+   "value": "主动 [C] • 需要刀/重刃 • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格劈砍 • \u0001 格冲击"
+  },
+  {
+   "key": "Active [C] • Requires a spear/trident • \u0001 Ki • \u0001 sec cooldown • \u0001 base damage • \u0001 block piercing dragon • \u0001 block impact",
+   "value": "主动 [C] • 需要枪/三叉戟 • \u0001 真气 • \u0001 秒冷却 • \u0001 基础伤害 • \u0001 格贯龙 • \u0001 格冲击"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "All your treasuries share one personal balance. Deposits and withdrawals are lossless.",
+   "value": "你的所有宝库共用一个个人余额。存取不损失价值。"
+  },
+  {
+   "key": "Place outside the Inner World. Automatically links to your Source Lotuses.",
+   "value": "放在内世界之外。会自动链接你的源莲。"
+  }
+ ]
+}

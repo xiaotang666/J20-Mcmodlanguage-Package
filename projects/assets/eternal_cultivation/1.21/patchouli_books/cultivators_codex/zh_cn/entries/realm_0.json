@@ -1,0 +1,33 @@
+{
+  "name": "武徒境界",
+  "category": "eternal_cultivation:realm_path",
+  "icon": "eternal_cultivation:worldseed_vessel_0",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "开脉。$(br2)境界序位：武徒之后第 0 重（共 10 重）。每个境界有九阶。完成本境界的体魄、神魂、悟性供奉，以支撑其阶数与下一次突破。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "冥想与丹药可填充修为。修炼菜单会显示你的当前阶与确切要求。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_0",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/worldseed_vessel_0",
+      "eternal_output": "eternal_cultivation:worldseed_vessel_0",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:breakthrough)阶与突破丹$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:trials)试炼准备$(/l)"
+    }
+  ]
+}

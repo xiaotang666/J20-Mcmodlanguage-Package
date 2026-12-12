@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {
+   "key": "Change in game using /ki_visuals full, subtle or off.",
+   "value": "游戏内用 /ki_visuals full、subtle 或 off 切换。"
+  },
+  {
+   "key": "Cosmetic realm auras and Inner World flying Ki. No gameplay effects.",
+   "value": "境界光环与内世界飞行真气的外观效果。无玩法影响。"
+  },
+  {
+   "key": "FULL: all details. SUBTLE: fewer, fainter trails. OFF: hide these cosmetics.",
+   "value": "FULL：全部细节。SUBTLE：更少更淡的轨迹。OFF：隐藏这些外观效果。"
+  },
+  {
+   "key": "Minecraft's particle setting further reduces detail; Minimal hides ambient wisps.",
+   "value": "Minecraft 的粒子设置会进一步降低细节；“最少”会隐藏环境光尘。"
+  }
+ ]
+}

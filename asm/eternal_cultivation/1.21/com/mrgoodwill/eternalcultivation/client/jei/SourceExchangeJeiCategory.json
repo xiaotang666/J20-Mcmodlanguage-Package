@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {
+   "key": "Source Exchange",
+   "value": "源交易所"
+  },
+  {
+   "key": "Craft and place a Source Exchange block.",
+   "value": "制作并放置一个源交易所方块。"
+  },
+  {
+   "key": "Deposit stones; buy using your personal treasury balance. One bundle per click.",
+   "value": "存入源石；用你个人宝库余额购买。每次点击一份。"
+  },
+  {
+   "key": "\u0001 or higher.",
+   "value": "\u0001 或更高。"
+  }
+ ]
+}

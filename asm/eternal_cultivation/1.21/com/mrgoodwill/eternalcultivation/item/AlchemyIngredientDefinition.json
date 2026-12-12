@@ -1,0 +1,516 @@
+{
+ "pairs": [
+  {
+   "key": "+1 permanent Ki regen / sec",
+   "value": "+1 永久真气回复/秒"
+  },
+  {
+   "key": "+120 permanent Max Ki",
+   "value": "+120 永久真气上限"
+  },
+  {
+   "key": "+15 permanent Max Ki",
+   "value": "+15 永久真气上限"
+  },
+  {
+   "key": "+160 permanent Max Ki",
+   "value": "+160 永久真气上限"
+  },
+  {
+   "key": "+2 permanent Ki regen / sec",
+   "value": "+2 永久真气回复/秒"
+  },
+  {
+   "key": "+25 permanent Max Ki",
+   "value": "+25 永久真气上限"
+  },
+  {
+   "key": "+3 permanent Ki regen / sec",
+   "value": "+3 永久真气回复/秒"
+  },
+  {
+   "key": "+30 permanent Max Ki",
+   "value": "+30 永久真气上限"
+  },
+  {
+   "key": "+4 permanent Ki regen / sec",
+   "value": "+4 永久真气回复/秒"
+  },
+  {
+   "key": "+40 permanent Max Ki",
+   "value": "+40 永久真气上限"
+  },
+  {
+   "key": "+60 permanent Max Ki",
+   "value": "+60 永久真气上限"
+  },
+  {
+   "key": "+90 permanent Max Ki",
+   "value": "+90 永久真气上限"
+  },
+  {
+   "key": "A balanced spiritual draught from Golden Sovereign Caskets, precious to alchemists.",
+   "value": "出自金帝宝匣的均衡灵液，炼丹师视为珍品。"
+  },
+  {
+   "key": "A basic root full of mild spiritual essence.",
+   "value": "普通的根茎，饱含温和灵气。"
+  },
+  {
+   "key": "A blazing blossom that briefly erupts with rebirth flame.",
+   "value": "炽烈的花，会短暂迸发重生之焰。"
+  },
+  {
+   "key": "A bottled elixir that expands the inner sea of qi.",
+   "value": "瓶装丹液，可扩张内气海。"
+  },
+  {
+   "key": "A calming herb often chewed during early cultivation.",
+   "value": "安神的药草，初修者常咀嚼。"
+  },
+  {
+   "key": "A cool lotus petal that steadies the flow of qi.",
+   "value": "清凉的莲瓣，可稳住气机。"
+  },
+  {
+   "key": "A crackling ginseng with traces of heavenly thunder.",
+   "value": "带有丝丝天雷之意的参。"
+  },
+  {
+   "key": "A crimson fungus that feeds on dragon remains.",
+   "value": "以龙的遗骸为食的赤色菌。"
+  },
+  {
+   "key": "A dark orchid whose petals hide a silent spatial current.",
+   "value": "暗色兰花，花瓣中藏着无声的空间之流。"
+  },
+  {
+   "key": "A dense root packed with earthen vitality.",
+   "value": "致密的根，蕴满大地生机。"
+  },
+  {
+   "key": "A fruit condensed from star dew and midnight qi.",
+   "value": "由星露与子夜之气凝结成的果实。"
+  },
+  {
+   "key": "A fruit with a sweet core and a blazing aftertaste.",
+   "value": "果心甘甜，余味如火。"
+  },
+  {
+   "key": "A gentle infusion of jadeleaf and morning dew, found in Verdant Disciple Caskets.",
+   "value": "玉叶与晨露浸成的温和药液，见于翠徒宝匣。"
+  },
+  {
+   "key": "A heavy root associated with long life and stability.",
+   "value": "厚重的根，与长寿安稳相关。"
+  },
+  {
+   "key": "A light reed said to grow where spiritual winds gather.",
+   "value": "轻盈的苇，传说生于灵气聚风之处。"
+  },
+  {
+   "key": "A luminous lotus that nourishes every meridian at once.",
+   "value": "发光的莲，可同时滋养全身经脉。"
+  },
+  {
+   "key": "A red-tier elixir brewed from the blood-red time current surrounding Mortum's ancient rulers.",
+   "value": "以莫尔图姆古代统治者周围的血色时间之流酿成的红阶丹液。"
+  },
+  {
+   "key": "A refined root infusion from Azure Adept Caskets, used to nourish the meridians.",
+   "value": "精炼的根汁，出自青师宝匣，用于滋养经脉。"
+  },
+  {
+   "key": "A silver flower harvested under moonlight.",
+   "value": "在月光下采得的银色花。"
+  },
+  {
+   "key": "A soft mushroom that absorbs ambient qi from the forest floor.",
+   "value": "柔软的菌，可吸收林间弥漫的气。"
+  },
+  {
+   "key": "A supreme king among ginsengs, blazing like nine miniature suns.",
+   "value": "参中之王，如九轮小太阳般炽烈。"
+  },
+  {
+   "key": "A tough root traditionally used in body-tempering brews.",
+   "value": "坚韧的根，传统上用于淬体药汤。"
+  },
+  {
+   "key": "A warming ginseng that ignites the dantian with yang energy.",
+   "value": "温热的参，以阳气温养丹田。"
+  },
+  {
+   "key": "Adept Elixir",
+   "value": "师阶丹液"
+  },
+  {
+   "key": "An ancient root pulsing with centuries of spiritual accumulation.",
+   "value": "古老的根，脉动着数百年的灵气积淀。"
+  },
+  {
+   "key": "Common Flower",
+   "value": "普通花"
+  },
+  {
+   "key": "Common Herb",
+   "value": "普通药材"
+  },
+  {
+   "key": "Common Reed",
+   "value": "普通苇"
+  },
+  {
+   "key": "Common Root",
+   "value": "普通根"
+  },
+  {
+   "key": "Disciple Elixir",
+   "value": "徒阶丹液"
+  },
+  {
+   "key": "Earth Treasure",
+   "value": "地宝"
+  },
+  {
+   "key": "Grants 140 cultivation",
+   "value": "给予 140 修为"
+  },
+  {
+   "key": "Grants 150 cultivation",
+   "value": "给予 150 修为"
+  },
+  {
+   "key": "Grants 180 cultivation",
+   "value": "给予 180 修为"
+  },
+  {
+   "key": "Grants 200 cultivation",
+   "value": "给予 200 修为"
+  },
+  {
+   "key": "Grants 220 cultivation",
+   "value": "给予 220 修为"
+  },
+  {
+   "key": "Grants 240 cultivation",
+   "value": "给予 240 修为"
+  },
+  {
+   "key": "Grants 30 cultivation",
+   "value": "给予 30 修为"
+  },
+  {
+   "key": "Grants 300 cultivation",
+   "value": "给予 300 修为"
+  },
+  {
+   "key": "Grants 320 cultivation",
+   "value": "给予 320 修为"
+  },
+  {
+   "key": "Grants 340 cultivation",
+   "value": "给予 340 修为"
+  },
+  {
+   "key": "Grants 360 cultivation",
+   "value": "给予 360 修为"
+  },
+  {
+   "key": "Grants 40 cultivation",
+   "value": "给予 40 修为"
+  },
+  {
+   "key": "Grants 420 cultivation",
+   "value": "给予 420 修为"
+  },
+  {
+   "key": "Grants 45 cultivation",
+   "value": "给予 45 修为"
+  },
+  {
+   "key": "Grants 50 cultivation",
+   "value": "给予 50 修为"
+  },
+  {
+   "key": "Grants 520 cultivation",
+   "value": "给予 520 修为"
+  },
+  {
+   "key": "Grants 55 cultivation",
+   "value": "给予 55 修为"
+  },
+  {
+   "key": "Grants 60 cultivation",
+   "value": "给予 60 修为"
+  },
+  {
+   "key": "Grants 65 cultivation",
+   "value": "给予 65 修为"
+  },
+  {
+   "key": "Grants 75 cultivation",
+   "value": "给予 75 修为"
+  },
+  {
+   "key": "Grants 80 cultivation",
+   "value": "给予 80 修为"
+  },
+  {
+   "key": "Grants 90 cultivation",
+   "value": "给予 90 修为"
+  },
+  {
+   "key": "Grants 95 cultivation",
+   "value": "给予 95 修为"
+  },
+  {
+   "key": "Heaven Elixir",
+   "value": "天阶丹液"
+  },
+  {
+   "key": "Legendary Elixir",
+   "value": "传说丹液"
+  },
+  {
+   "key": "Legendary Ginseng",
+   "value": "传说参"
+  },
+  {
+   "key": "Legendary Lotus",
+   "value": "传说莲"
+  },
+  {
+   "key": "Legendary Root",
+   "value": "传说根"
+  },
+  {
+   "key": "Master Elixir",
+   "value": "宗师丹液"
+  },
+  {
+   "key": "Rare Fruit",
+   "value": "稀有果"
+  },
+  {
+   "key": "Rare Fungus",
+   "value": "稀有菌"
+  },
+  {
+   "key": "Rare Herb",
+   "value": "稀有药材"
+  },
+  {
+   "key": "Rare Root",
+   "value": "稀有根"
+  },
+  {
+   "key": "Restores 100 Ki",
+   "value": "回复 100 真气"
+  },
+  {
+   "key": "Restores 110 Ki",
+   "value": "回复 110 真气"
+  },
+  {
+   "key": "Restores 120 Ki",
+   "value": "回复 120 真气"
+  },
+  {
+   "key": "Restores 130 Ki",
+   "value": "回复 130 真气"
+  },
+  {
+   "key": "Restores 150 Ki",
+   "value": "回复 150 真气"
+  },
+  {
+   "key": "Restores 160 Ki",
+   "value": "回复 160 真气"
+  },
+  {
+   "key": "Restores 18 Ki",
+   "value": "回复 18 真气"
+  },
+  {
+   "key": "Restores 180 Ki",
+   "value": "回复 180 真气"
+  },
+  {
+   "key": "Restores 20 Ki",
+   "value": "回复 20 真气"
+  },
+  {
+   "key": "Restores 200 Ki",
+   "value": "回复 200 真气"
+  },
+  {
+   "key": "Restores 220 Ki",
+   "value": "回复 220 真气"
+  },
+  {
+   "key": "Restores 24 Ki",
+   "value": "回复 24 真气"
+  },
+  {
+   "key": "Restores 260 Ki",
+   "value": "回复 260 真气"
+  },
+  {
+   "key": "Restores 28 Ki",
+   "value": "回复 28 真气"
+  },
+  {
+   "key": "Restores 280 Ki",
+   "value": "回复 280 真气"
+  },
+  {
+   "key": "Restores 30 Ki",
+   "value": "回复 30 真气"
+  },
+  {
+   "key": "Restores 300 Ki",
+   "value": "回复 300 真气"
+  },
+  {
+   "key": "Restores 34 Ki",
+   "value": "回复 34 真气"
+  },
+  {
+   "key": "Restores 36 Ki",
+   "value": "回复 36 真气"
+  },
+  {
+   "key": "Restores 360 Ki",
+   "value": "回复 360 真气"
+  },
+  {
+   "key": "Restores 42 Ki",
+   "value": "回复 42 真气"
+  },
+  {
+   "key": "Restores 48 Ki",
+   "value": "回复 48 真气"
+  },
+  {
+   "key": "Restores 480 Ki",
+   "value": "回复 480 真气"
+  },
+  {
+   "key": "Restores 50 Ki",
+   "value": "回复 50 真气"
+  },
+  {
+   "key": "Restores 60 Ki",
+   "value": "回复 60 真气"
+  },
+  {
+   "key": "Sovereign Elixir",
+   "value": "帝阶丹液"
+  },
+  {
+   "key": "Star dew distilled in Violet Master Caskets. Its essence steadies circulating qi.",
+   "value": "在紫师宝匣中蒸馏出的星露。其精华可稳住周流之气。"
+  },
+  {
+   "key": "Jade Dew Elixir",
+   "value": "玉露丹液"
+  },
+  {
+   "key": "Meridian Tempering Elixir",
+   "value": "淬脉丹液"
+  },
+  {
+   "key": "Astral Circulation Elixir",
+   "value": "星周丹液"
+  },
+  {
+   "key": "Soul Harmonizing Elixir",
+   "value": "和魂丹液"
+  },
+  {
+   "key": "Spirit Ginseng Root",
+   "value": "灵参"
+  },
+  {
+   "key": "Jadeleaf Herb",
+   "value": "玉叶草"
+  },
+  {
+   "key": "Ironbone Root",
+   "value": "铁骨根"
+  },
+  {
+   "key": "Crimson Yang Ginseng",
+   "value": "赤阳参"
+  },
+  {
+   "key": "Moondew Flower",
+   "value": "月露花"
+  },
+  {
+   "key": "Frost Lotus Petal",
+   "value": "霜莲花瓣"
+  },
+  {
+   "key": "Cloudstep Reed",
+   "value": "踏云苇"
+  },
+  {
+   "key": "Stone Marrow Root",
+   "value": "石髓根"
+  },
+  {
+   "key": "Emberfruit",
+   "value": "余烬果"
+  },
+  {
+   "key": "Spiritcap Mushroom",
+   "value": "灵盖菇"
+  },
+  {
+   "key": "Thunderheart Ginseng",
+   "value": "雷心参"
+  },
+  {
+   "key": "Black Tortoise Root",
+   "value": "玄龟根"
+  },
+  {
+   "key": "Phoenixvine Bloom",
+   "value": "凤藤花"
+  },
+  {
+   "key": "Void Orchid",
+   "value": "虚空兰"
+  },
+  {
+   "key": "Astral Plum",
+   "value": "星梅"
+  },
+  {
+   "key": "Dragonblood Fungus",
+   "value": "龙血菌"
+  },
+  {
+   "key": "Scarlet Meridian Elixir",
+   "value": "赤脉丹液"
+  },
+  {
+   "key": "Thousand-Year Spirit Root",
+   "value": "千年灵根"
+  },
+  {
+   "key": "Heavenly Meridian Lotus",
+   "value": "天脉莲"
+  },
+  {
+   "key": "Sea of Qi Elixir",
+   "value": "气海丹液"
+  },
+  {
+   "key": "Nine Suns Ginseng King",
+   "value": "九阳参王"
+  }
+ ]
+}

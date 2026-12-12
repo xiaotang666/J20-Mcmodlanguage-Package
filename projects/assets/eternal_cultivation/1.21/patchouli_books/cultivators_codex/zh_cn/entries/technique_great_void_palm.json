@@ -1,0 +1,41 @@
+{
+  "name": "大虚掌",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:great_void_palm_manual",
+  "sortnum": 95,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "天品 | 掌法 $(br) 武皇境界 | 魔道$(br2)凝成巨大的掌印，以压缩的空间之力镇压目标。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "主动 [X] • 260 真气 • 12 秒冷却 • 750 基础伤害 • 6 格爆炸半径 • 缓慢 III 与虚弱 II • 不破坏方块"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "基础真气消耗：260。基础冷却：12.0 秒。你的加成会改变这些数值。在“功法”中选中已学功法，再按其绑定的战斗键使用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:great_void_palm_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/great_void_palm_manual",
+      "eternal_output": "eternal_cultivation:great_void_palm_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

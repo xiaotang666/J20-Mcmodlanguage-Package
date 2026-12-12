@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "Guardian defeated. Your personal Jadeflame Heart is delivered when an inventory slot is free. Return to a master of your sect. The spring is now unsealed.",
+   "value": "守护者已被击败。背包有空位时你的玉焰心会自动送达。请回到宗门长老处。泉眼现已解封。"
+  },
+  {
+   "key": "Hunt accepted: defeat a guardian Qilin at a Jadeflame Spring in the Shattered Meridian. Deal at least 1% of its solo maximum health, or protect a contributing ally with your formation for 10 seconds. Stay nearby until victory. Each qualifying accepted hunter receives a personal heart.",
+   "value": "讨伐已接取：在碎脉界的玉焰泉击败守护者麒麟。造成其单人最大生命至少 1% 的伤害，或用阵法保护有贡献的同伴 10 秒。胜利前留在附近。每位符合条件的接取者都会获得一颗个人心材。"
+  },
+  {
+   "key": "Make room for four Celestial Beast Imprints first. Your heart has not been consumed.",
+   "value": "请先空出四枚天兽印记的位置。你的心材未被消耗。"
+  },
+  {
+   "key": "The Qilin's living imprint reveals Cinder Heaven, where the Phoenix guards the flame of renewal. Four Celestial Beast Imprints awarded. Accept the Phoenix hunt from your sect master, then craft and use a Cinder Heaven Seal to travel.",
+   "value": "麒麟的生之印记显出烬天，凤凰在那里守护重生之焰。获得四枚天兽印记。向宗门长老接取凤凰讨伐，然后制作并使用烬天符前往。"
+  },
+  {
+   "key": "Verified hunt heart disappeared on server thread",
+   "value": "已核验的讨伐心材在服务器线程中消失"
+  }
+ ]
+}

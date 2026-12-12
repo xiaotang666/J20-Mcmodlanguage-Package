@@ -1,0 +1,37 @@
+{
+  "name": "潮息吐纳术",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:tidal_lung_breathing_art_manual",
+  "sortnum": 118,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "凡品 | 炼体 $(br) 武士境界 | 正道$(br2)让水属性真气在肺与皮肤间循环，使修士可在任何水体下呼吸。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "永久水下呼吸 • 防止溺水伤害并保持氧气条充满"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:tidal_lung_breathing_art_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/tidal_lung_breathing_art_manual",
+      "eternal_output": "eternal_cultivation:tidal_lung_breathing_art_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

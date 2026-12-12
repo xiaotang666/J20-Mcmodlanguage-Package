@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "The spring is sealed. Defeat its Jadeflame Qilin to release the essence. The guardian awakens when a survival player approaches (not in Peaceful).",
+   "value": "泉眼已封印。击败其玉焰麒麟以释放玉髓。生存玩家接近时守护者会苏醒（和平难度不会）。"
+  },
+  {
+   "key": "The guardian seal is broken. Harvest the finite jade essence from the basin; it does not refill.",
+   "value": "守护者封印已破。从池中采集有限的玉髓；它不会补充。"
+  }
+ ]
+}

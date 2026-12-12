@@ -1,0 +1,41 @@
+{
+  "name": "星梅",
+  "category": "eternal_cultivation:herbal_compendium",
+  "icon": "eternal_cultivation:astral_plum",
+  "sortnum": 75,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地宝。$(br2)恢复 160 点真气 $(br) 给予 220 点修为 $(br) +2 永久真气回复/秒"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修为与当前真气都会在你当前的上限处封顶。服用丹药不会绕过世界之心的门槛或突破丹的要求。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每种物品的永久加成对每位玩家只生效一次。每次服用仍会恢复所列真气并给予修为，直到你的当前上限。若配方需要，请留一些备用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "独立游玩源交易所：6 颗黄源石换 1 份。解锁：武尊境界。可在制作页查看其他配方途径。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:astral_plum",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/astral_plum",
+      "eternal_output": "eternal_cultivation:astral_plum",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

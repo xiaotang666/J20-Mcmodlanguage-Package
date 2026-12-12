@@ -1,0 +1,68 @@
+{
+ "pairs": [
+  {
+   "key": "Complete the \u0001 Memory Court and learn this art.",
+   "value": "完成\u0001忆庭并学会此功法。"
+  },
+  {
+   "key": "Finish your active trial before changing style.",
+   "value": "切换风格前请先结束当前试炼。"
+  },
+  {
+   "key": "Learn \u0001 first.",
+   "value": "请先学习\u0001。"
+  },
+  {
+   "key": "Leave combat for \u0001 more seconds before changing style.",
+   "value": "请再脱离战斗 \u0001 秒后切换风格。"
+  },
+  {
+   "key": "Leave the guardian encounter before changing style.",
+   "value": "请先离开守护者战斗再切换风格。"
+  },
+  {
+   "key": "This art has only its Original form; it has no alternate styles.",
+   "value": "此功法只有“原始”形态；没有其他风格。"
+  },
+  {
+   "key": "This art is not available to your cultivation path.",
+   "value": "你的修炼道途无法使用此功法。"
+  },
+  {
+   "key": "Unknown style.",
+   "value": "未知风格。"
+  },
+  {
+   "key": "Wait \u0001 seconds for this art's cooldown.",
+   "value": "请等 \u0001 秒让此功法冷却。"
+  },
+  {
+   "key": "Reach the realm required by this art first.",
+   "value": "请先达到此功法要求的境界。"
+  },
+  {
+   "key": "Focused",
+   "value": "凝练"
+  },
+  {
+   "key": "Expansive",
+   "value": "奔放"
+  },
+  {
+   "key": "Original",
+   "value": "原始"
+  },
+  {
+   "key": "Jade",
+   "value": "玉"
+  },
+  {
+   "key": "Cinder",
+   "value": "烬"
+  },
+  {
+   "key": "Tidal",
+   "value": "潮"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001  |  Merit: \u0001",
+   "value": "\u0001  |  功勋：\u0001"
+  },
+  {
+   "key": "Refresh",
+   "value": "刷新"
+  },
+  {
+   "key": "Sect leader",
+   "value": "宗门掌门"
+  },
+  {
+   "key": "Sect services",
+   "value": "宗门服务"
+  },
+  {
+   "key": "Close",
+   "value": "关闭"
+  },
+  {
+   "key": "Sparring",
+   "value": "演武"
+  },
+  {
+   "key": "Formations",
+   "value": "阵法"
+  },
+  {
+   "key": "Alchemy",
+   "value": "炼丹"
+  }
+ ]
+}

@@ -16,7 +16,7 @@ from common import REPO_ROOT, save_json  # noqa: E402
 CHECKS = [
     ("manifest_contract", [sys.executable, "src/compatibility-checker/check_manifest.py", "manifest.json"]),
     ("pack_format", [sys.executable, "src/compatibility-checker/check_pack_format.py", "projects/"]),
-    ("vp_structure", [sys.executable, "src/compatibility-checker/check_vp_structure.py", "vaultpatcher/"]),
+    ("asm_structure", [sys.executable, "src/compatibility-checker/check_asm_structure.py", "asm/"]),
     ("license_repo", [sys.executable, "src/merger/check_license.py", "--repo"]),
 ]
 
@@ -30,8 +30,9 @@ def main() -> int:
                        + [str(z) for z in sorted(build_dir.glob("pack-*.zip"))]))
         checks.append(("verify_packs", [sys.executable, "src/merger/verify.py"]
                        + [str(z) for z in sorted(build_dir.glob("pack-*.zip"))]))
-        checks.append(("vp_zips", [sys.executable, "src/compatibility-checker/check_vp_zip.py"]
-                       + [str(z) for z in sorted(build_dir.glob("vp-modules-*.zip"))]))
+        asm_zips = [str(z) for z in sorted(build_dir.glob("asm-data-*.zip"))]
+        if asm_zips:
+            checks.append(("asm_zips", [sys.executable, "src/compatibility-checker/check_asm_zip.py"] + asm_zips))
 
     results = []
     all_ok = True

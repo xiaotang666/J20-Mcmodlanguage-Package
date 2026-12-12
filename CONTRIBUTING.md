@@ -190,7 +190,7 @@ projects/assets/<模组>/<版本目录>/<命名空间>/lang/en_us.json   ← 建
 | 对照原文文件名 | 固定 `en_us.json`（不打包，仅对照） | MC 语言文件约定 | `en_us.json` |
 | 词典条目 | `dictionary/pending/<任意>.json` | （文件内 `modid`/`key` 字段定位） | `origin_name`/`trans_name` 数组条目 |
 | 术语库 | `glossary/<modid>.json`（模组专属）/ `glossary/mods.json` / `glossary/vanilla.json` | mod 标识 | `create.json` |
-| VP 硬编码补丁 | `vaultpatcher/modules/<模块名>.json`（通用层，全版本生效）；仅某版本类名/字符串不同时才放 `vaultpatcher/modules/<版本组>/<模块名>.json`（版本差异层，同名整体覆盖，沿回退链复用） | 模块头必须含 `_meta.last_verified` | `slate-menu-neoforge.json` |
+| asm 硬编码替换数据 | `asm/<modid>/<mc版本组>/<类全路径>.json`（逐类替换文件）+ `files/`（写入游戏根的文件树）+ `_meta.json` | `_meta` 必含 `last_verified`；key 逐字节一致、`\u0001` 对齐 | `asm/eternal_cultivation/1.21/…` |
 
 **版本组对照**（当前覆盖 1.20.1 及以上全部正式版）：
 
@@ -209,9 +209,9 @@ projects/assets/<模组>/<版本目录>/<命名空间>/lang/en_us.json   ← 建
 - **一个 jar 可以有多个命名空间**（套件类模组常见，如 Slate Menu 一个 jar 七个命名空间）：有几个含 `lang` 的命名空间就翻几套、放几套，各归各的目录（真实案例见 2.5）；
 - **文件格式**：UTF-8 编码（无 BOM）、标准 JSON——一个扁平对象，`"键": "值"` 逐行排列；**只翻译值，键名一个字符都不能改**；同一文件禁止重复键。
 
-### 4.4 硬编码补丁（VP，进阶）
+### 4.4 硬编码替换（asm，进阶）
 
-语言文件覆盖不到的硬编码文本走 Vault Patcher 补丁：放 `vaultpatcher/modules/<命名空间>.json`，`pairs` 的键必须与代码中硬编码字符串**完全一致**（含空格、格式码），模块头**必须**含 `_meta`（`mod_version` / `mc_version` / `last_verified`）。**详细制作教程（七步流程 + 完整案例 + 调试排查）见 [docs/VP-GUIDE.md](docs/VP-GUIDE.md)**；制作前建议先开 Issue 讨论。
+语言文件覆盖不到的硬编码文本走 **asm 替换数据**：放 `asm/<modid>/<mc版本组>/<类全路径>.json`（逐类替换文件，路径即目标类）+ `_meta.json`（`mod_version` / `mc_version` / `last_verified`）；需要往游戏根写文件的放同级 `files/`。`pairs` 的 `key` 必须与代码中硬编码字符串**完全一致**（含空格、格式码、`\u0001`），`value` 的 `\u0001` 个数与 `key` 对齐。**规范见 [docs/ASM-DATA.md](docs/ASM-DATA.md)**；提取方法论见 [docs/HARDCODED-EXTRACT.md](docs/HARDCODED-EXTRACT.md)；制作前建议先开 Issue 讨论。
 
 ## 5. 提交流程（PR）
 
@@ -306,4 +306,4 @@ python src/ai-translate/approve.py --mod-dir <mod_dir> --namespace <ns> --mc-ver
 
 ## 9. 接口冻结提醒
 
-`manifest.json` 字段、Release 资产命名（`pack-{mc_version}-{content}.zip`（forge/neoforge 共用 forge 资产）/ `vp-modules-{mc_version}.zip`）、资源包与 VP 包内部结构为对 j20UpdateMod 的**冻结接口**，禁止在贡献中变更。新增 MC 版本只新增 package，不改旧 package。详见 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) 的"接口冻结红线"。
+`manifest.json` 字段、Release 资产命名（`pack-{mc_version}-{content}.zip`（forge/neoforge 共用 forge 资产）/ `asm-data-{mc_version}.zip`（旧命名资产存量只增不删、不再新增，详见 CHANGELOG））、资源包与 asm 数据内部结构为对 j20UpdateMod 的**冻结接口**，禁止在贡献中变更。新增 MC 版本只新增 package，不改旧 package。详见 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) 的"接口冻结红线"。

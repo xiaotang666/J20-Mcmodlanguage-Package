@@ -1,0 +1,35 @@
+{
+  "name": "内藏之世界",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:worldheart",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你的内世界是一处私人圣所，从 修炼 > 内世界 进入。它以约 7×7 的蓝色平台为中心，世界之心位于其中央。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "完成供奉可扩张岛屿、获得持久加成并显现景致。你的道途会影响配色：正道为明亮与蓝，魔道为暗色与赤红。道途改变时，已生成的地形可能变化。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此处普通建造与挖掘受保护。源莲是刻意的例外，不是允许随意放置机器的许可。请把宝库与商店放在内世界之外。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用内世界界面返回。它会记住你的出发点并检查落地是否安全。离开期间不要堵住那个位置。成长可能逐渐展开；等岛屿成形完毕，不要强行传送。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldheart",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:entry_safety)无法进入时$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:lotuses)培育源莲$(/l)$(br2)$(l:eternal_cultivation:focus)加成与专精$(/l)"
+    }
+  ]
+}

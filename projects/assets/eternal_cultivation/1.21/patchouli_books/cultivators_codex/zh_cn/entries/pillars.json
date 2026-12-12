@@ -1,0 +1,35 @@
+{
+  "name": "三大支柱",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:attuned_worldseed_0",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "每个境界的根基都有 体魄、神魂、悟性。可自行决定先完成哪一项。必须三项全部完成才能进入下一根基；不能只反复缴纳最简单的那一根支柱。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每根支柱需要一枚对应的共鸣世界种子，加上其显示的材料。体魄偏重物质实体，神魂偏重灵性药材，悟性则是混合物加触媒。你可以分批投入以满足要求，不必一次交齐。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每完成一根支柱都会提升你的世界之心等级。十一个境界根基共 33 级。阶数门槛与下一枚丹药取决于已完成的根基，而不只是进度条里的修为量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本书中命名的根基条目列出了独立游玩的消耗与共鸣地点。若整合包或服务器改动进度，以世界之心界面为准。容器未共鸣前绝不要献祭掉。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:attuned_worldseed_0",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:seed_0)地根根基$(/l)$(br2)$(l:eternal_cultivation:seeds)与世界种子共鸣$(/l)$(br2)$(l:eternal_cultivation:focus)加成与专精$(/l)$(br2)$(l:eternal_cultivation:breakthrough)阶与突破丹$(/l)"
+    }
+  ]
+}

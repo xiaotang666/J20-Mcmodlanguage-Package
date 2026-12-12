@@ -1,0 +1,53 @@
+{
+  "name": "药材、丹液与饰品",
+  "category": "eternal_cultivation:cultivation",
+  "icon": "eternal_cultivation:jade_dew_elixir",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "药材与丹液既是材料也是消耗品。其提示会说明真气恢复、修为增益与永久加成。不要未查用途就吃掉最后一份配方材料。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每种药材或丹液的永久加成只生效一次。后续服用仍会恢复真气并增加修为，直到当前上限。一次性的仙丹升级不适用此规则。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "服用丹药不能绕过阶数限制或世界之心根基。真气与修为增益会在当前上限处停止。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把修炼戒指、坠饰、符与遗物装备到对应的饰品栏以获得加成。放在普通背包里不等于已装备。查看实时提示与制作配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "《百草谱》与物品读取同一套效果定义。其源交易所价格仅适用于原生独立商店。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:jade_dew_elixir",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/mortal_meridian_ring",
+      "eternal_output": "eternal_cultivation:mortal_meridian_ring",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/sea_of_qi_elixir",
+      "eternal_output2": "eternal_cultivation:sea_of_qi_elixir"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/jade_dew_elixir",
+      "eternal_output": "eternal_cultivation:jade_dew_elixir",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:exchange)源交易所$(/l)$(br2)$(l:eternal_cultivation:breakthrough)阶与突破丹$(/l)$(br2)$(l:eternal_cultivation:sea_of_qi_elixir)Sea of Qi Elixir$(/l)"
+    }
+  ]
+}

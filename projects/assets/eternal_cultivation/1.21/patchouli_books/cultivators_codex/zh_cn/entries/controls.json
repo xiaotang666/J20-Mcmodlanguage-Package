@@ -1,0 +1,45 @@
+{
+  "name": "操作与本书用法",
+  "category": "eternal_cultivation:first_steps",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "默认操作：F8 打开修炼。Z 施展已选拳法；X 施展已选掌法；C 施展已选武器技法。V 打开阵法。可在 选项 > 控制 > 永恒修仙 中修改。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在修炼菜单中使用“冥想”开始或停止修炼。“功法”打开已学功法库。“内世界”打开其传送与进度界面。“指南”无需实体书籍即可重新打开本法典。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用一本书和纸制作实体法典；任一只手使用即可。阅读不会消耗它，也不会给予修为。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用边角箭头或鼠标滚轮翻页。用目录与搜索浏览主题，用书签页保留有用的条目。右键返回。Esc 关闭书本。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "当书中有对应条目时，配方材料可点击。JEI 对其他类型的配方仍然有用。此羊皮纸版本使用 Patchouli；未安装它时，精简安装仍保留内置参考界面。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:cultivators_codex",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:cultivators_codex",
+      "eternal_output": "eternal_cultivation:cultivators_codex",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:welcome)道始于内$(/l)$(br2)$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:formations)可布置的阵法$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "源交易所",
+  "category": "eternal_cultivation:source_economy",
+  "icon": "eternal_cultivation:source_exchange",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "把源交易所放在内世界之外。右键柜台浏览。它使用与宝库相同的个人余额；购买前请先存入背包中的源石。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "商品会显示价格与所需境界。未解锁的商品也会显示，便于你提前规划。购买会在服务器端检查境界、余额与背包空间。请留出容纳整份商品的空间。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "独立游玩的商品包括药材、丹液与五档修炼匣。在《百草谱》中查询具体数量、价格与解锁境界。修炼匣为随机奖励；并不保证获得其中稀有物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "该原生目录面向独立游玩进度。“维度修仙”整合包的外部商店可能有不同物品与价格。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:source_exchange",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_exchange",
+      "eternal_output": "eternal_cultivation:source_exchange",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:treasury)源宝库$(/l)$(br2)$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:caskets)修炼宝匣$(/l)"
+    }
+  ]
+}

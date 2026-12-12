@@ -1,0 +1,72 @@
+{
+ "pairs": [
+  {
+   "key": "Accept a hunt before fighting.",
+   "value": "请先接取讨伐再开战。"
+  },
+  {
+   "key": "Boss identification icon; spawn eggs are not a crafting ingredient.",
+   "value": "首领识别图标；刷怪蛋不是制作材料。"
+  },
+  {
+   "key": "Contribute damage or formation support; stay alive and nearby.",
+   "value": "造成伤害或提供阵法支援；保持存活并留在附近。"
+  },
+  {
+   "key": "Extra trophy trades give no repeat XP.",
+   "value": "额外兑换战利品不会重复给予经验。"
+  },
+  {
+   "key": "First completion: \u0001 XP.",
+   "value": "首次完成：\u0001 经验。"
+  },
+  {
+   "key": "Guardian Boss Drops",
+   "value": "守护者首领掉落"
+  },
+  {
+   "key": "Imprints are rewards, not mob drops.",
+   "value": "印记是奖励，不是怪物掉落。"
+  },
+  {
+   "key": "Personal trophy for each qualifying hunter. Full inventory? It waits.",
+   "value": "每位符合条件的猎人各得一份个人战利品。背包满了？它会等你。"
+  },
+  {
+   "key": "Qualifying accepted hunters each receive a personal trophy. It waits if inventory is full. Without a qualifying hunt, the normal single trophy drops on the ground.",
+   "value": "符合条件的接取者各得一份个人战利品。背包满时会等待。若无符合条件的讨伐，则按常规在地上掉落一份战利品。"
+  },
+  {
+   "key": "Real sanctum guardian required.",
+   "value": "需要真正的圣所守护者。"
+  },
+  {
+   "key": "Realm: \u0001",
+   "value": "境界：\u0001"
+  },
+  {
+   "key": "Requires an accepted hunt and a credited sanctum kill.",
+   "value": "需要已接取的讨伐，并取得一次计入的圣所击杀。"
+  },
+  {
+   "key": "See your sect master's journal.",
+   "value": "参见你宗门长老的手记。"
+  },
+  {
+   "key": "Submit 1 trophy to your sect master.",
+   "value": "向宗门长老提交 1 件战利品。"
+  },
+  {
+   "key": "Use cultivation attacks.",
+   "value": "请使用修炼攻击。"
+  },
+  {
+   "key": "Guardian Hunt Rewards",
+   "value": "守护者讨伐奖励"
+  },
+  {
+   "key": "Submit to your sect master after a credited hunt.",
+   "value": "完成一次计入的讨伐后向宗门长老提交。"
+  }
+ ]
+}

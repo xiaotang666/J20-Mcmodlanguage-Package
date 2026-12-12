@@ -1,0 +1,25 @@
+{
+  "name": "可布置的阵法",
+  "category": "eternal_cultivation:sects_and_combat",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "学会一门阵法功法后，默认按 V 打开阵法选择器。布置消耗真气并有冷却。你学会的被动增益与临时布置的阵域是两回事。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "三符聚灵阵帮助正在冥想的同伴提升修为与真气。八卦灵阵提供治疗与防护。棱光逆转阵制造减速敌人的阵域。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "查看所选功法的提示与实时阵法界面，了解其消耗、半径与持续时间。阵域是临时的，不是需要搭建的建筑。不要假设多种增益会叠加。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:meditation)冥想与真气$(/l)"
+    }
+  ]
+}

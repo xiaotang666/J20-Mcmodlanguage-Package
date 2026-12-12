@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "You have already learned Void Steps.",
+   "value": "你已学会虚空步。"
+  },
+  {
+   "key": "You learned Void Steps. Creative flight is now available automatically while you have enough Ki.",
+   "value": "你学会了虚空步。真气足够时会自动获得创造飞行。"
+  },
+  {
+   "key": "You must reach the Great Martial Master Realm before you can comprehend Void Steps.",
+   "value": "需先达到大武师境界才能参悟虚空步。"
+  }
+ ]
+}

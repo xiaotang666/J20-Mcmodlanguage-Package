@@ -1,0 +1,31 @@
+{
+  "name": "蚀行宝典",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:eclipse_walking_scripture_manual",
+  "sortnum": 117,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "天品 | 炼体 $(br) 武宗境界 | 魔道$(br2)以内在日蚀包裹修士的血族天性，斩断“阳光即成毁灭”的诅咒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "完全免疫血族的阳光伤害及其有害副作用"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:eclipse_walking_scripture_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

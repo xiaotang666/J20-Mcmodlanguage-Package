@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {
+   "key": "Make inventory space first. No stones were spent.",
+   "value": "请先腾出背包空间。未消耗源石。"
+  },
+  {
+   "key": "Not enough Source Stones. Deposit inventory stones first.",
+   "value": "源石不足。请先存入背包中的源石。"
+  },
+  {
+   "key": "Purchased \u0001 × \u0001.",
+   "value": "已购买 \u0001 × \u0001。"
+  },
+  {
+   "key": "This offer requires \u0001.",
+   "value": "此兑换需要\u0001。"
+  },
+  {
+   "key": "Use your modpack's Source Exchange shop.",
+   "value": "使用你整合包的源交易所商店。"
+  },
+  {
+   "key": "Source Exchange",
+   "value": "源交易所"
+  }
+ ]
+}

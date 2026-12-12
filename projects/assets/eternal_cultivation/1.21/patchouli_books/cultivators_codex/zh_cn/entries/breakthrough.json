@@ -1,0 +1,41 @@
+{
+  "name": "阶与突破丹",
+  "category": "eternal_cultivation:cultivation",
+  "icon": "eternal_cultivation:martial_warrior_breakthrough_pill",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "每个境界有 1 至 9 阶。在提升对应世界之心根基的同时填充修为。体魄、神魂、悟性 是三种不同的供奉，不是同一笔付出的三个名字。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先完成的两项供奉可支持更多阶数；三项全部完成才算完成下一境界丹药所需的根基。丹药无法跳过境界。使用前需到达紧邻前一境界的第九阶并填满其修为条。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "普通突破成功时会消耗丹药。三次大突破则改为开启个人试炼：武宗、武皇与武神。接受的试炼在开始时就会消耗丹药。条件不满足的设置不会消耗。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本书中的境界名称遵循当前游戏内名称。武宗是第四次晋升；武尊是第六次。部分旧的内部物品 ID 为兼容存档保留了历史名称。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:martial_warrior_breakthrough_pill",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/martial_warrior_breakthrough_pill",
+      "eternal_output": "eternal_cultivation:martial_warrior_breakthrough_pill",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:trials)试炼准备$(/l)$(br2)$(l:eternal_cultivation:realm_0)武徒境界$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)"
+    }
+  ]
+}

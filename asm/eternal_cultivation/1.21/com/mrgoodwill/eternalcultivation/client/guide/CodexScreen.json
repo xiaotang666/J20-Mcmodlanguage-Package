@@ -1,0 +1,92 @@
+{
+ "pairs": [
+  {
+   "key": "A recipe ingredient. The Recipes tab shows crafting routes loaded by this world. Some ingredients are gathered in the world or produced by other recipe types.",
+   "value": "一种配方材料。“配方”页显示当前世界加载的制作途径。有些材料需在世界中采集，或由其他类型配方产出。"
+  },
+  {
+   "key": "Active crafting recipes for the items shown here. Special acquisition is explained in the article.",
+   "value": "此处物品当前可用的制作配方。特殊获取方式在正文中说明。"
+  },
+  {
+   "key": "All topics",
+   "value": "全部主题"
+  },
+  {
+   "key": "Category: \u0001. Click to cycle.",
+   "value": "分类：\u0001。点击切换。"
+  },
+  {
+   "key": "Item recipes",
+   "value": "物品配方"
+  },
+  {
+   "key": "Mark",
+   "value": "标记"
+  },
+  {
+   "key": "No crafting recipe loaded. Read the article for special acquisition, or check JEI for other recipe types.",
+   "value": "未加载制作配方。阅读正文了解特殊获取方式，或在 JEI 中查看其他配方类型。"
+  },
+  {
+   "key": "Recipes",
+   "value": "配方"
+  },
+  {
+   "key": "Related: \u0001",
+   "value": "相关：\u0001"
+  },
+  {
+   "key": "Search codex",
+   "value": "搜索法典"
+  },
+  {
+   "key": "Search topics...",
+   "value": "搜索主题……"
+  },
+  {
+   "key": "Shapeless crafting",
+   "value": "无定形制作"
+  },
+  {
+   "key": "Cultivator's Codex",
+   "value": "修仙法典"
+  },
+  {
+   "key": "No matches",
+   "value": "无匹配结果"
+  },
+  {
+   "key": "Crafting table",
+   "value": "工作台"
+  },
+  {
+   "key": "Marks",
+   "value": "标记"
+  },
+  {
+   "key": "Home",
+   "value": "首页"
+  },
+  {
+   "key": "Prev",
+   "value": "上一页"
+  },
+  {
+   "key": "Next",
+   "value": "下一页"
+  },
+  {
+   "key": "Marked",
+   "value": "已标记"
+  },
+  {
+   "key": "Read",
+   "value": "阅读"
+  },
+  {
+   "key": "RELATED",
+   "value": "相关"
+  }
+ ]
+}

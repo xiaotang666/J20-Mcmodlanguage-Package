@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 • Source Exchange: ",
+   "value": "\u0001 • 源交易所： "
+  },
+  {
+   "key": "Cultivation ingredients can be saved for future alchemy.",
+   "value": "修炼材料可以留着以后炼丹。"
+  },
+  {
+   "key": "Each opening is independent; no guaranteed rare after repeated rolls.",
+   "value": "每次开启独立计算；反复抽取不保证出稀有。"
+  },
+  {
+   "key": "No Source Stones, exclusive seeds/bees or breakthrough pills in the pool.",
+   "value": "奖池中不含源石、专属种子/蜜蜂或突破丹。"
+  },
+  {
+   "key": "Requires this cultivation realm and one empty inventory slot.",
+   "value": "需要此修炼境界，并留出一个空背包格。"
+  },
+  {
+   "key": "Right-click: consume one casket for ONE random bundle.",
+   "value": "右键：消耗一个宝匣，获得一份随机奖励。"
+  }
+ ]
+}

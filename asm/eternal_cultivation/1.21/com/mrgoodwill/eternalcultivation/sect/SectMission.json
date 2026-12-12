@@ -1,0 +1,92 @@
+{
+ "pairs": [
+  {
+   "key": "Crimson Ascendancy",
+   "value": "赤道飞升"
+  },
+  {
+   "key": "Deliver 16 obsidian. The obsidian is consumed.",
+   "value": "交付 16 块黑曜石。黑曜石会被消耗。"
+  },
+  {
+   "key": "Deliver 32 amethyst shards. The shards are consumed.",
+   "value": "交付 32 个紫水晶碎片。碎片会被消耗。"
+  },
+  {
+   "key": "Deliver 32 bread. The bread is consumed.",
+   "value": "交付 32 个面包。面包会被消耗。"
+  },
+  {
+   "key": "Deliver 32 rotten flesh. The flesh is consumed.",
+   "value": "交付 32 块腐肉。腐肉会被消耗。"
+  },
+  {
+   "key": "Fuel the Crimson Braziers",
+   "value": "为赤焰火盆添薪"
+  },
+  {
+   "key": "Guardian's Long Vigil",
+   "value": "守护者的长守"
+  },
+  {
+   "key": "Listen to the Abyss",
+   "value": "聆听深渊"
+  },
+  {
+   "key": "Meditate for 180 seconds after accepting.",
+   "value": "接取后冥想 180 秒。"
+  },
+  {
+   "key": "Personally defeat 16 hostile monsters.",
+   "value": "亲自击败 16 只敌对怪物。"
+  },
+  {
+   "key": "Personally defeat 16 zombies or skeletons.",
+   "value": "亲自击败 16 只僵尸或骷髅。"
+  },
+  {
+   "key": "Personally defeat 24 blazes or wither skeletons.",
+   "value": "亲自击败 24 只烈焰人或凋灵骷髅。"
+  },
+  {
+   "key": "Personally defeat 24 endermen.",
+   "value": "亲自击败 24 只末影人。"
+  },
+  {
+   "key": "Personally defeat 48 hostile monsters.",
+   "value": "亲自击败 48 只敌对怪物。"
+  },
+  {
+   "key": "Provision the Disciples",
+   "value": "为弟子筹粮"
+  },
+  {
+   "key": "Purge the Restless",
+   "value": "清剿不安者"
+  },
+  {
+   "key": "Reap the Void Echoes",
+   "value": "收割虚空回响"
+  },
+  {
+   "key": "Rebuild the Spirit Array",
+   "value": "重建灵阵"
+  },
+  {
+   "key": "Reinforce the Eclipse Altar",
+   "value": "加固蚀坛"
+  },
+  {
+   "key": "Seal the Nether Breach",
+   "value": "封印冥隙"
+  },
+  {
+   "key": "Stillness of the Jade Heart",
+   "value": "玉心静定"
+  },
+  {
+   "key": "Trial of the Blood Moon",
+   "value": "血月试炼"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "pairs": [
+  {
+   "key": "Active fist arts. Click a learned card to equip it, then cast with Z.",
+   "value": "主动拳法。点击已学卡片装备，然后按 Z 施展。"
+  },
+  {
+   "key": "Active palm arts. Click a learned card to equip it, then cast with X.",
+   "value": "主动掌法。点击已学卡片装备，然后按 X 施展。"
+  },
+  {
+   "key": "Body-tempering methods, durability, health, and physical resistance.",
+   "value": "炼体功法、耐久、生命与物理抗性。"
+  },
+  {
+   "key": "Equip a learned field, then cast with V. Passive shields remain automatic.",
+   "value": "装备已学阵场，然后按 V 施展。被动护盾仍自动生效。"
+  },
+  {
+   "key": "Footwork, flight, dashes, and spatial movement methods.",
+   "value": "步法、飞行、冲刺与空间移动类功法。"
+  },
+  {
+   "key": "Heavy saber arts focused on force, cleaving, and domination.",
+   "value": "重型刀法，重在力量、劈斩与压制。"
+  },
+  {
+   "key": "Long-reach thrusts, piercing attacks, and battlefield control.",
+   "value": "远距突刺、贯穿攻击与战场控制。"
+  },
+  {
+   "key": "Methods that increase cultivation speed or improve foundations.",
+   "value": "提升修炼速度或改善根基的功法。"
+  },
+  {
+   "key": "Perception, focus, resistance to control, and mental attacks.",
+   "value": "感知、专注、抗控制与心神攻击。"
+  },
+  {
+   "key": "Soul strength, spiritual attacks, summons, and soul protection.",
+   "value": "神魂强度、灵识攻击、召唤与神魂防护。"
+  },
+  {
+   "key": "Sword arts, sword intent, flying swords, and sword formations.",
+   "value": "剑法、剑意、飞剑与剑阵。"
+  },
+  {
+   "key": "Movement",
+   "value": "身法"
+  },
+  {
+   "key": "Mind",
+   "value": "心神"
+  },
+  {
+   "key": "Soul",
+   "value": "神魂"
+  },
+  {
+   "key": "Fist",
+   "value": "拳法"
+  },
+  {
+   "key": "Palm",
+   "value": "掌法"
+  },
+  {
+   "key": "Sword",
+   "value": "剑法"
+  },
+  {
+   "key": "Saber",
+   "value": "刀法"
+  },
+  {
+   "key": "Spear",
+   "value": "枪法"
+  },
+  {
+   "key": "Formation",
+   "value": "阵法"
+  }
+ ]
+}

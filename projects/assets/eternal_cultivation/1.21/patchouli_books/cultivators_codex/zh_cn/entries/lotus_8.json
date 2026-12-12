@@ -1,0 +1,41 @@
+{
+  "name": "缚魂源莲",
+  "category": "eternal_cultivation:source_economy",
+  "icon": "eternal_cultivation:source_lotus_8",
+  "sortnum": 54,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "八阶。需要武皇境界。$(br2)产出：每 24,000 个服务器运行刻产出 324 颗绿源石（20 TPS 下 20 分钟）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "放在你自己内世界岛上的坚实地面。所有等级合计上限五座，不是每阶各五座。收益都会自动记入你的个人宝库余额。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "空手潜行右键可取回你的源莲。请先腾出一个背包空位。随进度提升可替换为更高阶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "睡觉与 /time 不会产生额外收益。关闭单人世界会停止其时钟。已注册的源莲不需要线缆或区块加载器。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:source_lotus_8",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_lotus_8",
+      "eternal_output": "eternal_cultivation:source_lotus_8",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:lotuses)培育源莲$(/l)$(br2)$(l:eternal_cultivation:treasury)源宝库$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "冥想与真气",
+  "category": "eternal_cultivation:cultivation",
+  "icon": "eternal_cultivation:cultivation_cushion",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "修为是修炼进度。真气是功法、阵法与种子共鸣所消耗的能量。它们是两条独立的进度条。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在安全的地方于修炼界面使用“冥想”。移动或被打断会结束一次修炼。修炼蒲团是有帮助的修炼方块；查看其提示与配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修炼会填充当前阶。当世界之心支持时，修为可推进该境界的各阶。到第九阶时，仅填满进度条并不能进入下一境界：你还需要对应的丹药与已完成的根基。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "菜单中的修炼属性会合并你的进度与相关加成。已学的被动功法、已装备的修炼饰品、永久丹药与你的世界之心都会有所帮助。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "冥想还会促进附近受支持的作物。这并不保证每个模组植物都能生长，也不会把源莲变成普通作物。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:cultivation_cushion",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "你的真气气焰",
+      "text": "气焰只在修炼时出现。早期境界的显化很小，会随境界与阶提升；只有武神才展现完整形态。正道修炼展开玉与金的天莲。魔道修炼升起赤焰与暗影。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "双道合一",
+      "text": "通过创造模式修炼书同时掌握两道，会显化为一条黑龙环绕着带白色瀑布的石山，没有莲花。山、池与水都是装饰性的，不放置任何方块。已学功法会添加细微点缀。这些视觉效果不提供额外战斗加成。停止冥想即可散去显化。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "视觉舒适度",
+      "text": "用第三人称视角可看到完整气焰。第一人称只保留低处、边缘的光丝。/ki_visuals subtle 减弱效果；/ki_visuals off 隐藏气焰与内世界飞行真气。/ki_visuals full 恢复。粒子设置也会降低细节。战斗预警仍然可见。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/cultivation_cushion",
+      "eternal_output": "eternal_cultivation:cultivation_cushion",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:breakthrough)阶与突破丹$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:techniques)学习与装备功法$(/l)"
+    }
+  ]
+}

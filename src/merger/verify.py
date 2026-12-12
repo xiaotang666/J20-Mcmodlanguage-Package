@@ -8,7 +8,6 @@
   新方案——整数或 [major, minor] 元组）、description 含 i18n 署名
 - assets/<namespace>/lang/zh_cn.* 至少存在一份
 - LICENSE-i18n / LICENSE-j20 / ATTRIBUTION.md 均在包内
-- vaultpatcher/modules/ 若存在则结构正确（.json 直接位于该目录下）
 """
 from __future__ import annotations
 
@@ -56,10 +55,6 @@ def verify_zip(path: Path) -> list[str]:
             if req not in names:
                 errors.append(f"缺少 {req}")
 
-        vp = [n for n in names if n.startswith("vaultpatcher/")]
-        bad_vp = [n for n in vp if not (n.startswith("vaultpatcher/modules/") and n.endswith(".json"))]
-        if bad_vp:
-            errors.append(f"vaultpatcher/ 下存在非法路径：{bad_vp}")
     return errors
 
 

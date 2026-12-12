@@ -1,0 +1,11 @@
+{
+  "library.tooltip.count": "本槽已存：%s",
+  "block.cultivation_library.cultivation_library": "修炼藏经阁",
+  "itemGroup.cultivation_library": "修炼藏经阁",
+  "library.search": "搜索秘籍……",
+  "library.help": "单击：取出一本。Shift 单击：批量转移书籍。手持书右键书架可存入。可搜索书名或物品 ID。自动化设备可从任意一面接入。",
+  "library.tooltip.capacity": "512 种书籍；每槽 4,096 本。溢出不会销毁。",
+  "library.tooltip.automation": "全侧面：漏斗、物品管道与 AE2 存储总线。",
+  "library.tooltip.learned": "存放多余秘籍；已学会的功法永久保留。",
+  "library.tooltip.stored": "存有归档书籍。内容随方块一同搬运。"
+}

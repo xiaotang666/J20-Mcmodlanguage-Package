@@ -1,0 +1,29 @@
+{
+  "name": "选择誓言",
+  "category": "eternal_cultivation:sects_and_combat",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在独立游玩中，于新生成的主世界区块寻找青云殿或赤蚀殿。右键其祭坛，选择正道或魔道。/cultivationsect 提供游戏内帮助。整合包可能把殿堂移到其他维度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在普通生存中，誓言是慎重且永久的决定。对立的已学功法会被封印而非删除。敌对宗门居民会一见即攻；长老与掌门十分危险。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "完成祭坛任务可获得宗门功勋，并解锁其秘籍目录。秘籍可能要求你的境界、已完成任务数、对应道途与足够功勋。源石不能替代宗门功勋。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "加入宗门后，你可以为自己的前哨制作对应宗门祭坛。查看实时配方。与宗门居民和长老交谈可获取活动与守护讨伐。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:guardians)守护者与其界域$(/l)$(br2)$(l:eternal_cultivation:immortals)仙界$(/l)"
+    }
+  ]
+}

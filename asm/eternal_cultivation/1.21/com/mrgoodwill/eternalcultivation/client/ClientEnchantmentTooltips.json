@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Crafting requires the \u0001 oath.",
+   "value": "制作需要\u0001誓言。"
+  },
+  {
+   "key": "Pledge at a sect hall first; then use a normal crafting table.",
+   "value": "请先在宗门大殿立誓，然后使用普通工作台。"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "无法进入时",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你必须站在地面、未骑乘、未滑翔。落地并关闭悬浮或飞行。不要求特殊地板材料：进入检查依据的是你的着地状态。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "造成或受到伤害会开启十秒战斗锁定。在这十秒内不要再造成或受到伤害。进行中的修炼试炼或守护者竞技场也会阻止进入。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "按下进入后，在三秒的进入引导期间保持不动且不受伤害。移动、切换维度、死亡或进入旁观者模式都会中断。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "请仔细阅读提示原文：当前版本会区分着地状态、战斗冷却与进行中的战斗。若异常持续存在，请记录该提示、你的版本与 latest.log。不要通过修改玩家数据或删除内世界来绕过。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:inner_world)内藏之世界$(/l)$(br2)$(l:eternal_cultivation:troubleshooting)进度卡住时$(/l)"
+    }
+  ]
+}

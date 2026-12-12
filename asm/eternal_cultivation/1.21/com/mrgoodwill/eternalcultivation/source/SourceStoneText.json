@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "1 \u0001 Source Stone",
+   "value": "1 颗\u0001源石"
+  },
+  {
+   "key": "= \u0001 \u0001 Source Stones",
+   "value": "= \u0001 \u0001 源石"
+  },
+  {
+   "key": "Conversion is lossless in both directions.",
+   "value": "双向兑换均无损耗。"
+  },
+  {
+   "key": "Craft 1 alone → 9 \u0001 stones.",
+   "value": "单独制作 1 个 → 9 颗\u0001源石。"
+  },
+  {
+   "key": "Craft 9 together → 1 \u0001 stone.",
+   "value": "9 个一起制作 → 1 颗\u0001源石。"
+  }
+ ]
+}

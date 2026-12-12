@@ -1,0 +1,72 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 \u0001 Art",
+   "value": "\u0001 \u0001 技法"
+  },
+  {
+   "key": "\u0001 Path only",
+   "value": "仅限\u0001道途"
+  },
+  {
+   "key": "After learning: Cultivation Menu (default F8) → Techniques → equip",
+   "value": "学习后：修炼菜单（默认 F8）→ 功法 → 装备"
+  },
+  {
+   "key": "Cast equipped technique with \u0001",
+   "value": "用 \u0001 施展已装备功法"
+  },
+  {
+   "key": "Hold the matching weapon in your main hand",
+   "value": "主手持对应武器"
+  },
+  {
+   "key": "Only your strongest breathing method sets cultivation speed",
+   "value": "只有你最强的吐纳法决定修炼速度"
+  },
+  {
+   "key": "Passive after learning • No equipped slot needed",
+   "value": "学会后被动 • 无需装备栏位"
+  },
+  {
+   "key": "Path arts replace this visual; passive bonus stays",
+   "value": "道途功法会替换此视觉；被动加成保留"
+  },
+  {
+   "key": "Requires: \u0001",
+   "value": "需要：\u0001"
+  },
+  {
+   "key": "Right-click to comprehend",
+   "value": "右键参悟"
+  },
+  {
+   "key": "This is an \u0001 manual. Pledge that path at a sect altar before learning it.",
+   "value": "这是\u0001秘籍。请先在宗门祭坛立誓加入该道途再学习。"
+  },
+  {
+   "key": "You comprehended \u0001.",
+   "value": "你参悟了\u0001。"
+  },
+  {
+   "key": "You have already learned \u0001.",
+   "value": "你已学会\u0001。"
+  },
+  {
+   "key": "You must reach the \u0001 before you can comprehend \u0001.",
+   "value": "需先达到\u0001才能参悟\u0001。"
+  },
+  {
+   "key": "Bonuses:",
+   "value": "加成："
+  },
+  {
+   "key": "No sect required • Usable with either path",
+   "value": "无需宗门 • 两道通用"
+  },
+  {
+   "key": "Select in Techniques, then use your bound \u0001 key",
+   "value": "在“功法”中选中，然后按你绑定的 \u0001 键"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Could not set adult age for {}",
+   "value": "无法为 {} 设置成年年龄"
+  },
+  {
+   "key": "Shattered Meridian dragon-only spawning is active (maximum {} loaded dragons)",
+   "value": "碎脉界仅生成真龙已启用（最多加载 {} 条真龙）"
+  }
+ ]
+}

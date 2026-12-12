@@ -1,0 +1,55 @@
+{
+  "name": "源石的四种颜色",
+  "category": "eternal_cultivation:source_economy",
+  "icon": "eternal_cultivation:source_stone_green",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "源石是经济体系中的货币，与真气、宗门功勋相互独立。$(br2)9 绿 = 1 蓝。$(br)9 蓝 = 1 黄 = 81 绿。$(br)9 黄 = 1 红 = 729 绿。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "用工作台把九颗同级源石压缩为下一色。也可把高一色源石分解回九颗低一色。这些换算不损失价值。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "宝库会保存你的个人余额，并允许你按面额取出。存入源石是把其价值换入余额，并不是损失其高等级价值。悬停各颜色可查看换算价值。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:source_stone_green",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_stone_yellow_compress",
+      "eternal_output": "eternal_cultivation:source_stone_yellow",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/source_stone_red_compress",
+      "eternal_output2": "eternal_cultivation:source_stone_red"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_stone_blue_compress",
+      "eternal_output": "eternal_cultivation:source_stone_blue",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/source_stone_blue_unpack",
+      "eternal_output2": "eternal_cultivation:source_stone_green"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_stone_red_unpack",
+      "eternal_output": "eternal_cultivation:source_stone_yellow",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/source_stone_yellow_unpack",
+      "eternal_output2": "eternal_cultivation:source_stone_blue"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:lotuses)培育源莲$(/l)$(br2)$(l:eternal_cultivation:treasury)源宝库$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

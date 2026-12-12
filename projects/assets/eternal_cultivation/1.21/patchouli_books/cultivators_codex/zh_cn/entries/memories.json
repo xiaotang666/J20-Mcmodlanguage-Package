@@ -1,0 +1,35 @@
+{
+  "name": "忆庭与发现",
+  "category": "eternal_cultivation:exploration",
+  "icon": "eternal_cultivation:memory_stele_0",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "守护界域中还藏有忆庭与发现遗物。与周围符文交互或开始挑战前，先阅读中央的铭文。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "右键忆碑可阅读其传说与说明。符合条件时潜行右键开始其个人试炼。记忆内容可能传授传承，而不是给予普通可制作的秘籍。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "发现遗物依赖其周围的符文方块。请保持结构完整。遵循铭文提示；奖励按玩家记录，不能靠重复领取同一次发现来刷取。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这些是探索活动，与花费世界之心材料或购买功法秘籍不同。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:memory_stele_0",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:guardians)守护者与其界域$(/l)$(br2)$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:ascension)飞升台$(/l)"
+    }
+  ]
+}

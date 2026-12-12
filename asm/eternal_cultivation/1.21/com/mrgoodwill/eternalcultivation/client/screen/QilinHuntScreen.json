@@ -1,0 +1,72 @@
+{
+ "pairs": [
+  {
+   "key": "A one-time hunt for cultivators of Martial Supreme Realm or higher.",
+   "value": "武圣境界及以上修士的一次性讨伐。"
+  },
+  {
+   "key": "Current hearts in inventory: \u0001.",
+   "value": "背包中现有心材：\u0001。"
+  },
+  {
+   "key": "Defeat the guardian, collect its guaranteed Jadeflame Heart, and bring one back to a master of your sect. Nearby hunters share kill credit, but each turn-in requires its own heart.",
+   "value": "击败守护者，取得其必掉的玉焰心，带回一颗交给你宗门的长老。附近的猎人共享击杀记录，但每次交付都需各自的心。"
+  },
+  {
+   "key": "Find a Jadeflame Spring in new Shattered Meridian chunks. Its Qilin guards a sealed pool of Primordial Jade Essence. Accept this hunt BEFORE defeating the guardian.",
+   "value": "在碎脉界的新区块中寻找玉焰泉。其麒麟守护着一池封印的原初玉髓。请先接取本讨伐，再击败守护者。"
+  },
+  {
+   "key": "Requires your sect oath + Martial Supreme",
+   "value": "需要你的宗门誓言 + 武圣境界"
+  },
+  {
+   "key": "Reward: 4 Celestial Beast Imprints. In Dimensional Cultivation, scan one imprint into a Memory Chip, then place the chip in Chip Storage. Combine the four guardians' imprints into the seal used by the Genesis Dao blueprint.",
+   "value": "奖励：四枚天兽印记。在“维度修仙”中，把一枚印记扫描成记忆芯片，再将芯片放入芯片存储。把四位守护者的印记合成蓝图“创世道”所需的印。"
+  },
+  {
+   "key": "The Jadeflame Covenant",
+   "value": "玉焰盟约"
+  },
+  {
+   "key": "The spring holds 25 buckets. In the modpack, renew an acquired sample with consumed Yin-Yang catalysts in a Dissolution Chamber, vaporize it in the Rotary Condensentrator, then combine the vapor with solid antimatter in an Antiprotonic Nucleosynthesizer for matter crystals.",
+   "value": "此泉有 25 桶。在整合包中，用消耗的阴阳催化物在溶解室中再生已取的样本，在旋转凝聚器中汽化，再用反质子核合成器把蒸汽与固态反物质合成物质水晶。"
+  },
+  {
+   "key": "Close",
+   "value": "关闭"
+  },
+  {
+   "key": "Refresh progress",
+   "value": "刷新进度"
+  },
+  {
+   "key": "Accept hunt",
+   "value": "接取讨伐"
+  },
+  {
+   "key": "Accepted: defeat a spring guardian.",
+   "value": "已接取：击败泉水守护者。"
+  },
+  {
+   "key": "Guardian defeated: return one Jadeflame Heart.",
+   "value": "守护者已击败：交回一颗玉焰心。"
+  },
+  {
+   "key": "Completed. You may trade another heart for replacement imprints; this grants no additional quest reward.",
+   "value": "已完成。你可以再用一颗心换取替代印记；这不会额外给予任务奖励。"
+  },
+  {
+   "key": "Submit heart",
+   "value": "提交心材"
+  },
+  {
+   "key": "Trade heart for imprints",
+   "value": "用心材兑换印记"
+  },
+  {
+   "key": "SECT MASTER / GUARDIAN HUNT",
+   "value": "宗门长老 / 守护者讨伐"
+  }
+ ]
+}

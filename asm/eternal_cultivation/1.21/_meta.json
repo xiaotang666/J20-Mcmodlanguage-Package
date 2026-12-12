@@ -1,0 +1,9 @@
+{
+ "name": "Eternal Cultivation 硬编码汉化",
+ "authors": "小坣",
+ "desc": "Eternal Cultivation 0.25.6 界面/图鉴/JEI 等硬编码文本汉化",
+ "mod_version": "0.25.6",
+ "mc_version": "1.21",
+ "last_verified": "2026-12-11",
+ "note": "译文口径（2026-12-12）：他们（v4 改包）有的用他们的，没有的用我们的；修仙独有术语见 glossary/eternal_cultivation.json。仅含硬编码替换，不含资源包可汉化内容。"
+}

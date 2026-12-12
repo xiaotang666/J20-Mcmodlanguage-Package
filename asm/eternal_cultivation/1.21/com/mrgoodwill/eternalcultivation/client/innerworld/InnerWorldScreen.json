@@ -1,0 +1,208 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001\u0001 focus",
+   "value": "\u0001\u0001 专精"
+  },
+  {
+   "key": "< Previous",
+   "value": "< 上一页"
+  },
+  {
+   "key": "Body adds health; Spirit adds maximum Ki and regeneration; Insight adds meditation speed and technique damage. The totals above include your active focus. The Cultivation menu includes these health, Ki and meditation bonuses and shows the separate technique and armor bonuses. No extra damage reduction is granted.",
+   "value": "体魄加生命；神魂加真气上限与回复；悟性加冥想速度与技法伤害。以上合计已包含你的主动专精。“修炼”菜单包含这些生命、真气与冥想加成，并单独显示技法与护甲加成。不会额外给予伤害减免。"
+  },
+  {
+   "key": "Body consumes structural materials; Spirit consumes essence-rich materials; Insight needs both and an advanced realm core or seal. Each pillar uses exactly ONE attuned Worldseed. The three offerings have different costs.",
+   "value": "体魄消耗结构材料；神魂消耗富灵材料；悟性两者都要，还需高阶境界核心或符印。每根支柱恰好使用一枚共鸣世界种子。三份供奉的消耗各不相同。"
+  },
+  {
+   "key": "Choose \u0001 focus",
+   "value": "选择\u0001专精"
+  },
+  {
+   "key": "Choose Body, Spirit or Insight in ANY order. Your first completed pillar supports stages 2-4; the second supports 5-7. Completing ALL THREE supports 8-9 and the next realm's Foundation. Full cultivation bars, pills and trials still apply.",
+   "value": "体魄、神魂、悟性可任意顺序选择。第一根完成的支柱支撑第 2-4 阶；第二根支撑第 5-7 阶。三根全部完成才支撑第 8-9 阶与下一境界的根基。修为满格、丹药与试炼仍然照旧。"
+  },
+  {
+   "key": "Choose near your heart, out of combat. 60-second change cooldown.",
+   "value": "在心之旁、非战斗状态下选择。切换冷却 60 秒。"
+  },
+  {
+   "key": "Complete foundations: \u0001 / 11 | Active focus: \u0001",
+   "value": "已完成根基：\u0001 / 11 | 当前专精：\u0001"
+  },
+  {
+   "key": "Confirm focus change",
+   "value": "确认切换专精"
+  },
+  {
+   "key": "Confirm sacrifice (items consumed)",
+   "value": "确认献祭（物品会被消耗）"
+  },
+  {
+   "key": "Craft a Worldseed Vessel for your current realm. Hold it in your offhand and meditate in its listed dimension. JEI shows its recipe and attunement.",
+   "value": "为你当前境界制作一个世界种子容器。副手持之，在其标注的维度中冥想。JEI 可查看配方与共鸣条件。"
+  },
+  {
+   "key": "Deposit matching items",
+   "value": "存入对应物品"
+  },
+  {
+   "key": "Each pillar grants 3 growth points and 3 points of its fixed focus (the final Immortal pillar grants 2). Growth gives health, maximum Ki, regeneration and faster meditation. A maturity bonus increases with the square of your growth, making later levels substantially stronger.",
+   "value": "每根支柱提供 3 点成长与 3 点其固定专精（最后一根仙道支柱给 2 点）。成长带来生命、真气上限、回复与更快的冥想。成熟加成随成长的平方提升，因此后期等级强得多。"
+  },
+  {
+   "key": "Each pillar saves its own partial deposits through death and relog. Switching pillars does not lose materials. Completed pillars cannot be paid twice. Only main inventory items are consumed.",
+   "value": "每根支柱各自保存投入进度，死亡与重登都不会丢失。切换支柱不会损失材料。已完成的支柱不能重复投入。只消耗主背包中的物品。"
+  },
+  {
+   "key": "Enter",
+   "value": "进入"
+  },
+  {
+   "key": "Enter and approach the heart to sacrifice. Preview only here.",
+   "value": "进入并靠近世界之心进行献祭。此处仅供预览。"
+  },
+  {
+   "key": "Enter from safe ground after 10 seconds out of combat. Stand still for 3 seconds. Return uses your saved safe location. Old attained stages are retained.",
+   "value": "脱离战斗 10 秒后从安全地面进入。保持静止 3 秒。返回时使用你保存的安全位置。已达成的阶数会保留。"
+  },
+  {
+   "key": "Final form: Lv. 33 + Martial God Stage 9 + your Immortal path reward. See How it works.",
+   "value": "最终形态：33 级 + 武帝第九阶 + 你的仙道奖励。见“机制说明”。"
+  },
+  {
+   "key": "Final transformation: complete Worldheart level 33, reach Martial God Stage 9, and finish your own Immortal Realm path. Orthodox: absorb the Immortal Elixir to awaken Heaven Within. Demonic: master the Creative Cultivation Book after defeating both leaders to awaken Sovereign of the Abyss. A celestial crown, new sky and six satellite islands mark your attainment. This is a prestige transformation, not another stacking damage buff.",
+   "value": "最终蜕变：世界之心达到 33 级、踏入武帝第九阶，并走完你自己的仙界道途。正道：服下仙丹以觉醒“心中天”。魔道：击败两位掌门后精通《创造修炼书》以觉醒“深渊之主”。天冠、新天空与六座浮岛标志你的成就。这是荣耀蜕变，不是又一层叠伤害加成。"
+  },
+  {
+   "key": "Focus & World",
+   "value": "专精与世界"
+  },
+  {
+   "key": "Focus & World: after ALL THREE first-foundation pillars, choose one specialization near your heart. Per complete foundation: Body +2 armor and +1 toughness; Spirit +250 Ki and +10 Ki/sec; Insight martial-technique Ki cost -3% (up to 33%). Only one focus is active. Free changes require 10 seconds out of combat and have a 60-second cooldown. These do not replace sacrifices.",
+   "value": "专精与世界：三根首套根基支柱全部完成后，在心旁选择一个专精。每完成一套根基：体魄 +2 护甲与 +1 韧性；神魂 +250 真气与 +10 真气/秒；悟性武技真气消耗 -3%（最多 33%）。同时只有一个专精生效。免费切换需脱离战斗 10 秒，冷却 60 秒。这些不替代献祭。"
+  },
+  {
+   "key": "How it works",
+   "value": "机制说明"
+  },
+  {
+   "key": "Inner World — The Worldheart",
+   "value": "内世界 —— 世界之心"
+  },
+  {
+   "key": "Next >",
+   "value": "下一页 >"
+  },
+  {
+   "key": "Old growth and bonuses are kept. An unfinished old offering is returned safely to inventory as space permits. A partly completed old stage group only grants its remaining growth points.",
+   "value": "原有成长与加成保留。未完成的旧供奉会在空间允许时安全退回背包。部分完成的旧阶组只发放剩余成长点。"
+  },
+  {
+   "key": "Pavilion",
+   "value": "楼阁"
+  },
+  {
+   "key": "Scenery milestones: Lv. 3 trees; 9 monuments; 15 islets; 21 grove; 27 distant gardens.",
+   "value": "景物里程碑：3 级树木；9 级纪念碑；15 级小岛；21 级林地；27 级远景园林。"
+  },
+  {
+   "key": "Scenery unfolds at Worldheart levels 3, 9, 15, 21 and 27: spirit trees, inscribed monuments and distant floating islets. Orthodox trees are turquoise; Demonic trees are crimson. Existing scenery follows your sect when it is unmodified. Obstructed sites stay untouched. Normal growth and scenery unfold gradually while inside.",
+   "value": "景物在世界之心 3、9、15、21、27 级展开：灵树、刻文碑与远处浮岛。正道树为青绿；魔道树为绯红。未被改动的既有景物会随你的宗门变化。被阻挡的位置保持原样。进入其中时，正常成长与景物会逐渐展开。"
+  },
+  {
+   "key": "The Inner World is a protected sanctuary: no placing or breaking blocks, including in Creative. Use the heart to grow it instead. Existing player-built blocks are preserved.",
+   "value": "内世界是受保护的圣地：不能放置或破坏方块，创造模式也不行。请用世界之心来生长它。玩家已建造的方块会保留。"
+  },
+  {
+   "key": "Waiting for your personal Worldheart...",
+   "value": "正在等待你的个人世界之心……"
+  },
+  {
+   "key": "Your island expands gradually while you are inside. The operator command /worldheart set queues fast, bounded terrain catch-up. At Worldheart level 5, BOTH paths gain a waterfall and lake behind the pad if clear: mossy blue Orthodox banks or dark crimson Demonic banks. Learning the Creative Cultivation Book makes the inner region Orthodox and outer ring Demonic. Flying Ki follows your path and grows with your progress; Minimal particles disables the extra trails. See the Worldheart and Your Inner World quest page.",
+   "value": "你在其中时岛屿会逐渐扩张。管理员命令 /worldheart set 会排队快速、有限的地形追上。世界之心 5 级时，若后方空旷，两道都会获得瀑布与湖泊：长苔的蓝色正道岸或暗红魔道岸。学会《创造修炼书》会让内圈为道，外环为魔。飞行真气随你的道途与进度提升；“最少”粒子会关闭额外轨迹。详见“世界之心”与“你的内世界”任务页。"
+  },
+  {
+   "key": "Cultivation",
+   "value": "修炼"
+  },
+  {
+   "key": "Done: ",
+   "value": "已完成： "
+  },
+  {
+   "key": "Your Inner World is fully developed.",
+   "value": "你的内世界已完全建成。"
+  },
+  {
+   "key": "Foundation ready — use your realm pill.",
+   "value": "根基已备 —— 使用你境界的突破丹。"
+  },
+  {
+   "key": "Choose any pillar. All three are required. Deposits are saved.",
+   "value": "任选一根支柱。三根都必须完成。已投入的材料会保存。"
+  },
+  {
+   "key": "Complete all THREE first-foundation pillars to unlock focus.",
+   "value": "完成首套根基的三根支柱即可解锁专精。"
+  },
+  {
+   "key": "Final form awakened: six satellites and a celestial crown.",
+   "value": "最终形态已觉醒：六颗卫星与一顶天冠。"
+  },
+  {
+   "key": "Lv. \u0001/33 | \u0001 | Stage \u0001/9",
+   "value": "\u0001 级/33 | \u0001 | 第 \u0001/9 阶"
+  },
+  {
+   "key": "+\u0001 HP   +\u0001 Ki   +\u0001 Ki/s",
+   "value": "+\u0001 生命   +\u0001 真气   +\u0001 真气/秒"
+  },
+  {
+   "key": "Meditation +\u0001%   Techniques +\u0001%",
+   "value": "冥想 +\u0001%   功法 +\u0001%"
+  },
+  {
+   "key": "\u0001 | \u0001 / 3 complete — \u0001",
+   "value": "\u0001 | \u0001 / 3 已完成 — \u0001"
+  },
+  {
+   "key": "Body: +\u0001 armor and +\u0001 toughness.",
+   "value": "体魄：+\u0001 护甲、+\u0001 韧性。"
+  },
+  {
+   "key": "Spirit: +\u0001 maximum Ki and +\u0001 Ki/sec.",
+   "value": "神魂：+\u0001 真气上限、+\u0001 真气/秒。"
+  },
+  {
+   "key": "Insight: martial-technique Ki cost -\u0001% (maximum 33%).",
+   "value": "悟性：武技真气消耗 -\u0001%（最多 33%）。"
+  },
+  {
+   "key": "Focus can change again in up to \u0001 seconds.",
+   "value": "最多 \u0001 秒后可再次切换专精。"
+  },
+  {
+   "key": "Return",
+   "value": "返回"
+  },
+  {
+   "key": "Offerings",
+   "value": "供奉"
+  },
+  {
+   "key": " Realm",
+   "value": " 境界"
+  },
+  {
+   "key": "Spirit",
+   "value": "神魂"
+  },
+  {
+   "key": "Insight",
+   "value": "悟性"
+  }
+ ]
+}

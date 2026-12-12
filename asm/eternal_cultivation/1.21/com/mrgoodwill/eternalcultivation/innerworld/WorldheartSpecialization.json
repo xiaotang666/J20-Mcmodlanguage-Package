@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "Cannot change Worldheart focus during combat: \u0001s remaining. Dealing or receiving damage restarts the 10-second timer.",
+   "value": "战斗中无法切换世界之心专精：还剩 \u0001 秒。造成或受到伤害会重置这 10 秒计时。"
+  },
+  {
+   "key": "Worldheart focus: \u0001. One focus is active; change again at your heart after 60 seconds.",
+   "value": "世界之心专精：\u0001。只有一个专精生效；60 秒后可在你的心处再次切换。"
+  },
+  {
+   "key": "Spirit",
+   "value": "神魂"
+  },
+  {
+   "key": "Insight",
+   "value": "悟性"
+  },
+  {
+   "key": "Unchosen",
+   "value": "未选择"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "进度卡住时",
+  "category": "eternal_cultivation:first_steps",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "修为条满了？检查世界之心是否支持当前阶。第九阶满时，需完成三根支柱并使用下一境界的丹药。某些大突破还需要试炼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "容器不共鸣？必须恰好一个容器在副手。你必须在冥想、处于其指定维度、达到所需境界，且每秒真气充足。悬停可看进度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "无法进入内世界？阅读具体阻止原因。落地、下坐骑、停止滑翔，等战斗结束，并完成进行中的试炼或守护战斗。进入引导期间保持不动。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "源莲不产出？确认它注册在你自己的岛上且在五座上限内。宝库保存的是货币，不是花朵库存。等待服务器运行刻；睡觉与关闭世界都不会产生收益。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "配方缺失？本书只显示当前世界实际加载的配方。服务器或整合包可以更改它们。宗门购买、记忆传承、种子共鸣等特殊获取方式会在相关条目中说明，而不会编造成制作配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "若问题持续，请保存 latest.log、模组版本、提示原文与复现步骤。测试前备份存档。不要把删除进度数据当作排查的第一步。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:entry_safety)无法进入时$(/l)$(br2)$(l:eternal_cultivation:seeds)与世界种子共鸣$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:lotuses)培育源莲$(/l)"
+    }
+  ]
+}

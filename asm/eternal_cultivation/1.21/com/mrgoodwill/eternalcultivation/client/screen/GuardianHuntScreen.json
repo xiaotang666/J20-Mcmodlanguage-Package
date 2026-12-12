@@ -1,0 +1,168 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 / \u0001. Complete the \u0001 covenant, then accept this hunt. Craft and use the matching realm seal to enter \u0001. Use an Explorer's Compass THERE to find a \u0001.",
+   "value": "\u0001 / \u0001。先完成\u0001之誓，再接受本讨伐。制作并使用对应的界域符进入\u0001。到了那里用探险者指南针寻找\u0001。"
+  },
+  {
+   "key": "Additional contributing fighters increase guardian health by 45% each, capped at six fighters. The current health percentage is preserved. Orange warnings mark danger; the recovery chime signals a 30% damage-opening window. A party wipe resets the guardian. Death grants 90 seconds of grave-recovery grace against that guardian; casting a damaging cultivation attack rejoins the fight.",
+   "value": "每多一位参战者会使守护者生命提高 45%，最多六人。当前生命百分比会保留。橙色警告标记危险；恢复钟声表示 30% 的伤害破绽窗口。全队阵亡会重置守护者。死亡后对该守护者有 90 秒墓地恢复宽限；施展会造成伤害的修炼攻击即重回战斗。"
+  },
+  {
+   "key": "Combat rules: use your equipped fist, palm, sword, saber or spear technique. Ordinary swings, arrows, machines and environmental damage cannot hurt guardians. The 28-block ward suppresses flight, mounts and escape teleports until the guardian dies or the encounter ends. Creative/spectator administrators are exempt from the movement lock.",
+   "value": "战斗规则：使用已装备的拳、掌、剑、刀或枪技法。普通挥击、箭矢、机械与环境伤害都伤不到守护者。28 格结界会压制飞行、坐骑与逃生传送，直到守护者死亡或战斗结束。创造/旁观管理员不受移动锁定限制。"
+  },
+  {
+   "key": "Cooperative hunts: contribute at least 1% of the guardian's solo maximum health in technique damage, or provide 10 seconds of allied formation support. Stay alive, within 64 blocks and active in the last 30 seconds when it dies. Accept the hunt first. Your trophy waits safely if your inventory is full; make space to receive it. Bystanders earn no free hunt credit.",
+   "value": "合作讨伐：以技法伤害造成守护者单人最大生命至少 1%，或提供 10 秒的友方阵法支援。它死亡时你必须存活、在 64 格内且最近 30 秒内有行动。请先接取讨伐。背包满时你的战利品会安全等待；腾出空间即可领取。旁观者不会白得讨伐记录。"
+  },
+  {
+   "key": "Devouring Vortex pulls from 18 blocks away, then releases for one second before a heavy 11-block blast. Escape the ring or use solid cover! Jump low shockwaves, dodge its bite and sidestep shell rushes. Rush recovery grants 30% bonus damage before armour; tucked shell guard reduces incoming damage to 25%.",
+   "value": "噬魂旋涡会从 18 格外吸拽，然后停一秒，再放出 11 格重爆。逃出圆环或找实体掩体！跳过低冲击波，躲开撕咬，侧移避开甲壳冲撞。冲锋后的恢复期会使它受到的伤害加成 30%（护甲前）；收壳防御会把受到的伤害降到 25%。"
+  },
+  {
+   "key": "First restore life: the Qilin's imprint lets your master trace Cinder Heaven. Submit its heart, accept the Phoenix hunt, then craft and use a Cinder Heaven Seal. Each later realm also requires its own crafted seal.",
+   "value": "先复苏生命：麒麟的印记能让你的师父追溯烬天。交付其心、接受凤凰讨伐，然后制作并使用烬天符。之后每个境界也都需要各自制作的符。"
+  },
+  {
+   "key": "In the modpack, use a Rotary Condensentrator to turn Jade Essence into vapour, then combine the vapour with solid antimatter in an Antiprotonic Nucleosynthesizer for matter-rich crystals. Celestial Beast Imprints join the three other imprints in the Four Guardians Seal.",
+   "value": "在整合包中，用旋转凝聚器把玉髓变成蒸汽，再用反质子核合成器把蒸汽与固态反物质合成富物质水晶。天兽印记与其余三枚印记合入“四灵守护印”。"
+  },
+  {
+   "key": "Last, restore stability. Unanchored life, flame and tide would tear the meridian apart again. Xuanwu's shell provides the binding pattern. Unite the four imprints into the Four Guardians Seal for the Genesis Dao blueprint.",
+   "value": "最后，重固稳定。无锚的生、焰与潮会再次撕碎经脉。玄武之壳提供束缚之纹。把四枚印记合成“四灵守护印”，以得创世道蓝图。"
+  },
+  {
+   "key": "Martial Sovereign",
+   "value": "武尊"
+  },
+  {
+   "key": "Normal seal use returns from a guardian realm to the world where you entered. Keep the seal with you. Travel is disabled during an active guardian encounter. Legacy accepted/completed hunts and existing Shattered Meridian sanctums remain valid.",
+   "value": "正常使用界符会从守护者界域回到你进入时的世界。请随身携带此符。守护者战斗期间无法传送。旧的已接/已完成讨伐与既有碎脉界圣所仍然有效。"
+  },
+  {
+   "key": "One-time hunt. Accept BEFORE defeating the guardian.",
+   "value": "一次性讨伐。请在击败守护者之前接取。"
+  },
+  {
+   "key": "Replication (modpack): scan an imprint in a powered Identification Chamber using a Memory Chip. Wait for 100%, move the chip to Chip Storage, then request imprints at the terminal. Matter per imprint: Qilin 16,384; Phoenix 24,576; Tidal 32,768; Xuanwu 40,960. Combine one of each into the Four Guardians Seal, needed at the center of the Genesis Dao blueprint. No Martial God breakthrough is required to complete these hunts.",
+   "value": "复制（整合包）：用记忆芯片在通电的鉴定舱中扫描一枚印记。等进度到 100%，把芯片移到芯片存储，然后在终端申请印记。每枚印记所需物质：麒麟 16,384；凤凰 24,576；潮 32,768；玄武 40,960。各取一枚合成四灵守护印，用于创世道蓝图的中心。完成这些讨伐不需要武帝突破。"
+  },
+  {
+   "key": "Requires oath, realm and previous covenant",
+   "value": "需要誓言、境界与前置盟约"
+  },
+  {
+   "key": "Return one \u0001 for 4 matching Dao Imprints and \u0001 XP. The physical trophy cannot be replicated. Qualifying accepted hunters receive personal trophies; see below.",
+   "value": "交回一件\u0001，换取 4 枚对应道印与 \u0001 经验。实物战利品无法复制。符合条件的接取者会获得个人战利品；见下文。"
+  },
+  {
+   "key": "Return one Jadeflame Heart to a master of your own sect for 4 Celestial Beast Imprints and 500 XP. Qualifying accepted hunters receive personal hearts; see the contribution rules below.",
+   "value": "把一颗玉焰心交回你自己宗门的长老，换取 4 枚天兽印记与 500 经验。符合条件的接取者会获得个人心材；见下方贡献规则。"
+  },
+  {
+   "key": "The Four Guardian Covenants",
+   "value": "四灵守护盟约"
+  },
+  {
+   "key": "The Jadeflame Covenant / Martial Supreme. Find a Jadeflame Spring in new Shattered Meridian chunks. Its Qilin guards 25 buckets of finite Primordial Jade Essence.",
+   "value": "玉焰盟约 / 武圣。在碎脉界的新区块中寻找玉焰泉。其麒麟守护着 25 桶有限的原初玉髓。"
+  },
+  {
+   "key": "The Shattering broke the celestial meridian into four separated aspects: life, renewal, flow and stability. Your sect needs all four covenants in that order to bind a whole Dao again. Orthodox and Demonic cultivators follow the same journey through their own master.",
+   "value": "碎裂把天脉分成四种彼此分离的面向：生、复、流、固。你宗门需要按此顺序集齐四份盟约，才能重新缚成完整的道。正道与魔道修士都经由各自的师父走同一条路。"
+  },
+  {
+   "key": "Trophies carried for this hunt: \u0001. Each sanctum awakens only once; new hunts require unvisited sanctums.",
+   "value": "本次讨伐携带的战利品：\u0001。每座圣所只苏醒一次；新的讨伐需要未造访的圣所。"
+  },
+  {
+   "key": "Watch the golden charge lane, sidestep after its heading locks, and punish a wall stagger with cultivation attacks for 30% bonus damage before armour. It circles between attacks; its breath stops tracking before it fires.",
+   "value": "盯住金色冲锋直线，在其朝向锁定后侧移，并用修炼攻击惩罚撞墙踉跄，获得 30% 伤害加成（护甲前）。它在攻击之间盘旋；吐息在发射前会停止追踪。"
+  },
+  {
+   "key": "Close",
+   "value": "关闭"
+  },
+  {
+   "key": "Refresh progress",
+   "value": "刷新进度"
+  },
+  {
+   "key": "Phoenix Heartfeather",
+   "value": "凤心羽"
+  },
+  {
+   "key": "Tide Dragon Pearl",
+   "value": "潮龙珠"
+  },
+  {
+   "key": "Xuanwu Shell Fragment",
+   "value": "玄武甲片"
+  },
+  {
+   "key": "Accepted: defeat this sanctum's guardian.",
+   "value": "已接取：击败本圣所的守护者。"
+  },
+  {
+   "key": "Guardian defeated: submit one trophy.",
+   "value": "守护者已击败：提交一件战利品。"
+  },
+  {
+   "key": "Completed. Extra trophies can be traded for replacement imprints, without repeat quest XP.",
+   "value": "已完成。多余的战利品可换取替代印记，但不会重复给予任务经验。"
+  },
+  {
+   "key": "Martial Supreme",
+   "value": "武圣"
+  },
+  {
+   "key": "Second, restore renewal. Life alone cannot heal the Shattering: the Phoenix's flame must rekindle the broken meridian. Its Heartfeather reveals the lost flow leading to the Azure Expanse.",
+   "value": "其次，重续“复”。单靠生命无法治愈碎裂：凤凰之焰必须重新点燃破碎的经脉。其心羽显露出通往青苍原的失落流向。"
+  },
+  {
+   "key": "Third, restore flow. The rekindled meridian has no current. The Dragon's pearl carries the tides between worlds; its covenant reveals the Blackstone Reaches and the final anchor.",
+   "value": "第三，恢复流动。重燃的经脉没有水流。真龙之珠承载诸界之间的潮汐；其盟约显出玄石境与最后的锚点。"
+  },
+  {
+   "key": "The Phoenix circles at range and skims forward on a wing-powered dash. Sidestep its marked lane and punish the landing recovery; leave cinder circles before they burst. Its low-health rebirth happens once: retreat from the expanding ring.",
+   "value": "凤凰会在远处盘旋，并以振翅冲刺向前掠来。侧移避开其标记直线，并在落点恢复期反击；烬圈爆开前要离开。它的低血重生只发生一次：从扩张的圆环中撤出。"
+  },
+  {
+   "key": "A ranged caster: dodge its tidal roar/breath, sidestep each of three marked water-lance lanes, and leave the five fixed geyser circles before they erupt. Lances lock before firing; geysers do not follow your dodge. Solid cover blocks its spells. It never charges.",
+   "value": "远程施法者：躲开它的潮吼/吐息，侧移避开三条标记水枪直线，并在五个固定喷泉圈喷发前离开。水枪在发射前会锁定；喷泉不会跟着你的闪避走。实体掩体能挡下它的法术。它从不冲锋。"
+  },
+  {
+   "key": "Submit trophy",
+   "value": "提交战利品"
+  },
+  {
+   "key": "Trade trophy for imprints",
+   "value": "用战利品兑换印记"
+  },
+  {
+   "key": "SECT MASTER / GUARDIAN HUNTS",
+   "value": "宗门长老 / 守护者讨伐"
+  },
+  {
+   "key": "Phoenix",
+   "value": "朱雀"
+  },
+  {
+   "key": "Dragon",
+   "value": "青龙"
+  },
+  {
+   "key": "Xuanwu",
+   "value": "玄武"
+  },
+  {
+   "key": "Accept hunt",
+   "value": "接取讨伐"
+  },
+  {
+   "key": "Qilin",
+   "value": "麒麟"
+  }
+ ]
+}

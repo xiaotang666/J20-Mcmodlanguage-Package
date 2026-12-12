@@ -1,0 +1,88 @@
+{
+ "pairs": [
+  {
+   "key": "Chronicle recovered: 16 decorative mosaics and expedition supplies. This is optional; it does not unlock a guardian or a Memory Court technique.",
+   "value": "编年史已复原：16 幅装饰镶嵌与探险补给。这是可选项；它不会解锁守护者或忆庭功法。"
+  },
+  {
+   "key": "Conduit points \u0001.",
+   "value": "气脉节点 \u0001。"
+  },
+  {
+   "key": "Drowned Bell Shrine",
+   "value": "沉钟祠"
+  },
+  {
+   "key": "Finish the current encounter before exploring this relic.",
+   "value": "探索此遗物前请先结束当前战斗。"
+  },
+  {
+   "key": "Four guardians mended a broken world: the Qilin preserved LIFE, the Phoenix brought RENEWAL, the Dragon restored MOVEMENT, and Xuanwu gave STABILITY. Read the runes in that order. This archive keeps their work alive, not another demand upon their heirs.",
+   "value": "四位守护者修补了破碎的世界：麒麟守住了“生”，凤凰带来“复”，真龙恢复了“行”，玄武给予了“固”。按此顺序阅读符文。这座档案让他们的功业延续，而不是向其后裔再提要求。"
+  },
+  {
+   "key": "Make room in your inventory, then revisit any cleared relic or reconnect to collect the remaining supplies.",
+   "value": "腾出背包空间后，重访任一已清空的遗物点或重新连接以收取剩余补给。"
+  },
+  {
+   "key": "Read the central chronicle first.",
+   "value": "请先阅读中央编年史。"
+  },
+  {
+   "key": "Reading begun. Touch the four runes in the order of the guardians' work. Return here to restart.",
+   "value": "阅读已开始。按守护者功业的顺序触碰四道符文。回到此处可重新开始。"
+  },
+  {
+   "key": "Rune of \u0001.",
+   "value": "\u0001之符文。"
+  },
+  {
+   "key": "The chronicle remembers \u0001 of four passages.",
+   "value": "编年史已记起四段中的 \u0001 段。"
+  },
+  {
+   "key": "The relic needs all four surrounding runes.",
+   "value": "此遗物需要周围四道符文全部就位。"
+  },
+  {
+   "key": "The relic remains quiet. Adjust the four runes, then return here.",
+   "value": "遗物仍沉寂。调整四道符文后再回到此处。"
+  },
+  {
+   "key": "The story loses its thread. Begin again with Life; nothing was spent.",
+   "value": "故事断了线。请从“生”重新开始；未消耗任何东西。"
+  },
+  {
+   "key": "This rune is no longer connected to its relic.",
+   "value": "此符文已不再连接其遗物。"
+  },
+  {
+   "key": "You have already recovered this realm's chronicle. You can still read its inscription; each discovery awards supplies once per player.",
+   "value": "你已复原本境界的编年史。你仍可阅读其铭文；每项发现每位玩家只给一次补给。"
+  },
+  {
+   "key": "Ember Relay",
+   "value": "余烬中继"
+  },
+  {
+   "key": "Sealed Chronicle",
+   "value": "封印纪年"
+  },
+  {
+   "key": "The bell kept the archive dry when the seas rose. Balance its four pressure valves: west 1, north 3, east 2, south 0. Right-click a valve to cycle 0-3; return to the bell when balanced. The Azure Dragon restored the current, but these keepers made shelter within it.",
+   "value": "海面上升时，这座钟让档案保持干燥。平衡它的四个压力阀：西 1、北 3、东 2、南 0。右键阀门可在 0-3 间循环；平衡后回到钟处。青龙修复了流动，而这些守望者在其中造出了庇护。"
+  },
+  {
+   "key": "Bring four ember streams inward: the west conduit points EAST, north SOUTH, east WEST, south NORTH. Right-click to rotate a conduit; the narrow copper stripe is its outlet. Return to the relay to test the route. The Phoenix renewed the flame; its disciples learned to share its warmth.",
+   "value": "把四道烬流引向内：西侧导管朝东，北侧朝南，东侧朝西，南侧朝北。右键旋转导管；细铜条是其出口。回到中继处测试路径。凤凰重燃了火焰，其弟子学会了分享温暖。"
+  },
+  {
+   "key": "Pressure: \u0001 / 3",
+   "value": "威压：\u0001 / 3"
+  },
+  {
+   "key": "Movement",
+   "value": "身法"
+  }
+ ]
+}

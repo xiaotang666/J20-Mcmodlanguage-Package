@@ -1,0 +1,120 @@
+{
+ "pairs": [
+  {
+   "key": " (\u0001). One random reward bundle per opening. Buy with ",
+   "value": "（\u0001）。每次开启随机给一份奖励。购买消耗 "
+  },
+  {
+   "key": "2 Blue Source Stones",
+   "value": "2 颗蓝源石"
+  },
+  {
+   "key": "Available in Chapter \u0001 / \u0001.",
+   "value": "第 \u0001 / \u0001 章可用。"
+  },
+  {
+   "key": "Buy this book in the Source Exchange. No sect or merit required.",
+   "value": "在源交易所购买此书。不需要宗门或功勋。"
+  },
+  {
+   "key": "Check the active recipes or Source Exchange for this manual. Its Orthodox sect catalogue offer remains available to eligible members.",
+   "value": "查看当前配方或源交易所以获取本秘籍。符合条件者仍可在正道宗门目录兑换。"
+  },
+  {
+   "key": "Craft an Immortal Ascension Seal, then use it at Martial God to enter the Immortal Realm. It is reusable. Use it again to return. The crafting recipe does not bypass the realm requirement.",
+   "value": "制作一枚飞升仙符，然后在武帝境界使用以进入仙界。符可重复使用，再次使用即可返回。制作配方不会绕过境界要求。"
+  },
+  {
+   "key": "Craft the Worldseed Vessel first. Put it in your offhand and meditate in the dimension shown on the Worldseed Attunement tab. You must have reached its listed realm and have enough Ki. It turns into an attuned Worldseed when the timer finishes.",
+   "value": "先制作世界种子容器。副手持之，在“世界种子共鸣”页标注的维度中冥想。你需达到其标注的境界并拥有足够真气。计时结束后它会变成共鸣世界种子。"
+  },
+  {
+   "key": "Craft this block, place it outside the Inner World and right-click to browse its offers. Deposit Source Stones here or in your treasury. Purchases use your own personal balance and require the displayed cultivation realm. Shop items are optional conveniences; all Worldheart requirements have non-shop acquisition routes.",
+   "value": "制作此方块，放在内世界之外，右键浏览其兑换项。在此处或你的宝库存入源石。购买使用你自己的个人余额，并需要达到显示的修炼境界。商店物品只是可选便利；所有世界之心需求都有非商店的获取途径。"
+  },
+  {
+   "key": "Demonic Immortal Realm reward. Craft with the two sovereign trophies and the other ingredients shown in JEI. To use it in survival you must personally reach Martial God, pledge Demonic allegiance and defeat both a Celestial Lotus and a Crimson Eclipse Immortal Sect Leader in the Immortal Realm. Learns every cultivation method and martial art, unlocking both paths; it does NOT enable creative game mode. Existing realm, Ki and cooldown requirements remain.",
+   "value": "魔道仙界奖励。用两件掌门战利品与 JEI 显示的其余材料制作。要在生存中使用，你必须亲自达到武帝、立誓魔道，并在仙界分别击败天莲与赤蚀的仙宗掌门。它会学会所有修炼法与武技，开启双道；但不会启用创造模式。既有境界、真气与冷却要求仍然生效。"
+  },
+  {
+   "key": "From ",
+   "value": "来自 "
+  },
+  {
+   "key": "Guaranteed trophy from personally defeating a Celestial Lotus Immortal Sect Leader. Leaders live in the audience halls of the three divine sect compounds in the Immortal Realm. Orthodox players cannot harm them. Killed residents do not respawn.",
+   "value": "亲自击败天莲仙宗掌门的必掉战利品。掌门居于仙界三大仙宗驻地的议事殿。正道玩家无法伤害他们。被杀的居民不会重生。"
+  },
+  {
+   "key": "Guaranteed trophy from personally defeating a Crimson Eclipse Immortal Sect Leader. Leaders live in the audience halls of the three demonic sect compounds in the Immortal Realm. Used for the Immortal Elixir or Creative Cultivation Book. Killed residents do not respawn.",
+   "value": "亲自击败赤蚀魔宗掌门的必掉战利品。掌门居于仙界三大魔宗驻地的议事殿。用于仙丹或《创造修炼书》。被杀的居民不会重生。"
+  },
+  {
+   "key": "Immortal Realm alchemy. Craft one Sea of Qi Elixir from one Immortal Jade, one Immortal Meridian Bone, one Heart of the Sea, one Dragon Breath and one Glass Bottle. Shapeless crafting table recipe; not a chest-only drop. Refine four Immortal Jade using four Heavenforged Law Alloy Ingots, two Immortal Meridian Bones, two Tenfold Law Fragments and one Primordial Godspark; see the shaped recipe in JEI. These ingredients come from Chapter 10 production. Save four elixirs for the Orthodox Immortal Elixir, or two for the Demonic Creative Cultivation Book. No lower-tier elixir is required.",
+   "value": "仙界炼丹。用一块仙玉、一根仙脉骨、一颗海之心、一口龙息与一个玻璃瓶制作一瓶气海丹液。无定形工作台配方；不是只能开箱获得。用四块天铸法合金锭、两根仙脉骨、两片十重法碎片与一点原初神火精炼四块仙玉；成形配方见 JEI。这些材料来自第 10 章生产。为正道仙丹保留四瓶丹液，或为魔道《创造修炼书》保留两瓶。不需要低阶丹液。"
+  },
+  {
+   "key": "No sect pledge required. Usable before choosing a path and with either path.",
+   "value": "无需立誓。选道途前即可使用，两道通用。"
+  },
+  {
+   "key": "Open Cultivation > Inner World to reach your blue 7 x 7 platform and centered Worldheart. Choose Body, Spirit and Insight in ANY order. The first completed pillar supports stages 2-4, the second supports 5-7; ALL THREE are required for 8-9 and the next realm Foundation. EVERY pillar needs exactly ONE attuned Worldseed. The first Body offering is 8 Arcane Gold and one Earthroot Worldseed. Full cultivation bars, breakthrough pills and trials still apply. Each pillar saves its own deposits, so you can switch freely without losing items. Craft Worldseed Vessels and attune them through offhand meditation; JEI shows where and how. This is a protected sanctuary: blocks cannot be placed or broken, even in Creative. BOTH paths gain a waterfall and lake from Worldheart level 5 when clear: mossy blue Orthodox banks or dark crimson Demonic banks. Learning the Creative Cultivation Book makes the inner region Orthodox and outer ring Demonic. Flying Ki increases with progress; Minimal particles disables the extra trails. Modified blocks are preserved. Return using the same menu. See the dedicated Worldheart and Your Inner World quest page.",
+   "value": "打开“修炼 > 内世界”到达你蓝色的 7 x 7 平台与中央的世界之心。体魄、神魂、悟性可任意顺序选择。第一根完成的支柱支撑第 2-4 阶，第二根支撑第 5-7 阶；第 8-9 阶与下一境界根基需要三根全部完成。每根支柱恰好需要一枚共鸣世界种子。第一份体魄供奉是 8 块奥金与一枚土根世界种子。修为满格、突破丹与试炼仍然照旧。每根支柱各自保存投入，可随意切换而不丢物品。制作世界种子容器并通过副手冥想共鸣；JEI 显示地点与方式。这是受保护的圣地：即使创造模式也不能放置或破坏方块。世界之心 5 级且地面空旷时，两道都会获得瀑布与湖泊：长苔的蓝色正道岸或暗红魔道岸。学会《创造修炼书》会让内圈为道、外环为魔。飞行真气随进度提升；“最少”粒子会关闭额外轨迹。你改动过的方块会保留。用同一菜单返回。详见“世界之心”与“你的内世界”任务页。"
+  },
+  {
+   "key": "Orthodox Immortal Realm reward. Personally reach Martial God, defeat 12 demonic immortals, and meditate for a total of 5 minutes in the Immortal Realm. Craft using four Legendary Sea of Qi Elixirs, four Immortal Jade and an Eclipse Sovereign Heart. Hold use for 1.6 seconds to drink: finishing consumes one elixir and returns an empty glass bottle. Cancelling early grants nothing. Permanent Immortal Body bonuses appear in the cultivation menu. A friend's progress does not unlock your reward.",
+   "value": "正道仙界奖励。亲自达到武帝、击败 12 名魔道仙人，并在仙界累计冥想 5 分钟。用四瓶传说气海丹液、四块仙玉与一颗蚀主之心制作。长按使用 1.6 秒饮下：完成会消耗一瓶丹液并退还一个空玻璃瓶。提前取消不获得任何东西。永久仙体加成会显示在修炼菜单中。好友的进度不会解锁你的奖励。"
+  },
+  {
+   "key": "Price: \u0001.",
+   "value": "价格：\u0001。"
+  },
+  {
+   "key": "Requires \u0001. Right-click the manual to learn it.",
+   "value": "需要\u0001。右键秘籍即可学习。"
+  },
+  {
+   "key": "Requires \u0001. Right-click to learn, then select it in Cultivation Menu > Techniques.",
+   "value": "需要\u0001。右键学习，然后在“修炼菜单 > 功法”中选择。"
+  },
+  {
+   "key": "Right-click once to learn it. Its bonuses are passive; no equipped slot is needed.",
+   "value": "右键一次即可学会。其加成是被动的；无需装备栏位。"
+  },
+  {
+   "key": "Source Exchange loot: ",
+   "value": "源交易所战利品： "
+  },
+  {
+   "key": "Standalone Worldheart: open Cultivation > Inner World. Your personal heart and blue 7 x 7 platform are created automatically, not crafted. Choose Body, Spirit and Insight in any order. All three pillars need one attuned Worldseed each. Start with 8 Copper Ingots for Body, 6 Jadeleaf Herbs for Spirit, and 4 Copper Ingots + 2 Jadeleaf Herbs + 2 Amethyst Shards for Insight. The heart shows later costs. Craft vessels in a normal crafting table, then meditate with one in your offhand in the dimension shown by JEI. Complete all three pillars before your next realm's breakthrough. The sanctuary is protected; up to five owned Source Lotuses may be placed and retrieved. Craft a Source Treasury outside to collect their stones. No quest or other mod is required.",
+   "value": "独立游玩的世界之心：打开“修炼 > 内世界”。你的个人之心与蓝色 7 x 7 平台会自动生成，不需制作。体魄、神魂、悟性可任意顺序选择。三根支柱各需一枚共鸣世界种子。起步消耗：体魄 8 块铜锭，神魂 6 株玉叶草，悟性 4 块铜锭 + 2 株玉叶草 + 2 个紫水晶碎片。之后的花费在世界之心处显示。在普通工作台制作容器，然后副手持之，在 JEI 显示的维度中冥想。下一境界突破前需完成三根支柱。圣地受保护；最多可放置与收回五座属于你的源莲。在外制作源宝库以收取其源石。不需要任务或其他模组。"
+  },
+  {
+   "key": "The animated manifestation appears only while cultivating. Its bonuses remain usable after joining either sect.",
+   "value": "显化形态只在修炼时出现。加入任一门派后其加成仍可使用。"
+  },
+  {
+   "key": "This is an attuned Worldseed, not a crafting-table output. Use the Worldseed Attunement tab to find its vessel and meditation requirements. The vessel has the crafting recipe. Each Worldheart pillar consumes one attuned seed.",
+   "value": "这是共鸣世界种子，不是工作台的产物。用“世界种子共鸣”页查看其容器与冥想要求。容器才有制作配方。每根世界之心支柱消耗一枚共鸣种子。"
+  },
+  {
+   "key": "Use your bound \u0001 key. The fireflies and leaves are visual effects, not extra damage hits. Usable with either path.",
+   "value": "按你绑定的 \u0001 键。流萤与落叶是视觉特效，不造成额外伤害。两道通用。"
+  },
+  {
+   "key": "Worldheart specializations: finish all three first-foundation pillars, then use Focus & World near your heart. Choose ONE active focus. Each complete foundation gives Body +2 armor/+1 toughness, Spirit +250 maximum Ki/+10 Ki per second, or Insight -3% martial-technique Ki cost (maximum 33%). At level 33 Spirit focus alone gives +110 Ki/sec, in addition to general Worldheart regeneration. All pillars also grant passive bonuses that strengthen as your Worldheart matures. Cultivation menu totals include your Worldheart bonuses. Free focus changes require 10 seconds out of combat and have a 60-second cooldown. All three sacrifices remain required. Scenery unfolds at Worldheart levels 3, 9, 15, 21 and 27, changing with your sect without overwriting modified builds. Final transformation requires Worldheart level 33, Martial God Stage 9 and your personal Immortal Realm reward: absorb the Orthodox Immortal Elixir for Heaven Within, or master the Demonic Creative Cultivation Book after defeating both sect leaders for Sovereign of the Abyss. This adds a celestial crown, sky seal and six satellite islands, not another stacking combat bonus.",
+   "value": "世界之心专精：先完成首套根基的三根支柱，然后在心旁使用“专精与世界”。选择一个主动专精。每完成一套根基，可给体魄 +2 护甲/+1 韧性、神魂 +250 真气上限/+10 真气每秒，或悟性 -3% 武技真气消耗（最多 33%）。33 级时仅神魂专精就提供 +110 真气/秒，此外还有世界之心的通用回复。所有支柱还会给予随世界之心成熟而增强的被动加成。修炼菜单的合计已包含世界之心加成。免费切换专精需脱离战斗 10 秒，冷却 60 秒。三份献祭仍然都必须完成。世界之心在 3、9、15、21、27 级展开景物，并随你的宗门变化，但不会覆盖你改动过的建筑。最终蜕变需要世界之心 33 级、武帝第九阶以及你的个人仙界奖励：正道服下仙丹得“心中天”，或魔道击败两位掌门后精通《创造修炼书》得“深渊之主”。这会增加一顶天冠、天印与六座浮岛，而不是又一层叠战斗加成。"
+  },
+  {
+   "key": "Your learned passive bonus does not need an equipped slot.",
+   "value": "已学的被动加成不需要装备栏位。"
+  },
+  {
+   "key": "1 Blue Source Stone",
+   "value": "1 颗蓝源石"
+  },
+  {
+   "key": "Learning a usable Orthodox or Demonic art replaces this beginner visual. Its passive bonus is unchanged.",
+   "value": "学会可用的正道或魔道功法会替换这套入门视觉。其被动加成不变。"
+  }
+ ]
+}

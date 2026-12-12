@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "Session boundary must stop active meditation",
+   "value": "会话断开时必须停止进行中的冥想"
+  },
+  {
+   "key": "Meditation must not resume after reconnect",
+   "value": "重连后冥想不得自动继续"
+  },
+  {
+   "key": "Realm must not change on logout",
+   "value": "退出登录时境界不得变化"
+  },
+  {
+   "key": "Stage must not change on logout",
+   "value": "退出登录时阶数不得变化"
+  },
+  {
+   "key": "Cultivation must not change on logout",
+   "value": "退出登录时修为不得变化"
+  }
+ ]
+}

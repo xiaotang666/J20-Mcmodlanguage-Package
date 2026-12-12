@@ -1,4 +1,4 @@
-"""最终资源包打包器：合并后的语言文件 + VP 补丁 + 协议/署名文件 → pack-{版本组}-{loader}.zip。
+"""最终资源包打包器：合并后的语言文件 + 协议/署名文件 → pack-{版本组}-{loader}.zip。
 
 用法：
     python src/packer/build_final.py --lang-dir build/i18n-extracted/ --output build/
@@ -15,7 +15,6 @@
 资源包内部结构（冻结，不可变更）：
     pack.mcmeta                      # description 含 i18n 署名
     assets/<namespace>/lang/zh_cn.*  # 覆盖后的最终语言文件
-    vaultpatcher/modules/*.json      # VP 硬编码补丁
     LICENSE-i18n / LICENSE-j20 / ATTRIBUTION.md
 """
 from __future__ import annotations
@@ -28,7 +27,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import REPO_ROOT, load_json  # noqa: E402
+from common import REPO_ROOT, collect_zh_sources, load_json  # noqa: E402
 
 
 def build_mcmeta(fmt_spec: dict, mc_version: str, label: str) -> dict:
@@ -49,19 +48,15 @@ def build_mcmeta(fmt_spec: dict, mc_version: str, label: str) -> dict:
     return {"pack": pack}
 
 
-def build_one(lang_dir: Path, modules_dir: Path, out_path: Path,
+def build_one(lang_dir: Path, out_path: Path,
               mcmeta: dict, mc_version: str, loader: str) -> None:
     with zipfile.ZipFile(out_path, "w", zipfile.ZIP_DEFLATED) as zf:
         zf.writestr("pack.mcmeta", json.dumps(mcmeta, ensure_ascii=False, indent=2) + "\n")
         n_lang = 0
-        for f in sorted(lang_dir.rglob("zh_cn.*")):
-            rel = f.relative_to(lang_dir)
-            zf.write(f, str(rel).replace("\\", "/"))
+        for rel, f in collect_zh_sources(lang_dir).items():
+            zf.write(f, rel)
             n_lang += 1
-        n_vp = 0
-        for m in sorted(modules_dir.glob("*.json")):
-            zf.write(m, f"vaultpatcher/modules/{m.name}")
-            n_vp += 1
+
         for name, arc in (("LICENSE-i18n", "LICENSE-i18n"), ("LICENSE", "LICENSE-j20"),
                           ("ATTRIBUTION.md", "ATTRIBUTION.md")):
             src = REPO_ROOT / name
@@ -74,14 +69,13 @@ def build_one(lang_dir: Path, modules_dir: Path, out_path: Path,
                          ("pack_format", "supported_formats", "min_format", "max_format")
                          if k in mcmeta["pack"])
     print(f"[PACK] {out_path.name} mc={mc_version} loader={loader} "
-          f"[{fmt_desc}] lang_files={n_lang} vp_modules={n_vp}")
+          f"[{fmt_desc}] lang_files={n_lang}")
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="打包最终资源包")
     ap.add_argument("--lang-dir", required=True, help="拉取结果目录，如 build/i18n-extracted/（含 forge/ fabric/ 内容组）")
     ap.add_argument("--output", default="build/", help="输出目录")
-    ap.add_argument("--modules-dir", default=str(REPO_ROOT / "vaultpatcher" / "modules"))
     ap.add_argument("--config", default=str(REPO_ROOT / "config" / "packer" / "pack-config.json"))
     args = ap.parse_args()
 
@@ -108,7 +102,7 @@ def main() -> int:
         label = contents.get(content, {}).get("label", loader)
         mcmeta = build_mcmeta(formats[mc], mc, label)
         out_path = out_dir / f"pack-{mc}-{content}.zip"
-        build_one(lang_dir, Path(args.modules_dir), out_path, mcmeta, mc, content)
+        build_one(lang_dir, out_path, mcmeta, mc, content)
     print(f"[PACK] 共 {len(built)} 个唯一资产（manifest {len(cfg['packs'])} 条目按 content 共指）")
     return 0
 

@@ -1,0 +1,56 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 or higher",
+   "value": "\u0001 或更高"
+  },
+  {
+   "key": "\nOne bundle per click; inventory space required.",
+   "value": "\n每次点击一份；需要背包空间。"
+  },
+  {
+   "key": "Bundle: \u0001 • Price: ",
+   "value": "组合：\u0001 • 价格： "
+  },
+  {
+   "key": "Personal treasury",
+   "value": "个人宝库"
+  },
+  {
+   "key": "Requires \u0001\nPrice: ",
+   "value": "需要\u0001\n价格： "
+  },
+  {
+   "key": "Treasury: ",
+   "value": "宝库： "
+  },
+  {
+   "key": "Deposit stones",
+   "value": "存入源石"
+  },
+  {
+   "key": "Linked balance.",
+   "value": "联动平衡。"
+  },
+  {
+   "key": "Shift-click stones",
+   "value": "Shift 点击源石"
+  },
+  {
+   "key": "to deposit.",
+   "value": "用于存入。"
+  },
+  {
+   "key": "Buy",
+   "value": "购买"
+  },
+  {
+   "key": "Unlocked",
+   "value": "已解锁"
+  },
+  {
+   "key": "Inventory",
+   "value": "背包"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {
+   "key": "Choose a sect to gain its combat style. Creative dual-path access does not stack both styles; your chosen allegiance determines the bonus.",
+   "value": "选择宗门以获得其战斗风格。创造模式的双道权限不会叠加两种风格；你选择的归属决定加成。"
+  },
+  {
+   "key": "Clear Mind: cultivation counterattacks +20% for 3 seconds.",
+   "value": "明心：修炼反击 +20%，持续 3 秒。"
+  },
+  {
+   "key": "Clear Mind: martial techniques cost 15% less Ki. A triggered defensive shield opens a 3-second +20% cultivation counter window. Your protective formations add 5 percentage points of protection.",
+   "value": "明心：武技真气消耗 -15%。触发的防御护盾会开启 3 秒的 +20% 修炼反击窗口。你的防护阵法额外提供 5 个百分点的保护。"
+  },
+  {
+   "key": "Blood Rhythm: alternate fist, palm and weapon categories within 6 seconds for up to 3 Fervor. Each stack grants +6% cultivation damage but +5% damage taken. Cultivation hits on hostile enemies steal 5% of dealt damage, capped at 1% of maximum health each second. Repeating a category resets Fervor to 1.",
+   "value": "血律：6 秒内轮流使用拳、掌、武器三类，最多叠 3 层热意。每层 +6% 修炼伤害，但受到伤害 +5%。对敌对目标的修炼命中会吸取所造成伤害的 5%，每秒最多吸取最大生命的 1%。重复同一类别会把热意重置为 1 层。"
+  }
+ ]
+}

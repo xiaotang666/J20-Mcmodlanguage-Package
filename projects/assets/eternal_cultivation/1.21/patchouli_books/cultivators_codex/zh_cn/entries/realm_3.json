@@ -1,0 +1,39 @@
+{
+  "name": "大武师境界",
+  "category": "eternal_cultivation:realm_path",
+  "icon": "eternal_cultivation:worldseed_vessel_3",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "体、心、气三者合一。$(br2)境界序位：武徒之后第 3 重（共 10 重）。每个境界有九阶。完成本境界的体魄、神魂、悟性供奉，以支撑其阶数与下一次突破。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "进入本境界：填满武师境界的第九阶，完成该境界的三根世界之心支柱，然后服用对应的突破丹。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "冥想与丹药可填充修为。修炼菜单会显示你的当前阶与确切要求。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_3",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/great_martial_master_breakthrough_pill",
+      "eternal_output": "eternal_cultivation:great_martial_master_breakthrough_pill",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/worldseed_vessel_3",
+      "eternal_output2": "eternal_cultivation:worldseed_vessel_3"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:breakthrough)阶与突破丹$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:trials)试炼准备$(/l)"
+    }
+  ]
+}

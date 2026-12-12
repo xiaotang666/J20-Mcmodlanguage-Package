@@ -7,7 +7,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import REPO_ROOT, load_json  # noqa: E402
-from compat_lib import check_asset_names, check_md5, check_pack_zip_structure, check_vp_zip_structure  # noqa: E402
+from compat_lib import check_asset_names, check_md5, check_pack_zip_structure  # noqa: E402
+from check_asm_zip import check_asm_zip_structure  # noqa: E402
 
 
 def main() -> int:
@@ -18,8 +19,8 @@ def main() -> int:
     errors = check_asset_names(build_dir)
     for z in sorted(build_dir.glob("pack-*.zip")):
         errors += check_pack_zip_structure(z)
-    for z in sorted(build_dir.glob("vp-modules-*.zip")):
-        errors += check_vp_zip_structure(z)
+    for z in sorted(build_dir.glob("asm-data-*.zip")):
+        errors += check_asm_zip_structure(z)
     manifest_path = Path(sys.argv[2]) if len(sys.argv) > 2 else REPO_ROOT / "manifest.json"
     if manifest_path.exists():
         errors += check_md5(load_json(manifest_path), build_dir)

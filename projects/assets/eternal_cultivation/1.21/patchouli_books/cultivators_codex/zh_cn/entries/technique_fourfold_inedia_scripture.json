@@ -1,0 +1,21 @@
+{
+  "name": "四重辟谷经",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 134,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "天品 | 炼体 $(br) 武徒境界 | 未入宗门$(br2)记起四座忆庭。/cultivation_memory 可查看已发现的内容。被动；不占装备栏位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "永久饱食与饱和 • 无需进食或消耗真气$(br2)这是记忆传承，不是可制作的秘籍。通过探索记忆内容来学会它。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

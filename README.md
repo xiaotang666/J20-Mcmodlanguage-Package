@@ -2,12 +2,12 @@
 
 面向 Minecraft 模组的中文汉化资源包项目。
 
-本项目收集整理各模组的语言文件，组织社区翻译、校对与审核，整合 CFPAOrg i18n 库的翻译资源与 Vault Patcher 硬编码汉化补丁，打包为可直接使用的汉化资源包，并通过 GitHub Release 与国内镜像分发，支持 j20UpdateMod 自动下载与更新。
+本项目收集整理各模组的语言文件，组织社区翻译、校对与审核，整合 CFPAOrg i18n 库的翻译资源与 asm 硬编码替换数据，打包为可直接使用的汉化资源包，并通过 GitHub Release 与国内镜像分发，支持 j20UpdateMod 自动下载与更新。
 
 ## 功能特性
 
 - **模组语言汉化**：整合 i18n 库指定模组翻译 + 本项目自有翻译（覆盖合并）
-- **硬编码汉化**：内置 Vault Patcher 补丁模块，汉化语言文件覆盖不到的硬编码文本
+- **硬编码汉化**：asm 逐类替换数据 + j20 汉化 mod 内置替换器，汉化语言文件覆盖不到的硬编码文本
 - **自动更新**：提供 `manifest.json` 版本清单，j20UpdateMod 可自动获取、下载并注入游戏
 - **国内镜像**：GitHub Release 之外提供国内加速下载渠道
 - **质量保障**：三级术语库、翻译记忆库（TMX）、风格指南与自动校验，AI 初翻必须经人工审核后才入库
@@ -23,7 +23,7 @@
 | 资产 | 说明 |
 | --- | --- |
 | `pack-{mc_version}-{content}.zip` | 最终汉化资源包（`content` = forge / fabric；Forge 与 NeoForge 共用 `forge` 资产） |
-| `vp-modules-{mc_version}.zip` | Vault Patcher 硬编码补丁模块包 |
+| `asm-data-{mc_version}.zip` | asm 硬编码替换数据包（j20 汉化 mod 内置替换器消费） |
 
 `mc_version` 为 MC 版本组（版本号前两段），当前覆盖 **1.20 / 1.21 / 26.1 / 26.2 / 26.3**（即 1.20.1 及以上的所有 MC 版本）：组内小版本共用同一资源包（如 1.20.1 与 1.20.2 都用 `pack-1.20-*`），Forge 与 NeoForge 共用同一份内容（对齐 i18n 库的打包方式）。Release 版本号格式为 `YYYY.MM.DD-NNN`（发布日期 + 全局发布序号）。
 
@@ -43,6 +43,6 @@
 
 本项目遵循 **CC BY-NC-SA 4.0**（署名—非商业性使用—相同方式共享）协议，**禁止任何商业用途**。
 
-本项目基于 CFPAOrg i18n 库改编，所做的修改包括：按清单选择性拉取指定模组的翻译文件（非全量复制）、用自有翻译覆盖同名文件、新增 i18n 未收录的翻译、追加 Vault Patcher 硬编码补丁模块。资源包内保留 i18n 库协议副本（`LICENSE-i18n`）、本项目协议（`LICENSE-j20`）与署名文件（`ATTRIBUTION.md`）。
+本项目基于 CFPAOrg i18n 库改编，所做的修改包括：按清单选择性拉取指定模组的翻译文件（非全量复制）、用自有翻译覆盖同名文件、新增 i18n 未收录的翻译、追加 asm 硬编码替换数据。资源包内保留 i18n 库协议副本（`LICENSE-i18n`）、本项目协议（`LICENSE-j20`）与署名文件（`ATTRIBUTION.md`）。
 
 衍生作品必须以相同协议分发。本项目不暗示 i18n 作者或 CFPAOrg 为本项目背书。完整署名与修改说明见 [ATTRIBUTION.md](ATTRIBUTION.md)。

@@ -42,7 +42,7 @@ def main() -> int:
 
     manifest = load_json(Path(args.manifest))
     latest = manifest.get("latest", {}) or {}
-    entries = (latest.get("packages") or []) + (latest.get("vp_packages") or [])
+    entries = (latest.get("packages") or []) + (latest.get("asm_packages") or [])
     if not entries:
         print("[FATAL] manifest 中没有任何资产条目", file=sys.stderr)
         return 1

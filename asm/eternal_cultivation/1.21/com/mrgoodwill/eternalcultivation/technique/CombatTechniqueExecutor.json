@@ -1,0 +1,44 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 is cooling down: \u0001s",
+   "value": "\u0001 冷却中：\u0001 秒"
+  },
+  {
+   "key": "\u0001 requires a \u0001 in your main hand. Add modded weapons to eternal_cultivation:weapons/\u0001s when needed.",
+   "value": "\u0001 需要主手持\u0001。需要时可把模组武器加入 eternal_cultivation:weapons/\u0001s。"
+  },
+  {
+   "key": "\u0001 target\u0001 hit",
+   "value": "\u0001 个目标\u0001 命中"
+  },
+  {
+   "key": "\u0001 • \u0001 Ki • \u0001",
+   "value": "\u0001 • \u0001 真气 • \u0001"
+  },
+  {
+   "key": "Hold a sword, saber/heavy blade, or spear/trident before pressing the weapon-technique key.",
+   "value": "按武器技法键前，请手持剑、刀/重刃或枪/三叉戟。"
+  },
+  {
+   "key": "No \u0001 technique is equipped. Open Cultivation Menu (default F8) → Techniques.",
+   "value": "未装备\u0001技法。打开修炼菜单（默认 F8）→ 功法。"
+  },
+  {
+   "key": "Not enough Ki. \u0001 requires \u0001 Ki.",
+   "value": "真气不足。\u0001 需要 \u0001 真气。"
+  },
+  {
+   "key": "Too many active techniques nearby. Try again shortly.",
+   "value": "附近生效的功法太多。请稍后再试。"
+  },
+  {
+   "key": "You cannot release a martial technique while meditating.",
+   "value": "冥想时无法释放武技。"
+  },
+  {
+   "key": "Your realm is too low to use \u0001.",
+   "value": "你的境界太低，无法使用\u0001。"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 | \u0001s left\u0001",
+   "value": "\u0001 | 剩余 \u0001 秒\u0001"
+  },
+  {
+   "key": "\u0001/4 circles charged",
+   "value": "\u0001/4 法位已充能"
+  },
+  {
+   "key": "Another personal trial is nearby. Leave 50 blocks between training grounds.",
+   "value": "附近已有另一处个人试炼。两处训练场之间请保持 50 格距离。"
+  },
+  {
+   "key": "Ascendant challenge completed. No power or material rewards are repeated.",
+   "value": "飞升挑战已完成。不会重复给予战力或物品奖励。"
+  },
+  {
+   "key": "Ascension combat deals real damage. No pill or crafting ingredients are spent on entry.",
+   "value": "飞升战斗造成真实伤害。进入不消耗丹药或材料。"
+  },
+  {
+   "key": "Attempt failed: the breakthrough pill is consumed. Your realm and cultivation are unchanged. Retry after 20 seconds.",
+   "value": "尝试失败：突破丹已消耗。你的境界与修为不变。20 秒后可重试。"
+  },
+  {
+   "key": "Complete the Ascension Dais rite to unlock this cosmetic.",
+   "value": "完成飞升台仪式以解锁此外观。"
+  },
+  {
+   "key": "Complete your Worldheart Foundation offering before starting this trial.",
+   "value": "开始此试炼前，请先完成你的世界之心根基供奉。"
+  },
+  {
+   "key": "Could not form the reflection. Nothing was consumed.",
+   "value": "未能形成镜像。未消耗任何东西。"
+  },
+  {
+   "key": "Crimson pressure: finish within 90 seconds to earn merit. Alternate your cultivation attacks to build Fervor.",
+   "value": "赤道威压：90 秒内完成可得功勋。交替使用修炼攻击以积累热意。"
+  },
+  {
+   "key": "Finish your current trial or guardian encounter first.",
+   "value": "请先结束当前试炼或守护者战斗。"
+  },
+  {
+   "key": "Keep the matching breakthrough pill in your inventory.",
+   "value": "把对应的突破丹放在背包中。"
+  },
+  {
+   "key": "Learn Three-Talisman Gathering Array or Eight Trigrams Spirit Formation (Orthodox), or Prismatic Reversal Ward (Demonic). Equip it in Cultivation > Techniques > Formation. Close the menu and press Cast Formation (default V) to deploy it. Hexagonal Qi Bulwark and Mirror-Rebound Aegis are automatic shields, not deployable fields.",
+   "value": "学习《三符聚灵阵》或《八卦灵阵》（正道），或《棱光反照阵》（魔道）。在“修炼 > 功法 > 阵法”中装备。关闭菜单并按施展阵法（默认 V）布置。六合气障与镜像反弹护幕是自动护盾，不是可布置的阵场。"
+  },
+  {
+   "key": "Learn an active fist, palm or weapon art that your realm and path can use. Equip one in the cultivation menu and bring enough Ki.",
+   "value": "学习一门你的境界与道途可用的主动拳、掌或武器技法。在修炼菜单中装备一个，并带足真气。"
+  },
+  {
+   "key": "Lord, Emperor and God pills begin dangerous breakthrough trials. Prepare a flat 25-block-wide circle. One pill per attempt, including failure. /cultivation_trial cancel | aura | title. Formations: V by default.",
+   "value": "王、皇、帝三阶丹药会开启危险的突破试炼。请准备一块 25 格宽的平整空地。每次尝试消耗一枚丹药，失败也算。/cultivation_trial cancel | aura | title。阵法：默认 V。"
+  },
+  {
+   "key": "Meridian Tempering: survive 30 seconds of internal Qi damage, once every second. Moving or jumping cannot avoid it. Use golden apples, regeneration and other healing to stay alive. Absorption and defensive abilities help too. Watch the live countdown; surviving the final pulse completes the breakthrough. No attacks, seals, formation or Ki payment required.",
+   "value": "淬脉：承受 30 秒内息伤害，每秒一次。移动或跳跃都无法躲开。用金苹果、回复与其他治疗活下去。吸收与防御能力也有帮助。留意实时倒计时；撑过最后一波即完成突破。不需要攻击、符印、阵法或真气。"
+  },
+  {
+   "key": "One breakthrough pill is spent for this attempt. Failure, death, cancellation or logout does NOT refund it. Your realm and cultivation are preserved on failure.",
+   "value": "本次尝试消耗一枚突破丹。失败、死亡、取消或退出登录都不会返还。失败时境界与修为保留。"
+  },
+  {
+   "key": "Practice completed, but the Azure precision commission allows at most one marked hit. No merit awarded; try again.",
+   "value": "演武已完成，但青云精要委托要求最多被标记命中一次。未获功勋；请再试。"
+  },
+  {
+   "key": "Practice ended after three hits. Retry after 20 seconds.",
+   "value": "三次命中后演武结束。20 秒后可重试。"
+  },
+  {
+   "key": "Practice hit \u0001/3. Move clear of the orange warning before the attack lands.",
+   "value": "演武命中 \u0001/3。攻击落下前请离开橙色警告区。"
+  },
+  {
+   "key": "Prepare a clear, flat training circle: 12-block radius, solid dry floor and 3 blocks of headroom. A dais/stele must be flush with the floor.",
+   "value": "准备一块干净平整的训练场：半径 12 格、地面坚实干燥、上方 3 格净空。台座/石碑必须与地面齐平。"
+  },
+  {
+   "key": "Reach Martial God and finish all four guardian contracts: return each trophy to its sect master and claim the reward.",
+   "value": "达到武帝境界并完成四份守护者契约：把每件战利品交回其宗门长老并领取奖励。"
+  },
+  {
+   "key": "Reflection spawning was blocked. Nothing was consumed.",
+   "value": "镜像生成被阻止。未消耗任何东西。"
+  },
+  {
+   "key": "Rest briefly before trying again (20 seconds after cancellation).",
+   "value": "请稍作休息再试（取消后 20 秒）。"
+  },
+  {
+   "key": "Return to the central stele and cast your equipped formation (default V), then return to this gold circle. Equip a learned field in Cultivation > Techniques > Formation if needed.",
+   "value": "回到中央石碑并施展你已装备的阵法（默认 V），然后回到这个金圈。需要的话先在“修炼 > 功法 > 阵法”中装备一门已学阵场。"
+  },
+  {
+   "key": "Round 1: Stormborn Shadow",
+   "value": "第一轮：雷生影"
+  },
+  {
+   "key": "Round 2: Sundering Earth",
+   "value": "第二轮：裂地"
+  },
+  {
+   "key": "Round 3: Heaven and Earth",
+   "value": "第三轮：天地"
+  },
+  {
+   "key": "Sect training time ran out. No merit awarded.",
+   "value": "宗门演武超时。未获得功勋。"
+  },
+  {
+   "key": "The bright teal ward prevents flight and escape; trying either does not fail the trial. /cultivation_trial cancel concedes the attempt.",
+   "value": "明亮的青色结界会阻止飞行与逃生；尝试失败也不算试炼失败。/cultivation_trial cancel 放弃本次尝试。"
+  },
+  {
+   "key": "The inner demon was interrupted.",
+   "value": "心魔被打断。"
+  },
+  {
+   "key": "Time ran out. Recover your health and Ki before trying again.",
+   "value": "时间到了。请先恢复生命与真气再试。"
+  },
+  {
+   "key": "Trial cancelled on dimension travel.",
+   "value": "因维度穿梭，试炼已取消。"
+  },
+  {
+   "key": "Trial cancelled on logout.",
+   "value": "因退出登录，试炼已取消。"
+  },
+  {
+   "key": "Trial interrupted. Cultivation progress is preserved.",
+   "value": "试炼被打断。修为进度保留。"
+  },
+  {
+   "key": "Trial interrupted; cultivation progress is preserved.",
+   "value": "试炼被打断；修为进度保留。"
+  },
+  {
+   "key": "Tribulation overcome — \u0001 reached!",
+   "value": "渡劫成功 —— 已踏入\u0001！"
+  },
+  {
+   "key": "You are an Ascendant of the Four Covenants. Life, renewal, movement and stability now coexist within your Dao. Your journey through the ten realms is complete.",
+   "value": "你是四盟的飞升者。生、复、行、固如今共存于你的道中。你穿越十境的旅程已圆满。"
+  },
+  {
+   "key": "You conceded the trial.",
+   "value": "你放弃了试炼。"
+  },
+  {
+   "key": "Your realm, cultivation or Worldheart foundation changed during the trial; the breakthrough cannot complete.",
+   "value": "试炼期间你的境界、修为或世界之心根基发生了变化；突破无法完成。"
+  },
+  {
+   "key": "Your sect allegiance changed; training cancelled.",
+   "value": "你的宗门归属已变更；演武已取消。"
+  },
+  {
+   "key": "[Ascendant] ",
+   "value": "[飞升者] "
+  },
+  {
+   "key": "Optional practice: no pill needed. Three marked hits end practice without damaging you. Outside hazards remain dangerous.",
+   "value": "可选演武：不需丹药。三次被标记命中会结束演武且不会伤害你。场外危险仍然致命。"
+  },
+  {
+   "key": "Azure precision: finish with at most one marked hit to earn merit. Counterattack after a guard and keep your formation steady.",
+   "value": "青云精要：最多被标记命中一次即可完成并获功勋。格挡后反击，保持阵法稳定。"
+  },
+  {
+   "key": "In this court, a marked hit counts as a practice mistake instead of dealing damage.",
+   "value": "在此庭院中，被标记命中只算一次演武失误，不造成伤害。"
+  },
+  {
+   "key": "The bolt deals heavy damage. Bring healing and keep moving.",
+   "value": "雷击伤害很高。带上治疗并保持移动。"
+  },
+  {
+   "key": "Inner Demon: defeat your double with cultivation attacks. It moves, casts every usable combat art you have learned, and copies learned defenses. Orange marks show where its next attack will land; attack it whenever you can.",
+   "value": "心魔：用修炼攻击击败你的分身。它会移动、施展你已学的每一门可用战斗功法，并复制你已学的防御。橙色标记显示它下一击的落点；随时进攻。"
+  },
+  {
+   "key": "Tidal Convergence: move into each gold node and cast a cultivation technique to channel Ki. Four nodes.",
+   "value": "潮汇：走进每个金色节点并施展修炼技法以引导真气。共四个节点。"
+  },
+  {
+   "key": "Leave orange lightning circles before they strike.",
+   "value": "橙色雷击圈落下前请离开。"
+  },
+  {
+   "key": "Jump over expanding gold ground-waves; watch the center for the warning pulse.",
+   "value": "跳过不断扩张的金色地波；留意中央的预警脉冲。"
+  },
+  {
+   "key": "Lightning and jumpable ground-waves overlap. Keep moving and choose openings to attack.",
+   "value": "雷电与可跳过地波会重叠。保持移动，抓住空隙进攻。"
+  },
+  {
+   "key": "Defeat your Inner Demon",
+   "value": "击败你的心魔"
+  },
+  {
+   "key": "Meridian Tempering — survive and heal",
+   "value": "淬脉 —— 活下去并治疗"
+  },
+  {
+   "key": "Heavenly Lightning: survive six strikes. An orange circle locks onto your position; move outside it before lightning lands two seconds later. \u0001",
+   "value": "天雷：承受六次雷击。橙色圆圈会锁定你的位置；两秒后雷落，之前要走出去。\u0001"
+  },
+  {
+   "key": "Formation Practice: \u0001 Stand at the central stele to activate it, then walk to each of four gold circles and cast an equipped fist, palm or weapon art. Avoid the orange lightning marks.",
+   "value": "阵法演武：\u0001 站在中央石碑处激活，然后依次走到四个金色圆圈，施展已装备的拳、掌或武器技法。避开橙色雷击标记。"
+  },
+  {
+   "key": "\u0001: defeat the inner demon with cultivation attacks. \u0001 Three rounds, two minutes per round. No formation is required.",
+   "value": "\u0001：用修炼武技击败心魔。\u0001 共三轮，每轮两分钟。不需要阵法。"
+  },
+  {
+   "key": " | practice hits \u0001/3",
+   "value": " | 演武命中 \u0001/3"
+  },
+  {
+   "key": "Heavenly Lightning: \u0001/6 strikes",
+   "value": "天雷：\u0001/6 击"
+  },
+  {
+   "key": "\u0001 — defeat the demon",
+   "value": "\u0001 — 击败心魔"
+  }
+ ]
+}

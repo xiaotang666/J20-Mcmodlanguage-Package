@@ -1,0 +1,33 @@
+{
+  "name": "虚空步",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:void_steps_manual",
+  "sortnum": 85,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地品 | 身法 $(br) 大武师境界 | 无需宗门$(br2)将每一步踏在凝实的真气上，可在空中行走。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "创造模式飞行 • 飞行时每秒消耗 8 真气$(br2)达到所需境界后，右键秘籍即可学习。无需入宗，两道皆可使用。查看当前配方或源交易所获取秘籍。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:void_steps_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:void_steps_manual",
+      "eternal_output": "eternal_cultivation:void_steps_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 equipped. Use Cast Formation (default V).",
+   "value": "已装备\u0001。使用“施展阵法”（默认 V）。"
+  },
+  {
+   "key": "Equip a learned formation in Cultivation > Techniques > Formation first.",
+   "value": "请先在“修炼 > 功法 > 阵法”中装备一门已学阵法。"
+  }
+ ]
+}

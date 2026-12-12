@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import BUILD_DIR, REPO_ROOT, load_json, save_json  # noqa: E402
+from common import BUILD_DIR, REPO_ROOT, collect_zh_sources, load_json, save_json  # noqa: E402
 
 
 def content_roots(group_dir: Path) -> dict[str, Path]:
@@ -64,8 +64,7 @@ def resolve_group(mods_root: Path, chain: list[str], known_versions: set[str]) -
             vdir = mod_dir / version
             if not vdir.is_dir():
                 continue
-            for src in sorted(vdir.rglob("zh_cn.*")):
-                rel = str(src.relative_to(vdir)).replace("\\", "/")  # <ns>/lang/zh_cn.*
+            for rel, src in collect_zh_sources(vdir).items():
                 key = (mod, rel)
                 if key not in chosen:
                     chosen[key] = src
@@ -141,7 +140,7 @@ def main() -> int:
                 if len(sources) == 1:
                     mod, src = sources[0]
                     shutil.copy2(src, dst)
-                elif rel.endswith(".json"):
+                elif rel.endswith(".json") and "/lang/" in rel:
                     mod = "+".join(m for m, _ in sources)
                     merged, warns = merge_lang_json(sources)
                     for w in warns:

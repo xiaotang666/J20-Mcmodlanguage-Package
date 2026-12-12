@@ -1,0 +1,43 @@
+{
+  "name": "地根根基",
+  "category": "eternal_cultivation:worldheart",
+  "icon": "eternal_cultivation:worldseed_vessel_0",
+  "sortnum": 36,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "武徒境界的独立游玩根基。$(br2)在 minecraft:overworld 冥想时，每次在副手共鸣一个容器。需境界等级 0 或更高、30 秒，每秒消耗 1 点真气。悬停容器可查看已保存的进度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "三根支柱各消耗一枚已共鸣的种子。每套境界根基需要三枚分别共鸣过的容器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "体魄：8 个铜锭。$(br)神魂：6 株玉叶草。$(br)悟性：4 个铜锭、2 株玉叶草、2 个紫水晶碎片。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以上为独立游玩的消耗。在整合包中，请以游戏内实时的世界之心界面为准。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_0",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/worldseed_vessel_0",
+      "eternal_output": "eternal_cultivation:worldseed_vessel_0",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/jadeleaf_herb",
+      "eternal_output2": "eternal_cultivation:jadeleaf_herb"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:seeds)与世界种子共鸣$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:realm_0)武徒境界$(/l)"
+    }
+  ]
+}

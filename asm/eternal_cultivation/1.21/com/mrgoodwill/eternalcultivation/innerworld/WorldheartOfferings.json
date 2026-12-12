@@ -1,0 +1,56 @@
+{
+ "pairs": [
+  {
+   "key": "Immortal",
+   "value": "仙人"
+  },
+  {
+   "key": "Spirit",
+   "value": "神魂"
+  },
+  {
+   "key": "Insight",
+   "value": "悟性"
+  },
+  {
+   "key": "Earthroot",
+   "value": "地根"
+  },
+  {
+   "key": "Frostvein",
+   "value": "霜脉"
+  },
+  {
+   "key": "Spatial",
+   "value": "虚空"
+  },
+  {
+   "key": "Forgeheart",
+   "value": "铸心"
+  },
+  {
+   "key": "Astral",
+   "value": "星曜"
+  },
+  {
+   "key": "Balanced",
+   "value": "平衡"
+  },
+  {
+   "key": "Heavenwoven",
+   "value": "天织"
+  },
+  {
+   "key": "Soulbound",
+   "value": "缚魂"
+  },
+  {
+   "key": "Ancestral",
+   "value": "先祖"
+  },
+  {
+   "key": "Heavenforged",
+   "value": "天锻"
+  }
+ ]
+}

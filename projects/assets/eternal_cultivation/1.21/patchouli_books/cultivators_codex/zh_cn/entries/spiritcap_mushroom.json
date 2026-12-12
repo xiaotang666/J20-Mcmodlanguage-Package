@@ -1,0 +1,37 @@
+{
+  "name": "灵盖菇",
+  "category": "eternal_cultivation:herbal_compendium",
+  "icon": "eternal_cultivation:spiritcap_mushroom",
+  "sortnum": 70,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "珍稀菌。$(br2)恢复 50 点真气 $(br) 给予 95 点修为"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修为与当前真气都会在你当前的上限处封顶。服用丹药不会绕过世界之心的门槛或突破丹的要求。$(br2)本丹药没有永久属性加成，可反复服用来获得其列出的临时资源收益。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "独立游玩源交易所：6 颗蓝源石换 2 份。解锁：大武师境界。可在制作页查看其他配方途径。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:spiritcap_mushroom",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/spiritcap_mushroom",
+      "eternal_output": "eternal_cultivation:spiritcap_mushroom",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

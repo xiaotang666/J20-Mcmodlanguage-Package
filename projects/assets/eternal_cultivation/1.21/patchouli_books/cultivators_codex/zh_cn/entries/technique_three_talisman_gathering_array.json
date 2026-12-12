@@ -1,0 +1,37 @@
+{
+  "name": "三符聚灵阵",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:three_talisman_gathering_array_manual",
+  "sortnum": 114,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "凡品 | 阵法 $(br) 武士境界 | 正道$(br2)入门阵法，以三张简符连成稳定的修炼阵场。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "被动：修炼 +15%，伤害减免 +5%。布置：40 真气 • 3 格半径 • 60 秒 • 20 秒冷却。冥想中的同伴：修炼 +10%、真气 +8/秒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:three_talisman_gathering_array_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/three_talisman_gathering_array_manual",
+      "eternal_output": "eternal_cultivation:three_talisman_gathering_array_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

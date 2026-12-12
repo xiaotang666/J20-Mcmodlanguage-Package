@@ -1,0 +1,104 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 Ki • 60s",
+   "value": "\u0001 真气 • 60 秒"
+  },
+  {
+   "key": "\u0001 Techniques",
+   "value": "\u0001 功法"
+  },
+  {
+   "key": "Automatic ward: triggers when you take damage",
+   "value": "自动护幕：受到伤害时触发"
+  },
+  {
+   "key": "Back",
+   "value": "返回"
+  },
+  {
+   "key": "Equip",
+   "value": "装备"
+  },
+  {
+   "key": "Learn the manual to equip",
+   "value": "学习秘籍后才能装备"
+  },
+  {
+   "key": "Practice & styles",
+   "value": "演武与风格"
+  },
+  {
+   "key": "Select without spending Ki. Cast Formation (default V) anchors it at your feet for \u0001 Ki. Stand on solid ground. Shared 20-second deployment cooldown.",
+   "value": "选择时不消耗真气。施展阵法（默认 V）会以 \u0001 真气将其锚定在脚下。请站在坚实地面上。共享 20 秒布阵冷却。"
+  },
+  {
+   "key": "Bonuses:",
+   "value": "加成："
+  },
+  {
+   "key": "No sect required",
+   "value": "无需宗门"
+  },
+  {
+   "key": "Ready on Cast Formation (default V). Press again to dismiss the same field.",
+   "value": "可布阵（施展阵法，默认 V）。再按一次可解除同一阵场。"
+  },
+  {
+   "key": "Learn this manual first.",
+   "value": "请先学习此秘籍。"
+  },
+  {
+   "key": "PATH SEALED",
+   "value": "道途已封印"
+  },
+  {
+   "key": "OTHER PATH",
+   "value": "另一道途"
+  },
+  {
+   "key": "RECOVER FOUR MEMORIES",
+   "value": "复原四段记忆"
+  },
+  {
+   "key": "CHOOSE A PATH",
+   "value": "选择道途"
+  },
+  {
+   "key": "MANUAL CAN BE LEARNED",
+   "value": "秘籍可学习"
+  },
+  {
+   "key": "REALM LOCKED",
+   "value": "境界未达"
+  },
+  {
+   "key": "Both paths • Remembered inheritance • Passive",
+   "value": "双道通用 • 记忆传承 • 被动"
+  },
+  {
+   "key": "Combat:",
+   "value": "战斗："
+  },
+  {
+   "key": "Click this card to equip",
+   "value": "点击此卡片装备"
+  },
+  {
+   "key": "Choose the \u0001 path.",
+   "value": "选择\u0001道途。"
+  },
+  {
+   "key": "Ready on \u0001",
+   "value": "\u0001 可布阵"
+  },
+  {
+   "key": "\u0001s left",
+   "value": "剩余 \u0001 秒"
+  },
+  {
+   "key": "Equipped",
+   "value": "已装备"
+  }
+ ]
+}

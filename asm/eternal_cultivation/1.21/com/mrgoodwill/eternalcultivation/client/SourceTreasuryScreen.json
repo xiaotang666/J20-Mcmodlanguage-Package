@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001/5 lotuses • \u0001 green/day",
+   "value": "\u0001/5 座源莲 • 每日 \u0001 绿"
+  },
+  {
+   "key": "\nWithdraw 1. Hold Shift for up to 64.",
+   "value": "\n取出 1 个。按住 Shift 最多可取 64 个。"
+  },
+  {
+   "key": " Source Stones",
+   "value": " 源石"
+  },
+  {
+   "key": "Balance: ",
+   "value": "平衡： "
+  },
+  {
+   "key": "Open shop",
+   "value": "打开商店"
+  },
+  {
+   "key": "Deposit stones",
+   "value": "存入源石"
+  },
+  {
+   "key": "Inventory",
+   "value": "背包"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Not enough stones or inventory space.",
+   "value": "源石不足或背包空间不够。"
+  },
+  {
+   "key": "hqs shop",
+   "value": "宝库商店"
+  }
+ ]
+}

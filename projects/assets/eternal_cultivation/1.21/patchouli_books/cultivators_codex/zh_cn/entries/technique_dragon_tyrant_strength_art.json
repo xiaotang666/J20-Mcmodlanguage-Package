@@ -1,0 +1,33 @@
+{
+  "name": "龙霸神力术",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:dragon_tyrant_strength_art_manual",
+  "sortnum": 124,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地品 | 炼体 $(br) 大武师境界 | 魔道$(br2)以龙力淬炼筋肉经脉，使每一记攻击都带上崩碎之力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "所有输出攻击伤害 +25%$(br2)达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:dragon_tyrant_strength_art_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/dragon_tyrant_strength_art_manual",
+      "eternal_output": "eternal_cultivation:dragon_tyrant_strength_art_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

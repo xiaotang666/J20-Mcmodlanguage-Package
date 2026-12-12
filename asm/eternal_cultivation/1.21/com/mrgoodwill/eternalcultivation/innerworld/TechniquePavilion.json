@@ -1,0 +1,48 @@
+{
+ "pairs": [
+  {
+   "key": "Please wait a moment before travelling again.",
+   "value": "请稍等片刻再出行。"
+  },
+  {
+   "key": "The pavilion is busy; try again shortly.",
+   "value": "阁楼正忙；请稍后再试。"
+  },
+  {
+   "key": "All three styles are available. Select a style below.",
+   "value": "三种风格均可用。在下方选择一种。"
+  },
+  {
+   "key": "Enter your Inner World and approach your Worldheart, out of combat.",
+   "value": "在非战斗状态下进入内世界并靠近你的世界之心。"
+  },
+  {
+   "key": "Private practice pavilion ready. Preview your learned arts; return here to choose styles.",
+   "value": "私人演武阁已就绪。预览你已学的功法；回到此处选择风格。"
+  },
+  {
+   "key": "Pavilion space is occupied. Nothing was replaced.",
+   "value": "阁楼空间被占用。未替换任何内容。"
+  },
+  {
+   "key": "Enter your private pavilion to preview techniques.",
+   "value": "进入你的私人阁楼预览功法。"
+  },
+  {
+   "key": "Learn this art and meet its realm/path requirements first.",
+   "value": "请先学习此功法并满足其境界/道途要求。"
+  },
+  {
+   "key": "Let the previous preview finish (four seconds).",
+   "value": "请等上一个预览结束（四秒）。"
+  },
+  {
+   "key": "Style selected: \u0001.",
+   "value": "已选风格：\u0001。"
+  },
+  {
+   "key": "Cosmetic preview released. Base damage \u0001; combat bonuses and enemy defenses apply in real fights.",
+   "value": "外观预览已释放。基础伤害 \u0001；实战中会应用战斗加成与敌方防御。"
+  }
+ ]
+}

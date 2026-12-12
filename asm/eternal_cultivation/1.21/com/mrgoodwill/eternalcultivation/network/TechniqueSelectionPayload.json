@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 equipped. Cast it with \u0001.",
+   "value": "已装备\u0001。用 \u0001 施展。"
+  },
+  {
+   "key": "You have not learned that active technique.",
+   "value": "你还没学会那个主动技法。"
+  },
+  {
+   "key": "Your current realm cannot support that technique.",
+   "value": "你当前境界无法支撑该技法。"
+  }
+ ]
+}

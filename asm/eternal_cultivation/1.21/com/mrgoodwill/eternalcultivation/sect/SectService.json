@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  {
+   "key": " Path. Opposing arts are sealed, not erased.",
+   "value": " 道途。对立的功法会被封印而非删除。"
+  },
+  {
+   "key": "Find an Azure Cloud Hall or Crimson Eclipse Hall in new \u0001 chunks. Right-click its altar to pledge, take missions and buy manuals. After pledging, craft your matching altar at a crafting table (see JEI) for an outpost. Your oath seals the opposing path permanently. Old unpledged characters keep existing arts until they choose.",
+   "value": "在新生成的\u0001区块中寻找青云殿或赤蚀殿。右键其祭坛即可立誓、接任务并购买秘籍。立誓后可在工作台制作对应的分坛（见 JEI）作为前哨。你的誓言会永久封印对立道途。未立誓的旧角色在做出选择前保留现有功法。"
+  },
+  {
+   "key": "Mission complete: +\u0001 sect merit.",
+   "value": "任务完成：+\u0001 宗门功勋。"
+  },
+  {
+   "key": "Oath and sect merit reset; learned arts and realm preserved.",
+   "value": "誓言与宗门功勋已重置；已学功法与境界保留。"
+  },
+  {
+   "key": "Two paths await: Orthodox and Demonic. Find a sect hall in \u0001. Right-click its altar to choose your path. You can then craft your own matching sect altar at a crafting table. Use /cultivationsect for help. Existing learned arts remain usable until you pledge; new manuals require a matching oath.",
+   "value": "两条道途在前：正道与魔道。在\u0001中寻找宗门大殿。右键其祭坛选择你的道途。之后可在工作台制作对应的宗门祭坛。用 /cultivationsect 获取帮助。立誓前已学功法仍可使用；新秘籍需要对应誓言。"
+  },
+  {
+   "key": "You pledged the \u0001\u0001 Rival sect residents will now attack you on sight. Beware their elders and leaders.",
+   "value": "你已立誓加入\u0001\u0001。敌对宗门居民现在一见即攻。小心他们的长老与掌门。"
+  },
+  {
+   "key": " Path. Your creative book keeps both paths' arts available.",
+   "value": " 道途。你的创造模式书保留两道全部功法。"
+  }
+ ]
+}

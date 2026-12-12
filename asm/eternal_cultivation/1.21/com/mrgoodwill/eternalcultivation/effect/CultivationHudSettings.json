@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Adjust in Cultivation > HUD. Positions are relative to available screen space.",
+   "value": "在“修炼 > 界面”中调整。位置相对可用屏幕空间。"
+  },
+  {
+   "key": "These settings are client-only; they do not change Ki, meditation or combat.",
+   "value": "这些设置仅客户端生效；不会改变真气、冥想或战斗。"
+  }
+ ]
+}

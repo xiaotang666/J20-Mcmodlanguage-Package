@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {
+   "key": "Deploy: \u0001 Ki • \u0001 block radius • 60 sec • 20 sec cooldown. \u0001.",
+   "value": "布阵：\u0001 真气 • 半径 \u0001 格 • 60 秒 • 冷却 20 秒。\u0001。"
+  },
+  {
+   "key": "Hostile monsters inside are slowed by 15%; automatic reflection is unchanged",
+   "value": "其中的敌对怪物减速 15%；自动反弹不变"
+  },
+  {
+   "key": "Meditating allies: +10% cultivation and +8 Ki/sec",
+   "value": "冥想的同伴：+10% 修为、+8 真气/秒"
+  },
+  {
+   "key": "Meditating allies: +25% cultivation, +20 Ki/sec, +1 health/sec; allies take 10% less damage",
+   "value": "冥想的同伴：+25% 修为、+20 真气/秒、+1 生命/秒；同伴受到伤害降低 10%"
+  }
+ ]
+}

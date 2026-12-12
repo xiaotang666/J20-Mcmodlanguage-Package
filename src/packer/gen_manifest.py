@@ -65,7 +65,7 @@ def main() -> int:
         return 1
 
     packages = []
-    vp_packages = []
+    asm_packages = []
     for pack in cfg["packs"]:
         # 资产按 content 命名/共享：forge/neoforge 条目共指 pack-{mc}-forge.zip（i18n 共包模式）
         asset = f"pack-{pack['mc_version']}-{pack['content']}.zip"
@@ -81,16 +81,16 @@ def main() -> int:
             "md5": md5_file(path),
             "size": path.stat().st_size,
         })
-        # VP 模块包冻结命名 vp-modules-{mc_version}.zip；
-        # 注意 packages[].loader 冻结为 forge/fabric/neoforge，故 VP 包只进新增可选字段 vp_packages
-        vp = build_dir / f"vp-modules-{pack['mc_version']}.zip"
-        if vp.exists() and not any(p["asset_name"] == vp.name for p in vp_packages):
-            vp_packages.append({
+        # asm 替换数据冻结命名 asm-data-{mc_version}.zip；
+        # manifest 可选字段 asm_packages（asm 数据条目；本轮接入中更名，已列入 j20UpdateMod 改动清单）
+        asm = build_dir / f"asm-data-{pack['mc_version']}.zip"
+        if asm.exists() and not any(p["asset_name"] == asm.name for p in asm_packages):
+            asm_packages.append({
                 "mc_version": pack["mc_version"],
-                "asset_name": vp.name,
-                "release_url": f"{cfg['release_base_url']}/{version}/{vp.name}",
-                "md5": md5_file(vp),
-                "size": vp.stat().st_size,
+                "asset_name": asm.name,
+                "release_url": f"{cfg['release_base_url']}/{version}/{asm.name}",
+                "md5": md5_file(asm),
+                "size": asm.stat().st_size,
             })
 
     merge_info = {"merge_strategy": "direct_fetch_j20_overlay"}
@@ -112,7 +112,7 @@ def main() -> int:
             "commit": git_commit(),
             "merge_info": merge_info,
             "packages": packages,
-            "vp_packages": vp_packages,
+            "asm_packages": asm_packages,
         },
     }
     save_json(out_path, manifest)

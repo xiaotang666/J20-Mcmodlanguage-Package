@@ -1,0 +1,40 @@
+{
+ "pairs": [
+  {
+   "key": "Choose empty space above solid ground, away from the Worldheart.",
+   "value": "放在坚实地面上方的空地，远离世界之心。"
+  },
+  {
+   "key": "Free an inventory slot before retrieving the lotus.",
+   "value": "取回源莲前请先空出一个背包格。"
+  },
+  {
+   "key": "Maximum five Source Lotuses total. Retrieve one before adding another.",
+   "value": "源莲总数最多五座。请先收回一座再添加。"
+  },
+  {
+   "key": "Reach \u0001 before using this Source Lotus.",
+   "value": "使用此源莲需达到\u0001。"
+  },
+  {
+   "key": "Source Lotus linked: \u0001 / 5. Collect at your Source Treasury outside the Inner World.",
+   "value": "源莲已链接：\u0001 / 5。在内世界之外的源宝库收取。"
+  },
+  {
+   "key": "Source Lotus retrieved. Stored stones and partial-day progress are safe.",
+   "value": "源莲已收回。已存源石与当日部分进度均安全。"
+  },
+  {
+   "key": "Source Lotus: \u0001 green / day. Your treasury: \u0001 green-equivalent.",
+   "value": "源莲：每日 \u0001 绿。你的宝库：\u0001 绿等值。"
+  },
+  {
+   "key": "Source Lotuses can only be planted on your own Inner World island.",
+   "value": "源莲只能种在你自己的内世界岛屿上。"
+  },
+  {
+   "key": "This Source Lotus belongs to another cultivator.",
+   "value": "这座源莲属于另一位修士。"
+  }
+ ]
+}

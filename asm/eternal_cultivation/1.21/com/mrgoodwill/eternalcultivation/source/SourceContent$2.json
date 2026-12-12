@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "Deposit stones here or at a treasury. Offers unlock with your cultivation realm.",
+   "value": "在此处或宝库存入源石。可兑换项随你的修炼境界解锁。"
+  },
+  {
+   "key": "Place outside the Inner World. Each visitor uses their OWN balance.",
+   "value": "放在内世界之外。每位访客使用各自的余额。"
+  },
+  {
+   "key": "Standalone cultivation shop. Spend your personal Source Treasury balance.",
+   "value": "独立修炼商店。花费你个人源宝库的余额。"
+  }
+ ]
+}

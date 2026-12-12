@@ -1,0 +1,36 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 defeated. Your personal trophy is delivered when an inventory slot is free. Return to your sect master.",
+   "value": "\u0001 已被击败。背包有空位时你的个人战利品会自动送达。请回到宗门长老处。"
+  },
+  {
+   "key": "Covenant completed. Four Dao Imprints awarded. \u0001",
+   "value": "盟约已完成。获得四枚道印。\u0001"
+  },
+  {
+   "key": "Hunt accepted: defeat the \u0001 at its \u0001 in \u0001. Craft and use its dedicated dimension seal to enter. Return its trophy to your sect master.",
+   "value": "讨伐已接取：在\u0001的\u0001击败\u0001。制作并使用其专属界符进入。把战利品交回你的宗门长老。"
+  },
+  {
+   "key": "Make room for four imprints first. Your trophy was not consumed.",
+   "value": "请先空出四枚印记的位置。你的战利品未被消耗。"
+  },
+  {
+   "key": "The final anchor is restored. Combine all four imprints into the Four Guardians Seal to stabilize the Genesis Dao blueprint.",
+   "value": "最后的锚点已复原。把四枚印记合成四灵守护印，以稳固创世道蓝图。"
+  },
+  {
+   "key": "The rekindled flame reveals the Azure Expanse. Your master's Dragon hunt is now available at Martial Sovereign.",
+   "value": "重燃的火焰显出青苍原。你师父的真龙讨伐现已在武尊境界可用。"
+  },
+  {
+   "key": "The restored current reveals the Blackstone Reaches. Your master's Xuanwu hunt is now available.",
+   "value": "复原的流动显出玄石境。你师父的玄武讨伐现已可用。"
+  },
+  {
+   "key": "Qilin",
+   "value": "麒麟"
+  }
+ ]
+}

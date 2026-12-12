@@ -1,0 +1,37 @@
+{
+  "name": "长流真气宝典",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:everflowing_qi_scripture_manual",
+  "sortnum": 101,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地品 | 功法 $(br) 大武师境界 | 无需宗门$(br2)即便不在冥想，也让经脉持续运转，不断回复消耗的真气。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "非冥想状态下被动真气回复：等于当前冥想真气回复的 100%"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "达到所需境界后，右键秘籍即可学习。无需入宗，两道皆可使用。查看当前配方或源交易所获取秘籍。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:everflowing_qi_scripture_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/everflowing_qi_scripture_manual",
+      "eternal_output": "eternal_cultivation:everflowing_qi_scripture_manual",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 | \u0001 merit | \u0001 missions",
+   "value": "\u0001 | \u0001 功勋 | \u0001 任务"
+  },
+  {
+   "key": "Abandon active mission",
+   "value": "放弃当前任务"
+  },
+  {
+   "key": "Accept mission",
+   "value": "接取任务"
+  },
+  {
+   "key": "Ambition, conquest and forbidden refinement. Prove yourself to the Crimson Eclipse Sect and earn its abyssal scriptures.",
+   "value": "野心、征伐与禁忌的炼化。向赤蚀宗证明自己，赢得其幽髓宝典。"
+  },
+  {
+   "key": "CRIMSON ECLIPSE SECT",
+   "value": "赤蚀宗"
+  },
+  {
+   "key": "Choose carefully: an oath is permanent. You cannot learn or use the opposing path's martial arts or passive bonuses. Rival sect residents will attack you on sight within 16 blocks. Higher ranks have stronger defenses and techniques.",
+   "value": "慎重选择：誓言是永久的。你无法学习或使用对立道途的武技与被动加成。敌对宗门居民会在 16 格内一见即攻。职阶越高，防御与功法越强。"
+  },
+  {
+   "key": "No active mission",
+   "value": "无当前任务"
+  },
+  {
+   "key": "Only your own actions count. Mission progress starts on acceptance.",
+   "value": "只计你自己的行动。任务进度从接取时开始。"
+  },
+  {
+   "key": "Pledge \u0001",
+   "value": "立誓加入\u0001"
+  },
+  {
+   "key": "Purchase manual: \u0001 merit",
+   "value": "购买秘籍：\u0001 功勋"
+  },
+  {
+   "key": "Requires \u0001 and \u0001 completed sect missions.",
+   "value": "需要\u0001，并完成 \u0001 个宗门任务。"
+  },
+  {
+   "key": "Requires \u0001 | Reward: \u0001 merit + \u0001 XP",
+   "value": "需要\u0001 | 奖励：\u0001 功勋 + \u0001 经验"
+  },
+  {
+   "key": "Right-click the purchased manual to learn it. Books found elsewhere have the same path restriction.",
+   "value": "右键已购秘籍即可学习。在别处获得的书籍有相同的道途限制。"
+  },
+  {
+   "key": "Sect Hall",
+   "value": "宗门大殿"
+  },
+  {
+   "key": "This sect will not teach an opposing disciple. Visit your own sect altar.",
+   "value": "本门不会教导对立道途的弟子。请前往你自己的宗门祭坛。"
+  },
+  {
+   "key": "Waiting for server...",
+   "value": "正在等待服务器……"
+  },
+  {
+   "key": "Confirm permanent oath",
+   "value": "确认永久誓言"
+  },
+  {
+   "key": "Claim reward",
+   "value": "领取奖励"
+  },
+  {
+   "key": "AZURE CLOUD SECT",
+   "value": "青云宗"
+  },
+  {
+   "key": "Discipline, protection and harmony. Serve the Azure Cloud Sect and inherit its jade scriptures.",
+   "value": "戒律、守护与和谐。效忠青云宗，继承其玉简真经。"
+  },
+  {
+   "key": "Existing learned arts are preserved, but opposing arts become sealed after your oath. The sect grants one starter manual.",
+   "value": "已学功法会保留，但立誓后对立道途的功法将被封印。宗门赠予一本入门秘籍。"
+  },
+  {
+   "key": "Complete one-time chapter trials by submitting advanced items. Submissions are consumed. Spend merit on manuals; claim at any altar of your sect.",
+   "value": "通过提交高阶物品完成一次性章节试炼。提交物会被消耗。用功勋购买秘籍；可在你宗门任意祭坛领取。"
+  },
+  {
+   "key": "Accept one mission at a time. Earn personal merit and exchange it for realm-appropriate manuals. Return to any altar of your sect to claim.",
+   "value": "一次只能接一个任务。赚取个人功勋，兑换适合境界的秘籍。回到你宗门任意祭坛领取。"
+  },
+  {
+   "key": "Completed permanently - cannot be repeated.",
+   "value": "已永久完成 —— 不能重复。"
+  },
+  {
+   "key": "One-time submission. Keep the required items in your inventory; claiming consumes them.",
+   "value": "一次性提交。把所需物品放在背包中；领取会消耗它们。"
+  },
+  {
+   "key": "Claiming consumes the required items from your inventory.",
+   "value": "领取会消耗背包中所需的物品。"
+  },
+  {
+   "key": "Already learned.",
+   "value": "已学会。"
+  },
+  {
+   "key": "Progress: \u0001 / \u0001",
+   "value": "进度：\u0001 / \u0001"
+  },
+  {
+   "key": "Active: \u0001",
+   "value": "主动：\u0001"
+  },
+  {
+   "key": "Next mission available in \u0001 seconds.",
+   "value": "\u0001 秒后可有新任务。"
+  },
+  {
+   "key": "Allegiance",
+   "value": "归属"
+  },
+  {
+   "key": "Missions",
+   "value": "任务"
+  },
+  {
+   "key": "Manuals",
+   "value": "秘籍"
+  },
+  {
+   "key": "Completed",
+   "value": "已完成"
+  }
+ ]
+}

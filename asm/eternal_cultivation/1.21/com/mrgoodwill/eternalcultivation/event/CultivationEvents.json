@@ -1,0 +1,84 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 — Stage \u0001 | Cultivation \u0001/\u0001 | Ki \u0001/\u0001 | Bonus Max Ki +\u0001 | Bonus Ki Regen +\u0001/s | Armor Max Ki +\u0001 | Armor Ki Regen +\u0001/s | Max Health +\u0001% | Attack +\u0001% | Damage Reduction \u0001% | Method \u0001 | Void Steps \u0001 | Fist \u0001 | Palm \u0001",
+   "value": "\u0001 — 第\u0001阶 | 修为 \u0001/\u0001 | 真气 \u0001/\u0001 | 额外真气上限 +\u0001 | 额外真气回复 +\u0001/秒 | 护甲真气上限 +\u0001 | 护甲真气回复 +\u0001/秒 | 最大生命 +\u0001% | 攻击 +\u0001% | 伤害减免 \u0001% | 功法 \u0001 | 虚空步 \u0001 | 拳法 \u0001 | 掌法 \u0001"
+  },
+  {
+   "key": "Attack damage: +\u0001%",
+   "value": "攻击伤害：+\u0001%"
+  },
+  {
+   "key": "Bonus to core cultivation stats",
+   "value": "核心修炼属性加成"
+  },
+  {
+   "key": "Cultivation data reset.",
+   "value": "修为数据已重置。"
+  },
+  {
+   "key": "Cultivation rate: \u0001 / sec\u0001\u0001",
+   "value": "修炼速度：\u0001 / 秒\u0001\u0001"
+  },
+  {
+   "key": "Damage reduction: \u0001%",
+   "value": "伤害减免：\u0001%"
+  },
+  {
+   "key": "Equipped armour: +\u0001 Max Ki, +\u0001 Ki regeneration / sec",
+   "value": "已装备护甲：+\u0001 真气上限，+\u0001 真气回复/秒"
+  },
+  {
+   "key": "Ki regeneration: \u0001 / sec",
+   "value": "真气回复：\u0001 / 秒"
+  },
+  {
+   "key": "Maximum Ki: \u0001",
+   "value": "真气上限：\u0001"
+  },
+  {
+   "key": "Maximum health: +\u0001% (\u0001 health)",
+   "value": "最大生命：+\u0001%（\u0001 生命）"
+  },
+  {
+   "key": "Meditation interrupted because you moved.",
+   "value": "因你移动，冥想被打断。"
+  },
+  {
+   "key": "Stage advancement successful — \u0001 Stage \u0001.",
+   "value": "阶数提升成功 —— \u0001 第 \u0001 阶。"
+  },
+  {
+   "key": "Testing cultivation set to \u0001 — Stage \u0001",
+   "value": "测试修为已设为\u0001 —— 第 \u0001 阶"
+  },
+  {
+   "key": "Testing cultivation set to \u0001 — Stage 1",
+   "value": "测试修为已设为\u0001 —— 第 1 阶"
+  },
+  {
+   "key": "Testing stage set to \u0001",
+   "value": "测试阶数已设为\u0001"
+  },
+  {
+   "key": "You reached the peak stage. Fill the final bar and consume the correct breakthrough pill.",
+   "value": "你已达巅峰阶。填满最后一格并使用正确的突破丹。"
+  },
+  {
+   "key": "Your Ki is too low to maintain Void Steps. Flight has ended.",
+   "value": "真气不足以维持虚空步。飞行已结束。"
+  },
+  {
+   "key": "not learned",
+   "value": "未学习"
+  },
+  {
+   "key": " (Aether 1.5x bonus)",
+   "value": "（以太 1.5 倍加成）"
+  },
+  {
+   "key": " (Cushion +15%)",
+   "value": "（蒲团 +15%）"
+  }
+ ]
+}

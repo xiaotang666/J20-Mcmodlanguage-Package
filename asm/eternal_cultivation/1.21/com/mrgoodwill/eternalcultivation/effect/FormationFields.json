@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "Formation anchored for 60s. \u0001. Stay within 48 blocks; use Cast Formation again to dismiss this field.",
+   "value": "阵法已锚定 60 秒。\u0001。请留在 48 格内；再按施展阵法可解除此阵场。"
+  },
+  {
+   "key": "Formation deployment ready in \u0001s.",
+   "value": "\u0001 秒后可布阵。"
+  },
+  {
+   "key": "Formation dismissed.",
+   "value": "阵法已解除。"
+  },
+  {
+   "key": "Learn this path's manual, reach its realm, and have \u0001 Ki to deploy it.",
+   "value": "学习本道途秘籍，达到其境界，并拥有 \u0001 真气才能布置。"
+  },
+  {
+   "key": "Stand on solid ground to anchor a formation.",
+   "value": "请站在坚实地面上锚定阵法。"
+  }
+ ]
+}

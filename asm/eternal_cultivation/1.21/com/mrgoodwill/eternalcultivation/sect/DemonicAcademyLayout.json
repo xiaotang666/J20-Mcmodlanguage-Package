@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Academy block outside bounds: \u0001,\u0001,\u0001",
+   "value": "书院结构超出边界：\u0001,\u0001,\u0001"
+  },
+  {
+   "key": "Unanchored academy lantern: \u0001",
+   "value": "未锚定的书院灯笼：\u0001"
+  }
+ ]
+}

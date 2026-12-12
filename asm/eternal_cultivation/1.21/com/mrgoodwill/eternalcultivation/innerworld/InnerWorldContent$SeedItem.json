@@ -1,0 +1,40 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 — \u0001",
+   "value": "\u0001——\u0001"
+  },
+  {
+   "key": " Worldseed Vessel",
+   "value": " 世界种子容器"
+  },
+  {
+   "key": "Consumes \u0001 Ki per second. Progress stays on this vessel.",
+   "value": "每秒消耗 \u0001 真气。进度保存在此容器上。"
+  },
+  {
+   "key": "Hold in offhand and meditate for \u0001 seconds.",
+   "value": "副手持之，冥想 \u0001 秒。"
+  },
+  {
+   "key": "Offer to your Worldheart. Not a quest reward or breakthrough pill.",
+   "value": "供奉给你的世界之心。不是任务奖励或突破丹。"
+  },
+  {
+   "key": "Requires \u0001.",
+   "value": "需要\u0001。"
+  },
+  {
+   "key": "Separate this old stack to attune one vessel at a time.",
+   "value": "把这堆旧物分开，一次只能共鸣一个容器。"
+  },
+  {
+   "key": "Dimension: \u0001",
+   "value": "维度：\u0001"
+  },
+  {
+   "key": " Attuned Worldseed",
+   "value": " 共鸣世界种子"
+  }
+ ]
+}

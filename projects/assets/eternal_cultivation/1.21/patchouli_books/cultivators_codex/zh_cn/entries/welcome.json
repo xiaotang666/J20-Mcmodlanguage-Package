@@ -1,0 +1,41 @@
+{
+  "name": "道始于内",
+  "category": "eternal_cultivation:first_steps",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "《永恒修仙》实地指南。从武徒开始，滋养你的世界之心并选择宗门。修炼穿越诸境界，走向武神与长生。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先读“你的第一天”，再读“冥想”与“三大支柱”。目录按主题归类教学内容。搜索可查找条目，书签可把重要页面放在手边。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "制作页会从当前世界的配方管理器读取配方 ID。服务器与整合包可能替换配方或进度；以游戏内实时的世界之心与宗门界面为准。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首次登录会在每个世界发放一次本法典。死亡与之后的登录不会再发。若遗失，可用一本书和纸重新制作。修炼菜单的“指南”按钮也可打开它。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:cultivators_codex",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:cultivators_codex",
+      "eternal_output": "eternal_cultivation:cultivators_codex",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:first_day)你的第一天$(/l)$(br2)$(l:eternal_cultivation:controls)操作与本书用法$(/l)$(br2)$(l:eternal_cultivation:pillars)三大支柱$(/l)$(br2)$(l:eternal_cultivation:troubleshooting)进度卡住时$(/l)"
+    }
+  ]
+}

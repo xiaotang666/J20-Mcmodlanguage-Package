@@ -1,0 +1,27 @@
+{
+  "name": "影步",
+  "category": "eternal_cultivation:technique_archive",
+  "icon": "eternal_cultivation:shadow_steps_manual",
+  "sortnum": 129,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "地品 | 身法 $(br) 大武师境界 | 魔道$(br2)踏于界与界的阴影之上，以魔道周天维持飞行。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "真气驱动飞行（每秒 8 真气）$(br2)达到所需境界并满足誓言要求后，使用秘籍即可学会。查看当前配方或宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:shadow_steps_manual",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:techniques)学习与装备功法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

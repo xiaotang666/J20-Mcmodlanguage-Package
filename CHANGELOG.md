@@ -3,6 +3,30 @@
 本项目自身版本号从 0.0.1 起递增（语义化迭代：Bug 修复 +0.0.1，重大功能 +0.1.0，架构变更 +1.0.0）。
 Release 发布版本号另按对外接口冻结格式 `YYYY.MM.DD-NNN` 自动生成，两者独立。
 
+## 未发布
+
+### 永恒修仙 0.25.6 译文口径切换（他们有的用他们的，没有的用我们的）
+- asm 逐类替换数据全量切换为 v4 改包原译：857 条改写、546 条本就一致、8 条他们没有保留我们的；境界阶梯采用 v4 阶梯（武徒/武士/武师/大武师/武宗/武尊/武王/武皇/武圣/武帝/武神）
+- 语言文件 + Patchouli 图鉴 + guide 按 v4 口径入库 `projects/assets/`（lang 2 + 图鉴 146 + guide 1）；合并测试包已重建
+- 新增 `glossary/eternal_cultivation.json`（33 条修仙独有术语，v4 口径，7 字段格式）
+- **VP 残留全面清理**：删除 docs/VP-GUIDE.md（方法论迁至 docs/HARDCODED-EXTRACT.md）；FORMATS 删 VP config 节；compat_lib 删 check_vp_modules/check_vp_zip_structure；verify/build_final/gen_manifest/build_asm 全部去 VP；manifest 可选字段 `vp_packages`→`asm_packages`（已列入 j20UpdateMod 改动清单）；README/ATTRIBUTION/branding 同步
+- 待办：MC 26.4 版本组配置（待 pack_format 实证）；j20UpdateMod/汉化 mod 按清单适配
+
+### VP 退役 → asm 替换数据（破坏性变更，已按红线流程通知 j20UpdateMod）
+- `vaultpatcher/` 整体移除（备份于下载目录 vaultpatcher-旧格式备份-20261212.zip），数据迁移为 `asm/<modid>/<mc版本组>/<类全路径>.json` 逐类替换文件 + `_meta.json` + 可选 `files/`（EC：131 个逐类文件 / 1411 条 pairs 实例）
+- 新增 `docs/ASM-DATA.md`（权威规范）与 `src/compatibility-checker/check_asm_structure.py`（结构门禁）；FORMS/DEVELOPMENT/CONTRIBUTING/VP-GUIDE 全部改写为 asm 口径（VP-GUIDE 保留提取方法论、标注 VP 部分为历史参考）
+- Release 资产命名：`vp-modules-{mc_version}.zip` → `asm-data-{mc_version}.zip`（存量只增不删、不再新增）；部署目标由 `vaultpatcher/modules/` 改为游戏根 `j20/`
+- 打包管线已改造：`src/packer/build_asm.py`（替代 build_vp.py，按版本回退链产出 `asm-data-{版本组}.zip`）、`check_asm_zip.py`/`check_asm_structure.py` 接入 run_all.py/CI（check_assets/gen_manifest/build.yml 同步换轨；manifest 可选字段沿用冻结名 `vp_packages`，按 asset_name 前缀分流）；`config/packer/pack-config.json` `vp_groups`→`asm_groups`
+
+### VP 新格式适配（1.4.5+2 分界）
+- `docs/VP-GUIDE.md`：补格式版本分界注记（旧 `target_class` 对象形态/同类末条生效 → 新 `target_class` 字符串数组 + `info` 定位对象/同类多规则并存；ordinal 区间、dynamic `@` 半匹配语义）
+- `src/compatibility-checker/compat_lib.py`：门禁改为**仅接受新版格式** `target_class`（字符串数组），旧键 `target_classes`/对象形态/单对简写一律拒绝
+- 全库模块迁移至新格式（`target_classes`→`target_class`，头字段 `data_dynamic/data_i18n`→`dynamic/i18n`）；VP-GUIDE/FORMATS 示例同步为新格式
+
+### 永恒修仙 0.25.6 本地化（未入库，待人工验收）
+- VP 模块补录 418 条（提取工具误排除的 lang 同文/启发式误杀 UI 词），951 → 1369 条；`Cultivation`/`Body` 按类拆分译文
+- 术语差异清单与格式说明文档导出至下载目录（未入库）
+
 ## 0.5.0 — 2026-11-29
 
 ### 新增：词典目录（对接方块译匠 CraftLingo）

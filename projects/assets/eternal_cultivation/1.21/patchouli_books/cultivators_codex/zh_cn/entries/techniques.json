@@ -1,0 +1,29 @@
+{
+  "name": "学习与装备功法",
+  "category": "eternal_cultivation:sects_and_combat",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "通过其当前配方或宗门目录获得功法秘籍。在满足境界与誓言要求时使用它。对主动攻击而言，学习与装备是两个独立步骤。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "打开 修炼 > 功法。为对应战斗类别装备一门功法。拳法与掌法使用各自的按键。剑、刀、枪属于武器技法：使用对应武器并按武器施展键。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "被动功法在学会且被誓言允许时提供其列出的效果。阵法功法也有可布置的效果。本书的功法档案会列出各功法自身的说明、境界、道途、基础真气与冷却（如适用）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果功法无法施展：检查是否已学习并选中、武器是否正确、真气是否足够、目标是否有效、是否在冷却中。同时检查按键冲突。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:controls)操作与本书用法$(/l)$(br2)$(l:eternal_cultivation:formations)可布置的阵法$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

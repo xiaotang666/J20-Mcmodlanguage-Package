@@ -1,0 +1,36 @@
+{
+ "pairs": [
+  {
+   "key": "95% less normal damage; regenerate 20 health/sec.",
+   "value": "普通伤害降低 95%；每秒回复 20 生命。"
+  },
+  {
+   "key": "Does not protect from /kill or void. Cannot stack.",
+   "value": "不能抵挡 /kill 或虚空。不可叠加。"
+  },
+  {
+   "key": "Fatal-hit rescue: full health, once every 60 seconds.",
+   "value": "致命一击救援：回满生命，每 60 秒一次。"
+  },
+  {
+   "key": "Hold use to drink (1.6 seconds). Consumes one; returns a bottle.",
+   "value": "长按使用以饮下（1.6 秒）。消耗一瓶；退还一个瓶子。"
+  },
+  {
+   "key": "Orthodox Martial God: defeat 12 demonic immortals",
+   "value": "正道武帝：击败 12 名魔道仙人"
+  },
+  {
+   "key": "Permanent: +400 health, +100 attack, +2000 Max Ki, +40 Ki/sec.",
+   "value": "永久：+400 生命、+100 攻击、+2000 真气上限、+40 真气/秒。"
+  },
+  {
+   "key": "and meditate 5 minutes in the Immortal Realm.",
+   "value": "并在仙界冥想 5 分钟。"
+  },
+  {
+   "key": "Your Immortal Body is already complete. This elixir is not consumed.",
+   "value": "你的仙体已圆满。此丹液不会被消耗。"
+  }
+ ]
+}

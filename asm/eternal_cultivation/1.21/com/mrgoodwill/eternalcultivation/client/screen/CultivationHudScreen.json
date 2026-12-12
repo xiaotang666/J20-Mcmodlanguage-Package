@@ -1,0 +1,52 @@
+{
+ "pairs": [
+  {
+   "key": "Cultivation HUD",
+   "value": "修为界面"
+  },
+  {
+   "key": "Done",
+   "value": "完成"
+  },
+  {
+   "key": "Drag previews • Arrow keys move • Esc saves",
+   "value": "拖动预览 • 方向键移动 • Esc 保存"
+  },
+  {
+   "key": "Formation: 12s • inside field",
+   "value": "阵法：12 秒 • 位于阵内"
+  },
+  {
+   "key": "Hidden / inactive indicators are previewed here",
+   "value": "隐藏/未激活指示图标在此预览"
+  },
+  {
+   "key": "Larger",
+   "value": "更大"
+  },
+  {
+   "key": "Reset",
+   "value": "重置"
+  },
+  {
+   "key": "Show",
+   "value": "显示"
+  },
+  {
+   "key": "Smaller",
+   "value": "更小"
+  },
+  {
+   "key": "Hide",
+   "value": "隐藏"
+  },
+  {
+   "key": "Visible",
+   "value": "可见"
+  },
+  {
+   "key": "Hidden",
+   "value": "已隐藏"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "演武阁",
+  "category": "eternal_cultivation:sects_and_combat",
+  "icon": "eternal_cultivation:cultivators_codex",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "打开 修炼 > 功法 > 演武与风格。进入内世界并走近世界之心，然后选择“进入演武阁”。这处私人偏阁只会在空地上建造。用“回到心之旁”离开。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "选择一门已学功法并点“预览”。它会随你的视线方向施展，不耗真气、不造成伤害、不给进度。先关闭界面即可改变朝向。最大的效果会为演武空间缩小。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "战斗、修炼试炼与守护锁定都会阻止前往演武阁。演武不会给予击杀、战利品、试炼进度或参悟。$(br2)$(l:eternal_cultivation:comprehension)参悟功法$(/l) 说明了可选的风格。"
+    }
+  ]
+}

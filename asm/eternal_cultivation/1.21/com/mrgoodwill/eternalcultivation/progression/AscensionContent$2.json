@@ -1,0 +1,36 @@
+{
+ "pairs": [
+  {
+   "key": " shown.",
+   "value": " 已显示。"
+  },
+  {
+   "key": "Ascendant aura",
+   "value": "飞升者光环"
+  },
+  {
+   "key": "Earned by completing the Ascension Dais rite.",
+   "value": "完成飞升台仪式获得。"
+  },
+  {
+   "key": "Return to the dais for a harder, cosmetic-only rematch.",
+   "value": "回到台座可进行更难的纯外观再战。"
+  },
+  {
+   "key": "This insignia commemorates ascension; possession alone does not grant it.",
+   "value": "此徽记纪念飞升；仅持有不会授予它。"
+  },
+  {
+   "key": "Use: toggle aura. Sneak-use: toggle title.",
+   "value": "使用：切换光环。潜行使用：切换称号。"
+  },
+  {
+   "key": "Ascendant title",
+   "value": "飞升者称号"
+  },
+  {
+   "key": " hidden.",
+   "value": " 已隐藏。"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 / sec",
+   "value": "\u0001 / 秒"
+  },
+  {
+   "key": "\u0001 Breakthrough Pill",
+   "value": "\u0001突破丹"
+  },
+  {
+   "key": "+\u0001% / -\u0001% Ki",
+   "value": "+\u0001% / -\u0001% 真气"
+  },
+  {
+   "key": "Attack damage",
+   "value": "攻击伤害"
+  },
+  {
+   "key": "Cultivation rate",
+   "value": "修炼速度"
+  },
+  {
+   "key": "Cultivation stats + Worldheart",
+   "value": "修为属性 + 世界之心"
+  },
+  {
+   "key": "Damage reduction",
+   "value": "伤害减免"
+  },
+  {
+   "key": "Final peak reached — Martial God Realm",
+   "value": "已登临绝顶 —— 武帝境界"
+  },
+  {
+   "key": "Guide",
+   "value": "指南"
+  },
+  {
+   "key": "Heart armor / tough.",
+   "value": "心材护甲 / 韧性。"
+  },
+  {
+   "key": "Heart: \u0001 | Armor +\u0001/+\u0001",
+   "value": "心材：\u0001 | 护甲 +\u0001/+\u0001"
+  },
+  {
+   "key": "Inner World",
+   "value": "内世界"
+  },
+  {
+   "key": "Ki regeneration",
+   "value": "真气回复"
+  },
+  {
+   "key": "Max Ki \u0001   HP \u0001",
+   "value": "真气上限 \u0001   生命 \u0001"
+  },
+  {
+   "key": "Maximum Ki",
+   "value": "真气上限"
+  },
+  {
+   "key": "Maximum health",
+   "value": "最大生命"
+  },
+  {
+   "key": "Meditate",
+   "value": "冥想"
+  },
+  {
+   "key": "Rate \u0001/s   Ki regen \u0001/s",
+   "value": "速度 \u0001/秒   真气回复 \u0001/秒"
+  },
+  {
+   "key": "Realm Path",
+   "value": "境界道途"
+  },
+  {
+   "key": "Realm peak: fill cultivation, then consume a \u0001",
+   "value": "境界圆满：填满修为，然后服用\u0001"
+  },
+  {
+   "key": "Stage \u0001 / 9",
+   "value": "第 \u0001 / 9 阶"
+  },
+  {
+   "key": "Techniques",
+   "value": "功法"
+  },
+  {
+   "key": "Techniques / Ki cost",
+   "value": "功法 / 真气消耗"
+  },
+  {
+   "key": "Worldheart offering needed — open Inner World",
+   "value": "需要世界之心供奉 —— 打开内世界"
+  },
+  {
+   "key": "Close",
+   "value": "关闭"
+  },
+  {
+   "key": " Realm",
+   "value": " 境界"
+  },
+  {
+   "key": "Stats + Worldheart / Immortal Body",
+   "value": "属性 + 世界之心 / 仙体"
+  },
+  {
+   "key": "ATK \u0001   DR \u0001",
+   "value": "攻击 \u0001   减伤 \u0001"
+  },
+  {
+   "key": "Ready: consume a \u0001",
+   "value": "就绪：消耗一枚\u0001"
+  },
+  {
+   "key": "HUD",
+   "value": "状态栏"
+  },
+  {
+   "key": "Stop",
+   "value": "停止"
+  },
+  {
+   "key": "Ki",
+   "value": "真气"
+  },
+  {
+   "key": "Cultivation",
+   "value": "修炼"
+  }
+ ]
+}

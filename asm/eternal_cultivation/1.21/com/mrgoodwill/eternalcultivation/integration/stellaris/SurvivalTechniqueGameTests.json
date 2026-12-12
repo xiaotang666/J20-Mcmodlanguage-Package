@@ -1,0 +1,56 @@
+{
+ "pairs": [
+  {
+   "key": "The block-interaction manual must add four blocks",
+   "value": "方块交互秘籍必须增加四格"
+  },
+  {
+   "key": "The attack-reach manual must add three blocks",
+   "value": "攻击距离秘籍必须增加三格"
+  },
+  {
+   "key": "The regeneration manual must restore one health per second",
+   "value": "生命回复秘籍必须每秒恢复 1 点生命"
+  },
+  {
+   "key": "The resistance manual must add fifteen percent damage reduction",
+   "value": "抗性秘籍必须增加 15％ 伤害减免"
+  },
+  {
+   "key": "The strength manual must add twenty-five percent attack damage",
+   "value": "力量秘籍必须增加 25％ 攻击伤害"
+  },
+  {
+   "key": "Block reach must be applied through Minecraft's native block-interaction attribute",
+   "value": "方块触及距离必须通过原版方块交互属性生效"
+  },
+  {
+   "key": "Attack reach must be applied through Minecraft's native entity-interaction attribute",
+   "value": "攻击距离必须通过原版实体交互属性生效"
+  },
+  {
+   "key": "Water breathing must immediately refill the air meter",
+   "value": "水下呼吸必须立即补满氧气条"
+  },
+  {
+   "key": "Regeneration must restore one health each second",
+   "value": "生命回复必须每秒恢复 1 点生命"
+  },
+  {
+   "key": "Water breathing must cancel drowning damage",
+   "value": "水下呼吸必须抵消溺水伤害"
+  },
+  {
+   "key": "A survival player without the scripture must still need oxygen",
+   "value": "没有该宝典的生存玩家仍然需要氧气"
+  },
+  {
+   "key": "The Stellaris oxygen manager must accept the learned space-breathing scripture",
+   "value": "Stellaris 氧气管理器必须接受已学会的虚空呼吸经"
+  },
+  {
+   "key": "Stellaris oxygen compatibility reflection failed: \u0001",
+   "value": "Stellaris 氧气兼容反射失败：\u0001"
+  }
+ ]
+}

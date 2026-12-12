@@ -1,0 +1,31 @@
+{
+  "name": "修炼宝匣",
+  "category": "eternal_cultivation:source_economy",
+  "icon": "eternal_cultivation:source_casket_verdant_disciple",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "五档宝匣依次为 翠徒、青师、紫宗、金帝、赤仙。使用宝匣即可开启；开启会消耗它并随机抽取奖励。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每一档都有小概率出现修炼丹药。可能奖励与稀有物品因档次而异。昂贵的宝匣仍是赌运气，不保证某种药材或丹液。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "若某丹药是配方或根基所必需，直接在源交易所购买是独立游玩中可预期的途径。花钱赌运气前，先查看该物品的百草谱条目与制作配方。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:source_casket_verdant_disciple",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:exchange)源交易所$(/l)$(br2)$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)"
+    }
+  ]
+}

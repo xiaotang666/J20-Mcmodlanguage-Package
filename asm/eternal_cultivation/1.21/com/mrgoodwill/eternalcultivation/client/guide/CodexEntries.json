@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001\n\nBase Ki cost: \u0001. Base cooldown: \u0001 seconds. Your bonuses may change these. Select the learned art in Techniques, then use its bound combat key.",
+   "value": "\u0001\n\n基础真气消耗：\u0001。基础冷却：\u0001 秒。你的加成会改变这些数值。在“功法”中选中已学功法，再按其绑定的战斗键使用。"
+  },
+  {
+   "key": "\u0001\n\nOnce you learn a usable Orthodox or Demonic art, its path manifestation replaces this beginner visual. The passive bonus stays.",
+   "value": "\u0001\n\n学会可用的正道或魔道功法后，其道途显化会替换这套入门视觉。被动加成保留。"
+  },
+  {
+   "key": "\u0001\n\nStandalone Source Exchange: \u0001 for \u0001. Unlock: \u0001. The Recipes tab shows active crafting alternatives, if any.",
+   "value": "\u0001\n\n独立游玩源交易所：\u0001 换 \u0001。解锁：\u0001。“配方”页会显示当前可用的其他制作途径。"
+  },
+  {
+   "key": "\u0001 Source Stones",
+   "value": "\u0001 源石"
+  },
+  {
+   "key": "\u0001 The trial spends a pill when it starts; failure, death, cancellation or logout does not refund it.",
+   "value": "\u0001 试炼开始时即消耗一枚丹药；失败、死亡、取消或退出登录都不返还。"
+  },
+  {
+   "key": "\u0001 foundation",
+   "value": "\u0001根基"
+  },
+  {
+   "key": "\u0001.\n\n\u0001\n\nCultivation and current Ki are capped at your current limits. Consuming medicine does not bypass a Worldheart gate or breakthrough pill.\n\n",
+   "value": "\u0001。\n\n\u0001\n\n修为与当前真气都会在你当前的上限处封顶。服用丹药不会绕过世界之心的门槛或突破丹的要求。\n\n"
+  },
+  {
+   "key": "\u0001.\n\nRealm order: \u0001 of 10 after Martial Apprentice. Each realm has nine stages. Complete Body, Spirit and Insight offerings for this realm to support its stages and next breakthrough.\n\n",
+   "value": "\u0001。\n\n境界序位：武徒之后第 \u0001 重（共 10 重）。每个境界有九阶。完成本境界的体魄、神魂、悟性供奉，以支撑其阶数与下一次突破。\n\n"
+  },
+  {
+   "key": "2 Yellow Source Stones",
+   "value": "2 颗黄源石"
+  },
+  {
+   "key": "Broken codex link: \u0001",
+   "value": "法典链接失效：\u0001"
+  },
+  {
+   "key": "Cannot read Cultivator's Codex",
+   "value": "无法阅读修仙法典"
+  },
+  {
+   "key": "Comprehending an art",
+   "value": "参悟功法"
+  },
+  {
+   "key": "Comprehension offers optional sidegrades, not another realm gate. Learn the art and complete the matching Memory Court: Jade for Seven Stars Sword Canon; Cinder for Mountain Cleaving Saber and Heavenly Demon God Saber; Tidal for Azure Dragon Spear Art. Existing court completions count.\n\nPractice & styles lets you choose Original, Focused or Expansive. Focused gives +15% base damage with 30% less hit width and impact radius. Expansive gives 20% less base damage with 30% greater width and radius. Ki cost, cooldown and range stay unchanged.\n\nChange styles out of combat, outside trials/guardian encounters and with that art off cooldown. Repeated practice casts do not unlock anything. Your choices persist through relogging and death.",
+   "value": "参悟提供可选的分支变体，不是又一道境界门槛。学会功法并完成对应的忆庭：玉忆庭对应《七星剑典》；烬忆庭对应《开山刀法》与《天魔刀》；潮忆庭对应《青龙枪法》。已完成的忆庭计入。\n\n“演武与风格”可让你选择原始、凝练或奔放。凝练：基础伤害 +15%，命中宽度与冲击半径 -30%。奔放：基础伤害 -20%，宽度与半径 +30%。真气消耗、冷却与射程不变。\n\n在非战斗、非试炼/守护者战斗且该功法未冷却时可切换风格。重复演武施展不会解锁任何东西。你的选择在重登与死亡后保留。"
+  },
+  {
+   "key": "Duplicate codex entry: \u0001",
+   "value": "法典条目重复：\u0001"
+  },
+  {
+   "key": "Herbal compendium",
+   "value": "百草谱"
+  },
+  {
+   "key": "Open Cultivation > Techniques > Practice & styles. Enter your Inner World, approach your Worldheart, then choose Enter pavilion. The pavilion is a private annex with its own return button; no bridge or building materials are needed.\n\nChoose a learned art, close the screen to aim, then reopen Practice & styles and select Preview. The preview follows your view direction. It costs no Ki, deals no damage, changes no blocks and awards no kills, trial credit or comprehension. The largest area effects are scaled down for the practice space.\n\nUse Return to heart to leave. Combat, trials and guardian locks block pavilion travel. The annex never replaces occupied blocks.",
+   "value": "打开“修炼 > 功法 > 演武与风格”。进入你的内世界，靠近世界之心，然后选择“进入阁中”。阁楼是私人附楼，有自己的返回按钮；不需要桥或建材。\n\n选择一门已学功法，关闭界面以瞄准，再打开“演武与风格”并选择“预览”。预览会跟随你的视线方向。不耗真气、不造成伤害、不改方块，也不计击杀、试炼进度或参悟。最大的范围效果会按演武空间缩小。\n\n用“回到心处”离开。战斗、试炼与守护者锁定会阻止阁楼传送。附楼绝不会替换已占用的方块。"
+  },
+  {
+   "key": "Realm path",
+   "value": "境界之路"
+  },
+  {
+   "key": "Sects and combat",
+   "value": "宗门与战斗"
+  },
+  {
+   "key": "Source economy",
+   "value": "源石经济"
+  },
+  {
+   "key": "Standalone foundation for \u0001.\n\nAttune one vessel at a time in your OFFHAND while meditating in \u0001. Requires realm rank \u0001 or higher, \u0001 seconds and \u0001 Ki per second. Hover the vessel for saved progress.\n\nEach of the three pillars consumes ONE attuned seed. You need three separately attuned vessels per realm foundation.\n\nBody: \u0001 \u0001.\nSpirit: \u0001 \u0001.\nInsight: \u0001 \u0001, \u0001 \u0001, \u0001 \u0001.\n\nThese are the standalone costs. In a modpack, follow the live Worldheart screen instead.",
+   "value": "独立游玩\u0001的根基。\n\n在\u0001中冥想时，副手一次共鸣一个容器。需要境界等级 \u0001 或更高、\u0001 秒，以及每秒 \u0001 真气。把鼠标悬停在容器上可查看已存进度。\n\n三根支柱各消耗一枚共鸣种子。每个境界根基需要三个分别共鸣的容器。\n\n体魄：\u0001 \u0001。\n神魂：\u0001 \u0001。\n悟性：\u0001 \u0001、\u0001 \u0001、\u0001 \u0001。\n\n以上是独立游玩的消耗。在整合包中请以实际的世界之心界面为准。"
+  },
+  {
+   "key": "Technique archive",
+   "value": "功法档案"
+  },
+  {
+   "key": "The practice pavilion",
+   "value": "演武阁"
+  },
+  {
+   "key": "This medicine has no permanent stat bonus and can be consumed again for its listed temporary resource gains.",
+   "value": "此药没有永久属性加成，可反复服用以获得所列的临时资源收益。"
+  },
+  {
+   "key": "Tier \u0001. Requires \u0001.\n\nProduction: \u0001 Green Source Stones per 24,000 running server ticks (20 minutes at 20 TPS).\n\nPlace on solid ground on your own Inner World island. Five lotuses TOTAL, not five of each tier. All automatically credit your personal treasury balance.\n\nSneak-right-click with an empty main hand to retrieve your lotus. Free an inventory slot first. Replace lower tiers as you progress.\n\nSleep and /time do not generate extra income. Closing a singleplayer world stops its clock. No cables or chunk loader are needed for registered lotuses.",
+   "value": "\u0001 阶。需要\u0001。\n\n产出：每 24,000 个服务器运行刻（20 TPS 下 20 分钟）给\u0001 绿源石。\n\n放在你自己内世界岛屿的坚实地面上。源莲总数五座，不是每阶五座。全部自动记入你的个人宝库余额。\n\n潜行 + 空手右键即可收回你的源莲。请先空出一个背包格。随进度替换更低阶的源莲。\n\n睡觉与 /time 不会产生额外收益。关闭单人世界会停止其计时。已登记的源莲不需要线缆或区块加载器。"
+  },
+  {
+   "key": "This breakthrough begins a lightning trial: survive six marked strikes. Step out of the orange circles.",
+   "value": "本次突破开启雷劫：承受六次标记雷击。走出橙色圆圈。"
+  },
+  {
+   "key": "This breakthrough begins Meridian Tempering: survive 30 seconds of unavoidable periodic damage. Bring healing, regeneration and golden apples.",
+   "value": "本次突破进入淬脉：承受 30 秒无法躲避的周期伤害。带上治疗、回复与金苹果。"
+  },
+  {
+   "key": "This breakthrough requires defeating three inner demons amid lightning and jumpable shockwaves. Prepare active attacks, health and Ki.",
+   "value": "本次突破需在雷电与可跳过冲击波中击败三只心魔。准备好主动攻击、生命与真气。"
+  },
+  {
+   "key": "Meditation and medicine fill cultivation. The Cultivation menu shows your current stage and exact requirements.",
+   "value": "冥想与丹药可填充修为。修炼菜单会显示你的当前阶与确切要求。"
+  },
+  {
+   "key": "Permanent bonuses apply once per player for each item type. Every use still restores the listed Ki and grants cultivation, up to your current limits. Keep some for recipes if you need them.",
+   "value": "每种物品的永久加成对每位玩家只生效一次。每次服用仍会恢复所列真气并给予修为，直到你的当前上限。若配方需要，请留一些备用。"
+  },
+  {
+   "key": "\n\nThis is a memory inheritance, not a craftable manual. Explore memory content to learn it.",
+   "value": "\n\n这是记忆传承，不是可制作的秘籍。通过探索记忆内容来学会它。"
+  },
+  {
+   "key": "1 Yellow Source Stone",
+   "value": "1 颗黄源石"
+  },
+  {
+   "key": "Select it in Techniques, then use the bound combat key. Each target takes at most one hit; the small spirits and leaves don't multiply the damage. You can keep using it after joining either sect.",
+   "value": "在“功法”中选中，然后按绑定的战斗键。每个目标最多被命中一次；小精灵与落叶不会倍增伤害。加入任一门派后仍可继续使用。"
+  },
+  {
+   "key": "There is no equipped slot. Its bonus stays active after joining either sect. Its animated ornament appears only while cultivating.",
+   "value": "它没有装备栏位。加入任一门派后加成仍然生效。其动态装饰只在修炼时出现。"
+  },
+  {
+   "key": "\n\nReach the required realm, then right-click the manual to learn it. No sect pledge is needed, and it remains usable with either path. Check the active recipes or Source Exchange for the manual.",
+   "value": "\n\n达到所需境界后右键秘籍即可学习。无需立誓，两道通用。查看当前配方或源交易所以获取该秘籍。"
+  },
+  {
+   "key": "\n\nUse the manual to learn it after meeting its realm and oath requirements. Check the live recipe or your sect altar's manual catalogue. Sect merit and Source Stones are different currencies.",
+   "value": "\n\n满足境界与誓言要求后，使用秘籍即可学习。查看当前配方或你宗门祭坛的秘籍目录。宗门功勋与源石是两种不同的货币。"
+  },
+  {
+   "key": "\u0001To ENTER this realm: fill Stage 9 of \u0001, complete that realm's three Worldheart pillars, then consume the matching breakthrough pill.\n\n",
+   "value": "\u0001进入本境界：填满\u0001的第九阶，完成该境界的三根世界之心支柱，然后服用对应的突破丹。\n\n"
+  },
+  {
+   "key": "\n\nBuy this book in the Source Exchange for \u0001. No sect is needed. Right-click once to learn it. \u0001",
+   "value": "\n\n在源交易所以 \u0001 购买此书。无需宗门。右键一次即可学会。 \u0001"
+  },
+  {
+   "key": "Red",
+   "value": "红"
+  },
+  {
+   "key": "Yellow",
+   "value": "黄"
+  },
+  {
+   "key": "Blue",
+   "value": "蓝"
+  },
+  {
+   "key": "Green",
+   "value": "绿"
+  },
+  {
+   "key": "No sect required",
+   "value": "无需宗门"
+  }
+ ]
+}

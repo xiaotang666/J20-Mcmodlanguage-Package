@@ -1,0 +1,37 @@
+{
+  "name": "淬脉丹液",
+  "category": "eternal_cultivation:herbal_compendium",
+  "icon": "eternal_cultivation:meridian_tempering_elixir",
+  "sortnum": 58,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "师阶丹液。$(br2)恢复 120 点真气 $(br) 给予 140 点修为"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修为与当前真气都会在你当前的上限处封顶。服用丹药不会绕过世界之心的门槛或突破丹的要求。$(br2)本丹药没有永久属性加成，可反复服用来获得其列出的临时资源收益。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "独立游玩源交易所：1 颗黄源石换 1 份。解锁：大武师境界。可在制作页查看其他配方途径。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:meridian_tempering_elixir",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/meridian_tempering_elixir",
+      "eternal_output": "eternal_cultivation:meridian_tempering_elixir",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

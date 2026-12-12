@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  {
+   "key": "Fire immunity must cancel damage before health changes",
+   "value": "火焰免疫必须在生命变化前抵消伤害"
+  },
+  {
+   "key": "Fire immunity must clear the burning state",
+   "value": "火焰免疫必须清除燃烧状态"
+  },
+  {
+   "key": "Eclipse-Walking Scripture must cancel and reset Vampirism sun exposure",
+   "value": "《蚀行经》必须取消并重置血族的日照计时"
+  },
+  {
+   "key": "A ten-point Vampirism cost must spend exactly five blood",
+   "value": "十点血族消耗必须恰好消耗五点血液"
+  },
+  {
+   "key": "Two one-point costs must spend one blood through fractional carry",
+   "value": "两笔一点消耗必须通过小数进位共消耗一点血液"
+  },
+  {
+   "key": "Vampirism sun compatibility reflection failed: \u0001",
+   "value": "血族日照兼容反射失败：\u0001"
+  },
+  {
+   "key": "Vampirism blood compatibility reflection failed: \u0001",
+   "value": "血族血液兼容反射失败：\u0001"
+  }
+ ]
+}

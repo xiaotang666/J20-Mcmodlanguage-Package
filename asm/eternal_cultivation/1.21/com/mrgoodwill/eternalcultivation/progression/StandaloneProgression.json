@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "AUTO enables standalone progression unless Dimensional Cultivation Core is installed.",
+   "value": "AUTO 会启用独立游玩进度，除非已安装“维度修仙核心”。"
+  },
+  {
+   "key": "Dimensional Cultivation modpacks should use DISABLED to preserve their custom progression.",
+   "value": "使用“维度修仙”的整合包应设为 DISABLED，以保留其自定义进度。"
+  },
+  {
+   "key": "ENABLED explicitly opts in even in a modpack. No player data or existing recipes are removed.",
+   "value": "ENABLED 即使在整合包中也会显式启用。不会删除玩家数据或已有配方。"
+  },
+  {
+   "key": "KubeJS and Ki Cultivation Machinery alone do not disable standalone recipes.",
+   "value": "仅有 KubeJS 与真气修炼机械不会关闭独立配方。"
+  },
+  {
+   "key": "Vanilla-based survival recipes and recipe-book help. Restart after changing.",
+   "value": "基于原版的生存配方与配方书提示。修改后请重启。"
+  }
+ ]
+}

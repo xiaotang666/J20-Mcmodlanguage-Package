@@ -1,0 +1,37 @@
+{
+  "name": "星周丹液",
+  "category": "eternal_cultivation:herbal_compendium",
+  "icon": "eternal_cultivation:astral_circulation_elixir",
+  "sortnum": 59,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "宗阶丹液。$(br2)恢复 200 点真气 $(br) 给予 220 点修为"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "修为与当前真气都会在你当前的上限处封顶。服用丹药不会绕过世界之心的门槛或突破丹的要求。$(br2)本丹药没有永久属性加成，可反复服用来获得其列出的临时资源收益。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "独立游玩源交易所：4 颗黄源石换 1 份。解锁：武王境界。可在制作页查看其他配方途径。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:astral_circulation_elixir",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/astral_circulation_elixir",
+      "eternal_output": "eternal_cultivation:astral_circulation_elixir",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:alchemy)药材、丹液与饰品$(/l)$(br2)$(l:eternal_cultivation:exchange)源交易所$(/l)"
+    }
+  ]
+}

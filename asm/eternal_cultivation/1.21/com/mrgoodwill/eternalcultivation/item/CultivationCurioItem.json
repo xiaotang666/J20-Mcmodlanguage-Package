@@ -1,0 +1,36 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 Cultivation Relic",
+   "value": "\u0001修炼遗物"
+  },
+  {
+   "key": "+\u0001 Armor",
+   "value": "+\u0001 护甲"
+  },
+  {
+   "key": "+\u0001 Attack damage",
+   "value": "+\u0001 攻击伤害"
+  },
+  {
+   "key": "+\u0001 Ki regeneration/sec",
+   "value": "+\u0001 真气回复/秒"
+  },
+  {
+   "key": "+\u0001 Maximum Ki",
+   "value": "+\u0001 真气上限"
+  },
+  {
+   "key": "+\u0001 Maximum health",
+   "value": "+\u0001 最大生命"
+  },
+  {
+   "key": "+\u0001 Movement speed",
+   "value": "+\u0001 移动速度"
+  },
+  {
+   "key": "Equip in its Curios slot",
+   "value": "装备到对应的饰品栏"
+  }
+ ]
+}

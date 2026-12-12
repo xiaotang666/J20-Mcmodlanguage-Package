@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  {
+   "key": "Alchemy ingredient — can also be consumed",
+   "value": "炼丹材料 —— 也可直接服用"
+  },
+  {
+   "key": "Cultivation +\u0001",
+   "value": "修为 +\u0001"
+  },
+  {
+   "key": "Its permanent bonuses apply once per player.",
+   "value": "其永久加成每位玩家只生效一次。"
+  },
+  {
+   "key": "Ki +\u0001",
+   "value": "真气 +\u0001"
+  },
+  {
+   "key": "Ki regen +\u0001/sec",
+   "value": "真气回复 +\u0001/秒"
+  },
+  {
+   "key": "Max Ki +\u0001",
+   "value": "真气上限 +\u0001"
+  },
+  {
+   "key": "Repeat uses still restore Ki and grant cultivation.",
+   "value": "重复使用仍会回复真气并给予修为。"
+  }
+ ]
+}

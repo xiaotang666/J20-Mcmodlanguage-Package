@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {
+   "key": "Celestial Lotus ",
+   "value": "天莲"
+  },
+  {
+   "key": "Immortal Disciple",
+   "value": "仙道弟子"
+  },
+  {
+   "key": "Immortal Elder",
+   "value": "仙道长老"
+  },
+  {
+   "key": "Immortal Sect Leader",
+   "value": "仙宗掌门"
+  },
+  {
+   "key": "The immortal will not speak to an enemy or while fighting.",
+   "value": "仙人不与敌人交谈，战斗时也不说话。"
+  },
+  {
+   "key": "Crimson Eclipse ",
+   "value": "赤蚀"
+  }
+ ]
+}

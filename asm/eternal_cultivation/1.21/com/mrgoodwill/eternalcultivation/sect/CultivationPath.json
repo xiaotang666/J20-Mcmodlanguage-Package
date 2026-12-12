@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "Unpledged",
+   "value": "未立誓"
+  },
+  {
+   "key": "Orthodox",
+   "value": "正道"
+  },
+  {
+   "key": "Demonic",
+   "value": "魔道"
+  }
+ ]
+}

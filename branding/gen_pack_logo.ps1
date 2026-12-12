@@ -65,7 +65,7 @@ $sfR.LineAlignment = 'Center'
 $sfR.FormatFlags = [System.Drawing.StringFormatFlags]::NoWrap
 $brushS = New-Object System.Drawing.SolidBrush ([System.Drawing.Color]::FromArgb(255, 139, 141, 145))
 $rS = New-Object System.Drawing.RectangleF 176, 184, 72, 40
-$g.DrawString('Vault Patcher', $fontS, $brushS, $rS, $sfR)
+$g.DrawString('ASM Patch Data', $fontS, $brushS, $rS, $sfR)
 
 $out = Join-Path $PSScriptRoot 'pack.png'
 $bmp.Save($out, [System.Drawing.Imaging.ImageFormat]::Png)

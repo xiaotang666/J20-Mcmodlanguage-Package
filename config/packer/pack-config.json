@@ -44,6 +44,6 @@
     { "mc_version": "26.3", "loader": "neoforge", "content": "forge" },
     { "mc_version": "26.3", "loader": "fabric", "content": "fabric" }
   ],
-  "vp_groups": ["1.20", "1.21", "26.1", "26.2", "26.3"],
+  "asm_groups": ["1.20", "1.21", "26.1", "26.2", "26.3"],
   "version_format": "YYYY.MM.DD-NNN"
 }

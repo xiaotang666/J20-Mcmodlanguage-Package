@@ -1,0 +1,41 @@
+{
+  "name": "飞升台",
+  "category": "eternal_cultivation:exploration",
+  "icon": "eternal_cultivation:ascension_dais",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "达到武神，并把四件守护战利品交还各自宗门的长老。飞升台仪式检查的是个人进度，而不只是背包里的物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把飞升台贴着平整、清空、宽 25 格的地面摆放。右键阅读其要求。准备好生命、真气与一门主动攻击，然后潜行右键开始。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "击败三只心魔。第一轮有雷击，第二轮是可跳避的地波，第三轮两者齐出。每轮限时两分钟。此仪式不需要丹药或阵法；攻击造成真实伤害，结界会阻止飞行与逃离。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首次胜利奖励“飞升者”称号、光环、徽记与石碑。重复胜利不再给额外物品。使用徽记切换光环；潜行使用切换称号。持有他人的徽记不会让你飞升。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:ascension_dais",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:ascension_dais",
+      "eternal_output": "eternal_cultivation:ascension_dais",
+      "title": "制作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:guardians)守护者与其界域$(/l)$(br2)$(l:eternal_cultivation:trials)试炼准备$(/l)$(br2)$(l:eternal_cultivation:immortals)仙界$(/l)"
+    }
+  ]
+}

@@ -21,8 +21,8 @@ python src/merger/fetch_i18n_files.py \
 # 2. J20 自有翻译覆盖 i18n 拉取结果（projects/assets/<mod>/<版本>/<ns>/ 按版本回退链解析到全部版本组）
 python src/merger/overlay_j20.py --source projects/ --target build/i18n-extracted/
 
-# 3. 打包 VP 模块与最终资源包（按 pack-config 的 vp_groups / packs 全量产出）
-python src/packer/build_vp.py --output build/
+# 3. 打包 asm 替换数据与最终资源包（按 pack-config 的 asm_groups / packs 全量产出）
+python src/packer/build_asm.py --output build/
 python src/packer/build_final.py --lang-dir build/i18n-extracted/ --output build/
 
 # 4. 校验产物与协议合规
@@ -34,7 +34,7 @@ python src/packer/gen_manifest.py --build-dir build/
 python src/compatibility-checker/run_all.py build/
 ```
 
-产物（命名冻结，禁止更改）：`build/pack-{版本组}-{loader}.zip`、`build/vp-modules-{版本组}.zip`。
+产物（命名冻结，禁止更改）：`build/pack-{版本组}-{loader}.zip`、`build/asm-data-{版本组}.zip`（旧命名资产存量只增不删、不再新增，详见 CHANGELOG）。
 
 > **注意**：本地构建产出的 `manifest.json` / `compatibility-report.json` **禁止提交**（详见文末"接口冻结红线"）。
 
@@ -50,7 +50,7 @@ python src/compatibility-checker/run_all.py build/
 | `26.2` | 26.2 | `min_format:[85,0]/max_format:[88,9]` |
 | `26.3` | 26.3 | `min_format:[89,0]/max_format:[97,9]` |
 
-加载器共享（对齐 i18n）：Forge 与 NeoForge 共用同一资产（`pack-{mc}-{content}` 的 content=forge，manifest 两加载器条目共指），Fabric 独立（拉取时自动优先 i18n 的 `-fabric` 版本目录，缺则回退基底）。新增版本组时：在 `pack_formats` 加格式声明 + `project_version_chain` 加回退链 + `packs[]` 加三个目标包 + `vp_groups` 加组名 + `file-selection.json` 加版本组配置即可。
+加载器共享（对齐 i18n）：Forge 与 NeoForge 共用同一资产（`pack-{mc}-{content}` 的 content=forge，manifest 两加载器条目共指），Fabric 独立（拉取时自动优先 i18n 的 `-fabric` 版本目录，缺则回退基底）。新增版本组时：在 `pack_formats` 加格式声明 + `project_version_chain` 加回退链 + `packs[]` 加三个目标包 + `asm_groups` 加组名 + `file-selection.json` 加版本组配置即可。
 
 ## 脚本清单
 
@@ -61,7 +61,7 @@ python src/compatibility-checker/run_all.py build/
 | `src/merger/overlay_j20.py` | J20 自有翻译覆盖拉取结果（同名覆盖） |
 | `src/merger/verify.py` | 校验最终资源包结构（pack.mcmeta/语言文件/LICENSE/VP 路径） |
 | `src/merger/check_license.py` | 协议合规检查（包内/仓库，含防背书表述检查） |
-| `src/packer/build_vp.py` | 按版本回退链解析 VP 模块（通用层 + 版本差异层）打包为 `vp-modules-{mc_version}.zip`（zip 内恒为一层平铺） |
+| `src/packer/build_asm.py` | 按版本回退链解析 asm 替换数据（`asm/<modid>/<mc版本组>/`）打包为 `asm-data-{mc_version}.zip`（zip 内归一为 `<modid>/<版本组>/…` 自包含） |
 | `src/packer/build_final.py` | 打包最终资源包（含 pack.mcmeta 署名） |
 | `src/packer/gen_manifest.py` | 生成 manifest.json（版本 `YYYY.MM.DD-NNN`：日期 + 全局发布序号） |
 | `src/packer/verify_release.py` | 发布冒烟校验（逐资产下载 release_url 核对 md5/size） |
@@ -98,9 +98,9 @@ python src/linter/run.py projects/ --json build/lint-report.json
 ## 接口冻结红线（改前必读）
 
 - manifest.json 冻结字段、`YYYY.MM.DD-NNN` 版本格式
-- Release 资产命名 `pack-{mc_version}-{content}.zip`（content=forge|fabric；forge/neoforge 共用 forge 资产）/ `vp-modules-{mc_version}.zip`
-- 资源包内部结构 `pack.mcmeta + assets/<ns>/lang/zh_cn.*`
-- VP 包内部结构 `vaultpatcher/modules/*.json`
+- Release 资产命名 `pack-{mc_version}-{content}.zip`（content=forge|fabric；forge/neoforge 共用 forge 资产）/ `asm-data-{mc_version}.zip`（旧命名资产存量只增不删、不再新增，已发版通知 j20UpdateMod 配套过渡）
+- 资源包内部结构 `pack.mcmeta + assets/<ns>/lang/zh_cn.*`（加法扩展：另可含 `<ns>/patchouli_books/**/zh_cn/**` 多语言目录与白名单覆盖文件（如 `<ns>/guide/en_us.json`），收集规则统一在 `src/common.py:collect_zh_sources`，白名单在 `EXTRA_OVERRIDE_RELS`）
+- asm 数据内部结构 `<modid>/<mc版本组>/`（`_meta.json` + 逐类 `<类全路径>.json` + 可选 `files/`，见 docs/ASM-DATA.md）
 
 只增不删；破坏性变更必须发版通知 j20UpdateMod（最近 10 个 Release 不删）。**Release 清理策略**：清理更旧版本时，历史 `manifest.json` 曾引用过的资产必须全部保留（j20UpdateMod 离线回退使用缓存 manifest 指向旧资产），仅可删除从未被任何 manifest 引用的资产。
 

@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "Dismount before entering the training courtyard.",
+   "value": "进入演武庭院前请先下坐骑。"
+  },
+  {
+   "key": "Finish your current encounter first.",
+   "value": "请先结束当前战斗。"
+  },
+  {
+   "key": "The sect courtyard is obstructed or outside the loaded area. Visit its training courtyard and speak to the instructor there. No blocks or residents were moved.",
+   "value": "宗门庭院被阻挡或不在已加载区域。请前往其演武庭院，与那里的教习交谈。未移动任何方块或居民。"
+  }
+ ]
+}

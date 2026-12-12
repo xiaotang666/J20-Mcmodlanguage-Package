@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {
+   "key": "90-second guardian grave-recovery grace: the guardian ignores you and its ward will not trap you. A cultivation attack ends the grace.",
+   "value": "守护者墓地恢复宽限 90 秒：守护者会无视你，其结界也不会困住你。使用修炼攻击会立即结束宽限。"
+  },
+  {
+   "key": "Guardian arena sealed. Cultivation attacks only. Flight and escape teleports are suppressed.",
+   "value": "守护者战域已封闭。只能使用修炼攻击。飞行与逃生传送被压制。"
+  },
+  {
+   "key": "Guardian ward: only cultivation techniques can harm this beast.",
+   "value": "守护者结界：只有修炼武技才能伤到这头凶兽。"
+  },
+  {
+   "key": "The guardian's arena has dissolved.",
+   "value": "守护者战域已消散。"
+  },
+  {
+   "key": "The guardian's ward blocks escape teleportation.",
+   "value": "守护者结界会阻止逃生传送。"
+  }
+ ]
+}

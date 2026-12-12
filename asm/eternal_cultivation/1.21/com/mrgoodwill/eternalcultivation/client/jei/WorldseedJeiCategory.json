@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  {
+   "key": "Cost: \u0001 Ki/s; 1 vessel per seed.",
+   "value": "消耗：\u0001 真气/秒；每枚种子 1 个容器。"
+  },
+  {
+   "key": "OFFHAND + meditate: \u0001s",
+   "value": "副手持之 + 冥想：\u0001 秒"
+  },
+  {
+   "key": "Realm: \u0001+",
+   "value": "境界：\u0001+"
+  },
+  {
+   "key": "Sacrifice at your Worldheart. Not a quest reward.",
+   "value": "在你的世界之心处献祭。不是任务奖励。"
+  },
+  {
+   "key": "Unstackable. Each vessel saves its own progress; hover for the bar.",
+   "value": "不可堆叠。每个容器各自保存进度；悬停查看进度条。"
+  },
+  {
+   "key": "Worldseed Attunement",
+   "value": "世界种子共鸣"
+  },
+  {
+   "key": "Dimension: \u0001",
+   "value": "维度：\u0001"
+  }
+ ]
+}

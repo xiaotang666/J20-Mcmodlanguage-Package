@@ -1,0 +1,116 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001\n\nAvailable in \u0001 seconds. Use Refresh to update.",
+   "value": "\u0001\n\n\u0001 秒后可用。点“刷新”更新。"
+  },
+  {
+   "key": "\u0001\n\nThis service requires the \u0001 oath.",
+   "value": "\u0001\n\n此服务需要\u0001誓言。"
+  },
+  {
+   "key": "Choose a service",
+   "value": "选择服务"
+  },
+  {
+   "key": "The Azure Cloud values a steady hand and a clear mind. Practise your arts in the courtyard, or supply the infirmary through an alchemy commission.",
+   "value": "青云看重稳健的手与清明的心。在庭院中演武，或以炼丹委托供给药堂。"
+  },
+  {
+   "key": "The elders and venerables guide this sect; its guardian covenants remain my responsibility.",
+   "value": "长老与长者指引本门；守护者盟约仍由我负责。"
+  },
+  {
+   "key": "The Crimson Eclipse values resolve under pressure. Our instructors will test your arts; our alchemists need supplies for the sect.",
+   "value": "赤蚀看重压力下的决断。我们的教习会检验你的功法；我们的炼丹师需要宗门补给。"
+  },
+  {
+   "key": "I lead this sect. Open Guardian Covenants to accept hunts and submit your trophies. Your existing hunt progress is preserved.",
+   "value": "我执掌本门。打开“守护者盟约”即可接取讨伐并提交战利品。你已有的讨伐进度会保留。"
+  },
+  {
+   "key": "Speak to the Sect Leader in the main hall for the Four Guardian Covenants.",
+   "value": "到主殿与宗门掌门交谈，了解四灵守护盟约。"
+  },
+  {
+   "key": "Crimson pressure: win within 90 seconds. Three marked hits end practice.",
+   "value": "赤道威压：90 秒内获胜。三次被标记命中会结束演武。"
+  },
+  {
+   "key": "Azure precision: win within two minutes with no more than one marked hit to earn merit. Three marked hits end practice.",
+   "value": "青云精要：两分钟内获胜且被标记命中不超过一次可得功勋。三次被标记命中会结束演武。"
+  },
+  {
+   "key": "Finish within 90 seconds; three marked hits end practice.",
+   "value": "90 秒内完成；三次被标记命中会结束演武。"
+  },
+  {
+   "key": "Finish within two minutes with at most one marked hit for merit; three hits end practice.",
+   "value": "两分钟内完成且被标记命中不超过一次可得功勋；三次命中结束演武。"
+  },
+  {
+   "key": "THE FOUR GUARDIAN COVENANTS\n\nI am this sect's leader. Our journey follows the Qilin, Phoenix, Azure Dragon and Xuanwu.\n\nOpen the covenant journal to review realm requirements, accept a hunt or submit a trophy. Existing contracts and earned imprints are preserved. Join this sect at its altar before accepting its hunts.",
+   "value": "四灵守护盟约\n\n我是本门掌门。我们的道途追随麒麟、凤凰、青龙与玄武。\n\n打开盟约账簿可查看境界要求、接取讨伐或提交战利品。既有契约与已得印记会保留。请先在其祭坛加入本门，再接取其讨伐。"
+  },
+  {
+   "key": "Start sparring in courtyard",
+   "value": "在庭院开始演武"
+  },
+  {
+   "key": "Start formation practice",
+   "value": "开始阵法演武"
+  },
+  {
+   "key": "Submit ingredients - 12 merit",
+   "value": "提交材料 - 12 功勋"
+  },
+  {
+   "key": "Open guardian covenants",
+   "value": "打开守护者盟约"
+  },
+  {
+   "key": "I am an outer disciple. Our first duty is to strengthen our foundations and gather herbs for the sect.",
+   "value": "我是外门弟子。我们的首要职责是打牢根基，并为宗门采集药草。"
+  },
+  {
+   "key": "As an inner disciple, I train our combat arts and help newer disciples prepare for the courtyard.",
+   "value": "身为内门弟子，我教授本门武技，并帮新弟子为庭院试炼做准备。"
+  },
+  {
+   "key": "I serve as a sect elder. Prepare your arts before practice; a steady formation matters as much as a powerful strike.",
+   "value": "我是本门长老。演武前先备好功法；稳住阵法与强力一击同样重要。"
+  },
+  {
+   "key": "I am a venerable of this sect. Cultivation is measured in patient practice, not a single victory. The leader oversees our guardian covenants.",
+   "value": "我是本门长者。修为在于耐心修持，而非一场胜负。掌门统管本门的守护者盟约。"
+  },
+  {
+   "key": "I oversee courtyard training. Bring a usable combat art and enough Ki; I will arrange your practice.",
+   "value": "我负责庭院演武。带上一门可用的战斗功法与足够真气，我来安排你的演武。"
+  },
+  {
+   "key": "I prepare the sect's medicines. The alchemy ledger lists the roots and herbs needed for my next batch.",
+   "value": "我负责本门药材。炼丹账簿列有我下一批所需的根茎与药草。"
+  },
+  {
+   "key": "\u0001\n\n\u0001\n\nChoose a service on the left. Merit is shared with your sect altar's manual shop. Training gives 20 merit; commissions give 12. Each service rests for five in-world minutes after a reward.\n\n\u0001\n\nPledge your path at this sect's altar before using its services. No daily logins or new currency are required.",
+   "value": "\u0001\n\n\u0001\n\n在左侧选择服务。功勋与你宗门祭坛的秘籍商店共用。演武给 20 功勋；委托给 12。每次奖励后该服务需休整五分钟（游戏内）。\n\n\u0001\n\n请先在本门祭坛立誓，再使用其服务。不需要每日登录或新货币。"
+  },
+  {
+   "key": "COURTYARD SPARRING\n\nDefeat a reflection with your cultivation attacks. It uses your learned arts and defences. Equip an active art and refill your Ki first.\n\n\u0001\n\nStart takes you to a clear sect courtyard automatically. You do not need to move the disciples. No pill is spent. Marked practice hits do not damage your health; outside hazards remain dangerous.\n\nThe ward prevents flight and leaving the ring. /cultivation_trial cancel ends the exercise. Reward: 20 merit.",
+   "value": "庭院演武\n\n用修炼攻击击败一个镜像。它会使用你已学的功法和防御。请先装备一门主动功法并补满真气。\n\n\u0001\n\n点“开始”会自动把你送到空旷的宗门庭院。你不需要移动弟子。不消耗丹药。被标记的演武命中不会损伤生命；场外危险仍然致命。\n\n结界会阻止飞行与离开圆环。/cultivation_trial cancel 结束演武。奖励：20 功勋。"
+  },
+  {
+   "key": "FORMATION COURTYARD\n\n\u0001\n\nStart takes you to the courtyard. Activate the formation near the centre, then reach each of the four gold circles and cast an equipped combat art. Dodge the orange warnings.\n\n\u0001\n\nNo pill is spent. Reward: 20 merit. The ward prevents flight and escape until the exercise ends.",
+   "value": "阵法庭院\n\n\u0001\n\n点“开始”会把你送到庭院。在中心附近激活阵法，然后依次走到四个金色圆圈并施展已装备的战斗技法。躲开橙色警告。\n\n\u0001\n\n不消耗丹药。奖励：20 功勋。结界会压制飞行与逃生，直到演武结束。"
+  },
+  {
+   "key": "ALCHEMY COMMISSION\n\n\u0001\n\nDeliver \u0001 \u0001 and \u0001 \u0001.\n\nKeep both ingredients in your main inventory. Submit consumes them and awards 12 merit. Incomplete deliveries consume nothing. The next order appears after completion; rewards have a five-minute in-world cooldown.\n\nWe accept cultivation herbs and roots, not ordinary food or potion ingredients. Orders request rarer herbs from Martial Grandmaster onward. Use JEI to check how each ingredient is obtained.",
+   "value": "\u0001\n\n交付 \u0001 \u0001 与 \u0001 \u0001。\n\n把两种材料都放在主背包。提交会消耗它们并给予 12 功勋。未备齐时不会消耗任何东西。完成后会出现下一单；奖励有五分钟游戏内冷却。\n\n我们只收修炼用药草与根茎，不收普通食物或药水材料。从大武师起订单会要求更稀有的药草。用 JEI 查看每种材料的获取方式。"
+  },
+  {
+   "key": "\u0001\n\nFinish your current encounter first.",
+   "value": "\u0001\n\n请先结束当前战斗。"
+  }
+ ]
+}

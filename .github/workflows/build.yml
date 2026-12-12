@@ -81,9 +81,9 @@ jobs:
             --source projects/ \
             --target build/i18n-extracted/
 
-      # 5. 打包 VP 模块与最终资源包（按 pack-config 的 vp_groups / packs 全量产出）
-      - name: Build VP modules
-        run: python src/packer/build_vp.py --output build/
+      # 5. 打包 asm 替换数据与最终资源包（按 pack-config 的 asm_groups / packs 全量产出）
+      - name: Build asm data
+        run: python src/packer/build_asm.py --output build/
 
       - name: Package final resource packs
         run: python src/packer/build_final.py --lang-dir build/i18n-extracted/ --output build/
@@ -102,7 +102,7 @@ jobs:
       - name: Compatibility report
         run: python src/compatibility-checker/run_all.py build/
 
-      # 8. 发布 Release（资产命名冻结：pack-{mc_version}-{loader}.zip / vp-modules-{mc_version}.zip）
+      # 8. 发布 Release（资产命名冻结：pack-{mc_version}-{loader}.zip / asm-data-{mc_version}.zip）
       - name: Resolve version
         id: ver
         run: echo "version=$(python -c "import json;print(json.load(open('manifest.json'))['latest']['version'])")" >> "$GITHUB_OUTPUT"
@@ -126,7 +126,7 @@ jobs:
             - [x] manifest 结构未变
             - [x] Release 资产命名未变
             - [x] 资源包内部结构未变
-            - [x] VP 包内部结构未变
+            - [x] asm 数据包内部结构未变
             - [x] LICENSE-i18n 已保留
             - [x] pack.mcmeta 含署名
 
@@ -134,7 +134,7 @@ jobs:
             无。
           files: |
             build/pack-*.zip
-            build/vp-modules-*.zip
+            build/asm-data-*.zip
             manifest.json
             compatibility-report.json
             ATTRIBUTION.md

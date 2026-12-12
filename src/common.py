@@ -32,6 +32,38 @@ def save_json(path: Path | str, data, indent: int = 2) -> None:
         f.write("\n")
 
 
+# ---------- 汉化源收集 ----------
+
+# 白名单覆盖文件：文件名不是 zh_cn.* 但需随包分发的同名覆盖（相对 <ns>/ 的路径）。
+# 例：guide 图鉴代码写死读取 guide/en_us.json，只能同路径覆盖。
+EXTRA_OVERRIDE_RELS: frozenset[str] = frozenset({
+    "eternal_cultivation/guide/en_us.json",
+})
+
+
+def collect_zh_sources(root: Path) -> dict[str, Path]:
+    """收集汉化源文件，返回 {相对 root 的 / 分隔路径: 文件}。
+
+    三类来源：
+    1. 文件名为 zh_cn.* 的语言文件（<ns>/lang/zh_cn.json 等）；
+    2. 任意 zh_cn/ 目录树内的文件（Patchouli 多语言目录 <ns>/patchouli_books/<书>/zh_cn/...）；
+    3. EXTRA_OVERRIDE_RELS 白名单内的同名覆盖文件（如 <ns>/guide/en_us.json）。
+    """
+    found: dict[str, Path] = {}
+    for src in sorted(root.rglob("zh_cn.*")):
+        if src.is_file():
+            found[str(src.relative_to(root)).replace("\\", "/")] = src
+    for src in sorted(root.rglob("*")):
+        rel = src.relative_to(root)
+        if src.is_file() and "zh_cn" in rel.parts[:-1]:
+            found[str(rel).replace("\\", "/")] = src
+    for rel in EXTRA_OVERRIDE_RELS:
+        p = root / rel
+        if p.is_file():
+            found[rel] = p
+    return found
+
+
 # ---------- HTTP ----------
 
 def http_get(url: str, timeout: int = 30) -> bytes:

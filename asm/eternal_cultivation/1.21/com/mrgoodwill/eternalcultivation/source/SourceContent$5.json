@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {
+   "key": "Lotus tier \u0001 • \u0001 green Source Stones / Minecraft day",
+   "value": "源莲 \u0001 阶 • 每游戏日 \u0001 绿源石"
+  },
+  {
+   "key": "Only in your Inner World. Maximum five lotuses total, across all tiers.",
+   "value": "只能放在你的内世界。所有品阶合计最多五座。"
+  },
+  {
+   "key": "Requires \u0001 or higher.",
+   "value": "需要\u0001或更高。"
+  },
+  {
+   "key": "Right-click ground to place. Break your lotus to retrieve it and free its slot.",
+   "value": "右键地面放置。敲掉你的源莲即可收回并腾出位置。"
+  },
+  {
+   "key": "Sneak + empty-hand right-click also retrieves it. Time in a Bottle accelerates it.",
+   "value": "潜行 + 空手右键也可收回。瓶中时光可加速它。"
+  },
+  {
+   "key": "Works while the server runs, without chunk loading. Sleep does not accelerate it.",
+   "value": "服务器运行时即生效，无需加载区块。睡觉不会加速。"
+  }
+ ]
+}

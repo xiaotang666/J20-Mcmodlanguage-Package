@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "Immortal: Your oath follows you here. Celestial Lotus protects Orthodox cultivators; Crimson Eclipse hunts them. Demonic cultivators may challenge either sect. Leaders reside in the great audience halls. Courtyard resonances are optional keepsakes; you need not visit shrines to progress.",
+   "value": "仙界：你的誓言随你而来。天莲庇护正道修士；赤蚀猎杀他们。魔道修士可挑战任一宗门。掌门居于大议事殿。庭院共鸣是可选的纪念物；你不必造访神祠也能推进。"
+  },
+  {
+   "key": "The shrine grants four resonance keepsakes. Immortal Jade crafting is shown in JEI.",
+   "value": "此祠授予四件共鸣信物。仙玉的制作见 JEI。"
+  },
+  {
+   "key": "This shrine's resonance is already recorded in your soul.",
+   "value": "此祠的共鸣已记录在你的神魂中。"
+  }
+ ]
+}

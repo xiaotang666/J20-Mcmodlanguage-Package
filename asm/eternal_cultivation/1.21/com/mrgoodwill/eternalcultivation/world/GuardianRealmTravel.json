@@ -1,0 +1,16 @@
+{
+ "pairs": [
+  {
+   "key": "Accept the \u0001 hunt from your sect master before using this seal.",
+   "value": "使用此界符前，先向宗门长老接取\u0001讨伐。"
+  },
+  {
+   "key": "No safe open-air arrival was found. Your seal was not consumed.",
+   "value": "未找到安全的露天落点。你的符未被消耗。"
+  },
+  {
+   "key": "That realm is unavailable on this server.",
+   "value": "此服务器未启用该境界。"
+  }
+ ]
+}

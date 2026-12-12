@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "Demonic Path formation art",
+   "value": "魔道阵法"
+  },
+  {
+   "key": "This formation art requires the Demonic Path.",
+   "value": "此阵法需要魔道。"
+  }
+ ]
+}

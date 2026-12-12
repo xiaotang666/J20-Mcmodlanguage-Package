@@ -1,0 +1,55 @@
+{
+  "name": "你的第一天",
+  "category": "eternal_cultivation:first_steps",
+  "icon": "eternal_cultivation:worldseed_vessel_0",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "1. 用快捷键打开修炼界面（默认 F8）。查看当前的修为与真气条。$(br2)2. 站在地面且不在战斗中时，从该菜单进入内世界。在蓝色平台中央找到你的世界之心。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "3. 制作一个地根世界种子容器。把它放在副手，在真气充足时于主世界冥想 30 秒。它的悬停进度条会显示共鸣进度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "4. 向一根支柱献上一枚已共鸣的种子与所需材料。体魄、神魂、悟性可按任意顺序完成。每一项都需要自己的种子。它们的成长会解锁你的世界之心所能支持的阶数。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "5. 制作一座一阶源莲并放在你的岛上。在岛外制作源宝库与源交易所。它们提供被动货币，以及稳定独立的丹药来源。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "6. 探索新生成的主世界地形，寻找宗门殿堂。慎重选择誓言。修炼至第九阶满，完成根基，再制作下一境界的丹药。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eternal_cultivation:worldseed_vessel_0",
+      "link_recipe": true,
+      "text": "悬停查看实时提示。制作或特殊获取请参阅本条目与相关教学。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_exchange",
+      "eternal_output": "eternal_cultivation:source_exchange",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/source_treasury",
+      "eternal_output2": "eternal_cultivation:source_treasury"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "eternal_cultivation:standalone/source_lotus_1",
+      "eternal_output": "eternal_cultivation:source_lotus_1",
+      "title": "制作",
+      "recipe2": "eternal_cultivation:standalone/worldseed_vessel_0",
+      "eternal_output2": "eternal_cultivation:worldseed_vessel_0"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "相关教学",
+      "text": "$(l:eternal_cultivation:meditation)冥想与真气$(/l)$(br2)$(l:eternal_cultivation:seed_0)地根根基$(/l)$(br2)$(l:eternal_cultivation:sects)选择誓言$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001 guards this sanctum. Accept its hunt from your sect master first. Only cultivation techniques can harm guardians; flight and escape are sealed during combat.",
+   "value": "\u0001 守护着本圣所。请先向宗门长老接取其讨伐。只有修炼武技能伤到守护者；战斗期间飞行与逃生被封锁。"
+  },
+  {
+   "key": "This sanctum's guardian has fallen. Take its trophy to your sect master. Each sanctum awakens only once.",
+   "value": "本圣所的守护者已陨落。把其战利品交给宗门长老。每座圣所只会苏醒一次。"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "pairs": [
+  {
+   "key": "\u0001\n\n\u0001\n\nBase: \u0001 damage | \u0001 Ki | \u0001 blocks | \u0001s cooldown.\n\n",
+   "value": "\u0001\n\n\u0001\n\n基础：\u0001 伤害 | \u0001 真气 | \u0001 格 | \u0001 秒冷却。\n\n"
+  },
+  {
+   "key": "\u0001 Locked: \u0001",
+   "value": "\u0001 未解锁：\u0001"
+  },
+  {
+   "key": "< Art",
+   "value": "< 功法"
+  },
+  {
+   "key": "Art >",
+   "value": "功法 >"
+  },
+  {
+   "key": "Cosmetic only: no damage, Ki cost, drops or progress. Reopen cultivation to return here.",
+   "value": "仅外观：无伤害、不耗真气、无掉落、无进度。重新打开修炼界面即可返回此处。"
+  },
+  {
+   "key": "Enter pavilion",
+   "value": "进入阁中"
+  },
+  {
+   "key": "Preview",
+   "value": "预览"
+  },
+  {
+   "key": "Return to heart",
+   "value": "回到心处"
+  },
+  {
+   "key": "Technique Pavilion",
+   "value": "功法阁"
+  },
+  {
+   "key": "This art keeps its Original form; alternate styles are available for Seven Stars Sword Canon, Mountain Cleaving Saber, Azure Dragon Spear Art and Heavenly Demon God Saber.",
+   "value": "此功法保持“原始”形态；七星剑典、开山刀法、青龙枪法与天魔刀才有其他风格。"
+  },
+  {
+   "key": "Cultivation",
+   "value": "修炼"
+  },
+  {
+   "key": "Close",
+   "value": "关闭"
+  },
+  {
+   "key": "Waiting for server...",
+   "value": "正在等待服务器……"
+  },
+  {
+   "key": "This art only has its Original form.",
+   "value": "此功法只有“原始”形态。"
+  },
+  {
+   "key": "Standard damage and width.",
+   "value": "标准伤害与宽度。"
+  },
+  {
+   "key": "+15% base damage; -30% width/radius.",
+   "value": "基础伤害 +15%；宽度/半径 -30%。"
+  },
+  {
+   "key": "-20% base damage; +30% width/radius.",
+   "value": "基础伤害 -20%；宽度/半径 +30%。"
+  },
+  {
+   "key": "\u0001\n\nFocused: +15% base damage, -30% width/radius.\nExpansive: -20% base damage, +30% width/radius.\nRange and Ki cost are unchanged.",
+   "value": "\u0001\n\n凝练：基础伤害 +15%，宽度/半径 -30%。\n奔放：基础伤害 -20%，宽度/半径 +30%。\n射程与真气消耗不变。"
+  }
+ ]
+}

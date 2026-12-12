@@ -1,0 +1,40 @@
+{
+ "pairs": [
+  {
+   "key": "Azure Cloud ",
+   "value": "青云"
+  },
+  {
+   "key": "Outer Sect Disciple",
+   "value": "外门弟子"
+  },
+  {
+   "key": "Crimson Eclipse ",
+   "value": "赤蚀"
+  },
+  {
+   "key": "Sparring Instructor",
+   "value": "演武教习"
+  },
+  {
+   "key": "Sect Alchemist",
+   "value": "宗门炼丹师"
+  },
+  {
+   "key": "Sect Leader",
+   "value": "宗门掌门"
+  },
+  {
+   "key": "Inner Sect Disciple",
+   "value": "内门弟子"
+  },
+  {
+   "key": "Sect Elder",
+   "value": "宗门长老"
+  },
+  {
+   "key": "Sect Venerable",
+   "value": "宗门长者"
+  }
+ ]
+}
