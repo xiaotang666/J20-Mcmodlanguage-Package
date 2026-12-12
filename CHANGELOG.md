@@ -3,7 +3,7 @@
 本项目自身版本号从 0.0.1 起递增（语义化迭代：Bug 修复 +0.0.1，重大功能 +0.1.0，架构变更 +1.0.0）。
 Release 发布版本号另按对外接口冻结格式 `YYYY.MM.DD-NNN` 自动生成，两者独立。
 
-## 未发布
+## 1.0.0 — 2026-12-12
 
 ### 永恒修仙 0.25.6 译文口径切换（他们有的用他们的，没有的用我们的）
 - asm 逐类替换数据全量切换为 v4 改包原译：857 条改写、546 条本就一致、8 条他们没有保留我们的；境界阶梯采用 v4 阶梯（武徒/武士/武师/大武师/武宗/武尊/武王/武皇/武圣/武帝/武神）
@@ -16,7 +16,8 @@ Release 发布版本号另按对外接口冻结格式 `YYYY.MM.DD-NNN` 自动生
 - `vaultpatcher/` 整体移除（备份于下载目录 vaultpatcher-旧格式备份-20261212.zip），数据迁移为 `asm/<modid>/<mc版本组>/<类全路径>.json` 逐类替换文件 + `_meta.json` + 可选 `files/`（EC：131 个逐类文件 / 1411 条 pairs 实例）
 - 新增 `docs/ASM-DATA.md`（权威规范）与 `src/compatibility-checker/check_asm_structure.py`（结构门禁）；FORMS/DEVELOPMENT/CONTRIBUTING/VP-GUIDE 全部改写为 asm 口径（VP-GUIDE 保留提取方法论、标注 VP 部分为历史参考）
 - Release 资产命名：`vp-modules-{mc_version}.zip` → `asm-data-{mc_version}.zip`（存量只增不删、不再新增）；部署目标由 `vaultpatcher/modules/` 改为游戏根 `j20/`
-- 打包管线已改造：`src/packer/build_asm.py`（替代 build_vp.py，按版本回退链产出 `asm-data-{版本组}.zip`）、`check_asm_zip.py`/`check_asm_structure.py` 接入 run_all.py/CI（check_assets/gen_manifest/build.yml 同步换轨；manifest 可选字段沿用冻结名 `vp_packages`，按 asset_name 前缀分流）；`config/packer/pack-config.json` `vp_groups`→`asm_groups`
+- 打包管线已改造：`src/packer/build_asm.py`（替代 build_vp.py，按版本回退链产出 `asm-data-{版本组}.zip`）、`check_asm_zip.py`/`check_asm_structure.py` 接入 run_all.py/CI（check_assets/gen_manifest/build.yml 同步换轨；manifest 可选字段更名 `asm_packages`，已列入 j20UpdateMod 改动清单）；`config/packer/pack-config.json` `vp_groups`→`asm_groups`
+- 构建修复：CI 工作流残留的 `check_vp_structure.py` 调用换轨 `check_asm_structure.py asm/`（本次构建失败根因）；build.yml 触发路径 `vaultpatcher/**`→`asm/**` 并补 `dictionary/**`；全链本地实测通过（lint/契约检查/拉取/覆盖/asm 打包/资源包打包/校验/manifest/run_all 共 14 步全绿）
 
 ### VP 新格式适配（1.4.5+2 分界）
 - `docs/VP-GUIDE.md`：补格式版本分界注记（旧 `target_class` 对象形态/同类末条生效 → 新 `target_class` 字符串数组 + `info` 定位对象/同类多规则并存；ordinal 区间、dynamic `@` 半匹配语义）

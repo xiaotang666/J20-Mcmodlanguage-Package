@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths:
       - 'projects/**'
-      - 'vaultpatcher/**'
+      - 'asm/**'
+      - 'dictionary/**'
       - 'j20-manifest/**'
       - 'glossary/**'
       - 'src/**'
@@ -36,7 +37,7 @@ jobs:
         run: |
           python src/compatibility-checker/check_manifest.py manifest.json
           python src/compatibility-checker/check_pack_format.py projects/
-          python src/compatibility-checker/check_vp_structure.py vaultpatcher/
+          python src/compatibility-checker/check_asm_structure.py asm/
           python src/merger/check_license.py --repo
 
       # 2.5 记录本次构建采用的 i18n 状态（供 daily-check.yml 每日对比：资产以 release tag 为准）

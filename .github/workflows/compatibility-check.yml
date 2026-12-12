@@ -25,8 +25,8 @@ jobs:
       - name: Pack format mapping
         run: python src/compatibility-checker/check_pack_format.py projects/
 
-      - name: VP structure
-        run: python src/compatibility-checker/check_vp_structure.py vaultpatcher/
+      - name: ASM structure
+        run: python src/compatibility-checker/check_asm_structure.py asm/
 
       - name: License files
         run: python src/merger/check_license.py --repo
