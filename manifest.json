@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "latest": {
-    "version": "2026.12.12-043",
-    "build_time": "2026-12-12T13:06:55Z",
-    "commit": "c6e6d31f16ed4ca7c98c9ef4440e6fa4793da601",
+    "version": "2026.12.12-044",
+    "build_time": "2026-12-12T16:37:26Z",
+    "commit": "f7c80bc39b37665fd24a966226de84fc1de71cb1",
     "merge_info": {
       "merge_strategy": "i18n_release_base_j20_overlay",
       "fetched_files_count": 60,
       "overlaid_files_count": 0,
-      "added_files_count": 1482,
+      "added_files_count": 1498,
       "i18n_source": "CFPAOrg/Minecraft-Mod-Language-Package",
       "i18n_branch": "main"
     },
@@ -17,157 +17,157 @@
         "mc_version": "1.20",
         "loader": "forge",
         "asset_name": "pack-1.20-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-1.20-forge.zip",
-        "md5": "f97fabf60d017c230d2873aa96184bab",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-1.20-forge.zip",
+        "md5": "6136db71ff30e5bbcefef3ba07009fd5",
         "size": 2224315
       },
       {
         "mc_version": "1.20",
         "loader": "neoforge",
         "asset_name": "pack-1.20-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-1.20-forge.zip",
-        "md5": "f97fabf60d017c230d2873aa96184bab",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-1.20-forge.zip",
+        "md5": "6136db71ff30e5bbcefef3ba07009fd5",
         "size": 2224315
       },
       {
         "mc_version": "1.20",
         "loader": "fabric",
         "asset_name": "pack-1.20-fabric.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-1.20-fabric.zip",
-        "md5": "01ef43b80abb79e30854f895df493a2a",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-1.20-fabric.zip",
+        "md5": "e7bd6009b304803ad170aa013d958176",
         "size": 958341
       },
       {
         "mc_version": "1.21",
         "loader": "forge",
         "asset_name": "pack-1.21-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-1.21-forge.zip",
-        "md5": "4ffbd1c065d71facd7b6bc4241afa4e0",
-        "size": 2545226
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-1.21-forge.zip",
+        "md5": "bc9770b30f67afd2e4bd941f19ecf6e9",
+        "size": 2562406
       },
       {
         "mc_version": "1.21",
         "loader": "neoforge",
         "asset_name": "pack-1.21-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-1.21-forge.zip",
-        "md5": "4ffbd1c065d71facd7b6bc4241afa4e0",
-        "size": 2545226
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-1.21-forge.zip",
+        "md5": "bc9770b30f67afd2e4bd941f19ecf6e9",
+        "size": 2562406
       },
       {
         "mc_version": "1.21",
         "loader": "fabric",
         "asset_name": "pack-1.21-fabric.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-1.21-fabric.zip",
-        "md5": "402b95dc21085f705ee89ee0bbe47d62",
-        "size": 1157533
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-1.21-fabric.zip",
+        "md5": "0d85c53a34675bdcd8bb6b46c0a9d624",
+        "size": 1174713
       },
       {
         "mc_version": "26.1",
         "loader": "forge",
         "asset_name": "pack-26.1-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.1-forge.zip",
-        "md5": "a7e7206d3248631fb2f65d46a3fc298c",
-        "size": 664284
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.1-forge.zip",
+        "md5": "ce9da8f453a924c218fb7b81ee5b0a45",
+        "size": 681464
       },
       {
         "mc_version": "26.1",
         "loader": "neoforge",
         "asset_name": "pack-26.1-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.1-forge.zip",
-        "md5": "a7e7206d3248631fb2f65d46a3fc298c",
-        "size": 664284
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.1-forge.zip",
+        "md5": "ce9da8f453a924c218fb7b81ee5b0a45",
+        "size": 681464
       },
       {
         "mc_version": "26.1",
         "loader": "fabric",
         "asset_name": "pack-26.1-fabric.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.1-fabric.zip",
-        "md5": "41f751ee69ca7c31b0535a25709e8e19",
-        "size": 664280
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.1-fabric.zip",
+        "md5": "5981fe404e3a13075bd4e1c506029726",
+        "size": 681460
       },
       {
         "mc_version": "26.2",
         "loader": "forge",
         "asset_name": "pack-26.2-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.2-forge.zip",
-        "md5": "c1f7c0221a260af038690d6c3d219867",
-        "size": 664283
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.2-forge.zip",
+        "md5": "6e7189d6cc7f9be99c657c92da842822",
+        "size": 681463
       },
       {
         "mc_version": "26.2",
         "loader": "neoforge",
         "asset_name": "pack-26.2-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.2-forge.zip",
-        "md5": "c1f7c0221a260af038690d6c3d219867",
-        "size": 664283
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.2-forge.zip",
+        "md5": "6e7189d6cc7f9be99c657c92da842822",
+        "size": 681463
       },
       {
         "mc_version": "26.2",
         "loader": "fabric",
         "asset_name": "pack-26.2-fabric.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.2-fabric.zip",
-        "md5": "6c433aa3d5e087d3b24d9a1688f927a5",
-        "size": 664279
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.2-fabric.zip",
+        "md5": "80caf75727f18b06a0737676f90b317d",
+        "size": 681459
       },
       {
         "mc_version": "26.3",
         "loader": "forge",
         "asset_name": "pack-26.3-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.3-forge.zip",
-        "md5": "32f23c87abb1fa28d0c53d6f4532e782",
-        "size": 664284
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.3-forge.zip",
+        "md5": "b43d5a4dc4612aff7d7b9f555f2fd690",
+        "size": 681464
       },
       {
         "mc_version": "26.3",
         "loader": "neoforge",
         "asset_name": "pack-26.3-forge.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.3-forge.zip",
-        "md5": "32f23c87abb1fa28d0c53d6f4532e782",
-        "size": 664284
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.3-forge.zip",
+        "md5": "b43d5a4dc4612aff7d7b9f555f2fd690",
+        "size": 681464
       },
       {
         "mc_version": "26.3",
         "loader": "fabric",
         "asset_name": "pack-26.3-fabric.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/pack-26.3-fabric.zip",
-        "md5": "8db63cbddf7a08d5a85f874deb4dec4f",
-        "size": 664280
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/pack-26.3-fabric.zip",
+        "md5": "3c77c557f1e175455c2c2ce8142e3630",
+        "size": 681460
       }
     ],
     "asm_packages": [
       {
         "mc_version": "1.20",
         "asset_name": "asm-data-1.20.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/asm-data-1.20.zip",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/asm-data-1.20.zip",
         "md5": "76cdb2bad9582d23c1f6f4d868218d6c",
         "size": 22
       },
       {
         "mc_version": "1.21",
         "asset_name": "asm-data-1.21.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/asm-data-1.21.zip",
-        "md5": "777873b7d389bd46cc21ad9b9e13296f",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/asm-data-1.21.zip",
+        "md5": "5c3f8881bf0baa44b198dcfaf09863a3",
         "size": 137477
       },
       {
         "mc_version": "26.1",
         "asset_name": "asm-data-26.1.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/asm-data-26.1.zip",
-        "md5": "c661ce2330b04bc4b6273f96504856c2",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/asm-data-26.1.zip",
+        "md5": "be1ef5d53a13cac34d5f8d120a3c6fec",
         "size": 137477
       },
       {
         "mc_version": "26.2",
         "asset_name": "asm-data-26.2.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/asm-data-26.2.zip",
-        "md5": "a96cb20a7c9d27662ff7bc041561ad43",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/asm-data-26.2.zip",
+        "md5": "29dd092ecbf70f87900195c11093ee87",
         "size": 137477
       },
       {
         "mc_version": "26.3",
         "asset_name": "asm-data-26.3.zip",
-        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-043/asm-data-26.3.zip",
-        "md5": "3fd6eff38e9cee40177ce31b558110df",
+        "release_url": "https://github.com/xiaotang666/J20-Mcmodlanguage-Package/releases/download/2026.12.12-044/asm-data-26.3.zip",
+        "md5": "dcac396a5c10a357c301021e72f11bfe",
         "size": 137477
       }
     ]
